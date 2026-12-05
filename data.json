@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-05T11:10:29.422Z",
+  "updatedAt": "2026-12-05T17:20:32.075Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -14,7 +14,7 @@
     "examMin": 0,
     "goal": 150,
     "footer": "© 2026 Ders Arası",
-    "dataUrl": "https://raw.githubusercontent.com/tekin3555/dersarasi-data/refs/heads/main/data.json",
+    "dataUrl": "https://gist.githubusercontent.com/tekin3555/ef85af29c35f2c7baf44352d3650a1f9/raw/data.json",
     "groups": [
       {
         "id": "g1",
@@ -720,2327 +720,544 @@
           "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKQG4akQklu4A0aIY9ajJPoGH-7WMClMajR97rpAffW-cwIhcvejVz-fGKyPMnhYVuH4goKIPD8F-aE3xgvs9wMDj9y2d-BPJxhedn0rvAr89JSgHF6HprNx2CO5JDhLrbYBw4Yoh59FTzttS5IRr0WfrdgOUFVhf2o7YTxjmDVPUviA/s1600/Almanca%201.png",
           "units": [
             {
-              "id": "u11bp2a",
+              "id": "ujohuoa",
               "title": "Informationen zur Person",
-              "single": true,
+              "single": false,
               "topics": [
                 {
-                  "id": "teudy3f",
-                  "title": "Informationen zur Person",
-                  "objective": " ■ sich begrüßen und verabschieden  ■ sich und andere vorstellen  ■ die Telefonnummer nennen  ■ Namen, Adressen buchstabieren  ■ über Nationalitäten sprechen",
+                  "id": "t6we5nx",
+                  "title": "Hallo!",
+                  "objective": "Sich begrüßen und verabschieden",
                   "summary": {
                     "type": "html",
-                    "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdhKUYtSVaWze-odbpwDS0Rjn_1xqC65TwkYKj2qtVA7xym65AqbLJFk6OkIQKZ6kC7G7ie4246Vv8fpbVpjuIOX_Frr1QINDVRhSMiSGGV-37sxwDnm3cv02tSawV-Mie9N8D7CBRN4_2gMSAMkeXhUko9C_HAaekfY2sw2HW7TXmhg/s1600/Almanca%20Tan%C4%B1s%CC%A7ma%20ve%20I%CC%87letis%CC%A7im%20Rehberi.png\">"
+                    "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIITdbXaVbjx27CB7kWJlaRpPHHLF7_TY9-w6vNIKT-ccluyfbxmve6pwjmGgaws2KGwbVDv0BjJdkINnI0aOeqzDYYF86JubLIZ4vv2SRQuBKF0qTuh57RrXVUuv_TLfnPLBXARVsldakMT07zVx7JzHF2vZUTvkphsKlJG3bIROEGQ/s1600/01.webp\">"
                   },
                   "video": {
                     "provider": "youtube",
-                    "id": "s5flMl5EtRs"
+                    "id": "so-rFaQyF8g"
                   },
                   "questions": [
                     {
                       "id": "q1",
-                      "text": "Bir kişiye adını sorarken resmi/nezaket (Höflichkeitsform) dili kullanmak istediğimizde hangi soru kalıbını tercih ederiz?",
+                      "text": "Bir kişi sabah saat 08:30'da iş yerine vardığında çalışma arkadaşlarına Almanca günaydın demek istemektedir.<br>Bu durumda aşağıdaki selamlaşma ifadelerinden hangisini kullanmalıdır?",
                       "options": [
-                        "Wie heißt du?",
-                        "Wer bist du?",
-                        "Wie heißen Sie?",
-                        "Wie ist dein Name?"
+                        "Guten Morgen!",
+                        "Guten Abend!",
+                        "Gute Nacht!",
+                        "Bis bald!"
                       ],
-                      "answer": 2,
-                      "explanation": "Resmi Tanışma Kalıbı, Almancada büyük \"Sie\" zamiri saygı ve resmiyet bildirir; \"heißen\" fiili bu zamirle \"heißen\" şeklinde çekimlenir.",
+                      "answer": 0,
+                      "explanation": "Sabah Selamlaşması: Almancada sabah saatlerinde günaydın anlamında \"Guten Morgen!\" ifadesi kullanılır.",
                       "year": null
                     },
                     {
                       "id": "q2",
-                      "text": "\"Nereden geliyorsun?\" anlamına gelen \"Woher kommst du?\" sorusuna verilebilecek en uygun yanıt hangisidir?",
+                      "text": "Gece saat 23:00'te ailesine iyi geceler dileyip odasına çekilen Thomas'ın söylemesi gereken en uygun Almanca ifade aşağıdakilerden hangisidir?",
                       "options": [
-                        "Ich wohne in Berlin.",
-                        "Ich komme aus Türkiye.",
-                        "Ich bin 17 Jahre alt.",
-                        "Ich spreche Deutsch."
+                        "Guten Tag!",
+                        "Gute Nacht!",
+                        "Guten Morgen!",
+                        "Hallo!"
                       ],
                       "answer": 1,
-                      "explanation": "Memleket/Köken (Herkunft), \"Woher kommst du?\" sorusuna kaynak/ülke belirtirken \"Ich komme aus...\" (...'den/dan geliyorum) kalıbı kullanılır.",
+                      "explanation": "Gece Vedalaşması: Gece yatarken veya geç saatte ayrılırken iyi geceler anlamında \"Gute Nacht!\" kullanılır.",
                       "year": null
                     },
                     {
                       "id": "q3",
-                      "text": "Almancada bir kişinin ikamet ettiği yeri (Wohnort) sormak için aşağıdaki cümlelerden hangisi kullanılır?",
+                      "text": "Okulun ilk gününde sınıftaki sıra arkadaşının adını öğrenmek isteyen Mert, arkadaşına samimi bir dille soru sormak istemektedir.<br>Mert'in kurması gereken Almanca cümle aşağıdakilerden hangisidir?",
                       "options": [
-                        "Wo wohnst du?",
-                        "Wie alt bist du?",
-                        "Woher kommst du?",
-                        "Wie ist deine Telefonnummer?"
+                        "Wie geht es dir?",
+                        "Wie heißen Sie?",
+                        "Wie heißt du?",
+                        "Wer ist das?"
                       ],
-                      "answer": 0,
-                      "explanation": "İkamet Yeri (Wohnort), Bulunulan şehri/yeri sormak için \"Wo\" (Nerede) soru zamiri ve \"wohnen\" (yaşamak) fiili kullanılır.",
+                      "answer": 2,
+                      "explanation": "Samimi İsim Sorma: Akranlar arası samimi iletişimde ad sormak için \"Wie heißt du?\" kalıbı tercih edilir.",
                       "year": null
                     },
                     {
                       "id": "q4",
-                      "text": "\"Wie alt bist du?\" sorusuna cevap veren biri cümlesini nasıl tamamlamalıdır: *\"Ich bin 18 ......... alt.\"*?",
+                      "text": "Bir müşteri, alışveriş yaptığı mağazadan ayrılırken tezgahtara resmi ve kibar bir şekilde veda etmek istemektedir.<br>Bu duruma en uygun düşen Almanca vedalaşma ifadesi aşağıdakilerden hangisidir?",
                       "options": [
-                        "Name",
-                        "Nummer",
-                        "Jahre",
-                        "Adresse"
+                        "Hi!",
+                        "Tschüs!",
+                        "Servus!",
+                        "Auf Wiedersehen!"
                       ],
-                      "answer": 2,
-                      "explanation": "Yaş İfadesi (Alter), Almancada yaş belirtirken sayıdan sonra \"... Jahre alt\" (yaşında) kalıbı kullanılır.",
+                      "answer": 3,
+                      "explanation": "Resmi Vedalaşma: Nezaket gerektiren resmi durumlarda \"görüşmek üzere / hoşça kalın\" anlamında \"Auf Wiedersehen!\" kullanılır.",
                       "year": null
                     },
                     {
                       "id": "q5",
-                      "text": "Akşam saatlerinde biriyle karşılaşıldığında kullanılan standart selamlama ifadesi hangisidir?",
+                      "text": "\"▶ Wer bist du?<br>▷ Ich ....... Rudi.\"<br>Yukarıdaki diyalogda boş bırakılan yere gelmesi gereken uygun fiil çekimi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "heißt",
+                        "bin",
+                        "bist",
+                        "ist"
+                      ],
+                      "answer": 1,
+                      "explanation": "Kişi Zamiri ve Fiil Çekimi: \"ich\" (ben) zamiri ile \"sein\" (olmak) fiili \"bin\" şeklinde çekimlenir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q6",
+                      "text": "İki yakın arkadaş sokakta karşılaşır ve biri diğerine nasıl olduğunu sorar: \"Hallo! Wie geht es .......?\"<br>Samimi bir diyalogda boşluğa gelebilecek en doğru kelime aşağıdakilerden hangisidir?",
+                      "options": [
+                        "dir",
+                        "Ihnen",
+                        "Sie",
+                        "er"
+                      ],
+                      "answer": 0,
+                      "explanation": "Samimi Hal Hatır: Arkadaş ortamında \"Nasılsın?\" diye sormak için \"dir\" zamiriyle \"Wie geht es dir?\" denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q7",
+                      "text": "Kendisine nasıl olduğu sorulan Ayşe, durumunun harika/çok iyi olduğunu belirtmek istemektedir.<br>Aşağıdaki ifadelerden hangisi Ayşe'nin bu olumlu ruh halini ifade eder?",
+                      "options": [
+                        "Schlecht.",
+                        "Nicht so gut.",
+                        "Es geht mir nicht gut.",
+                        "Danke, prima!"
+                      ],
+                      "answer": 3,
+                      "explanation": "Olumlu Hal Hatır Cevabı: Kendini çok iyi hisseden biri \"Danke, prima!\" (Teşekkürler, harika!) yanıtını verir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q8",
+                      "text": "Bir konuşmada kişinin adını \"Name\" sözcüğünü kullanarak sormak için aşağıdaki soru kalıplarından hangisi kurulmalıdır?",
+                      "options": [
+                        "Wer bist du?",
+                        "Wie heißt du?",
+                        "Wie ist dein Name?",
+                        "Wie geht es dir?"
+                      ],
+                      "answer": 2,
+                      "explanation": "İsim Kalıbı: \"Adın nedir?\" sorusu Almancada \"Wie ist dein Name?\" şeklinde oluşturulur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q9",
+                      "text": "Öğlen saat 14:00'te kütüphaneye giren bir öğrenci görevliye Almanca merhaba / iyi günler demek istemektedir.<br>Bu zaman dilimine en uygun selamlaşma ifadesi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Guten Tag!",
+                        "Guten Morgen!",
+                        "Gute Nacht!",
+                        "Bis später!"
+                      ],
+                      "answer": 0,
+                      "explanation": "Gün Ortası Selamlaşması: Günün orta saatlerinde (öğlen ve öğleden sonra) \"Guten Tag!\" (İyi günler) kullanılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q10",
+                      "text": "Almancada \"heißen\" (adı olmak) fiili \"du\" (sen) öznesine göre çekimlenirken fiil köküne hangi ek gelir ve fiil nasıl yazılır?",
+                      "options": [
+                        "ich heiße",
+                        "er heißt",
+                        "du heißt",
+                        "Sie heißen"
+                      ],
+                      "answer": 2,
+                      "explanation": "Fiil Çekimi (heißen): \"du\" zamiri için \"heißen\" fiili \"heißt\" biçiminde çekimlenir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q11",
+                      "text": "Kendini hasta ve keyifsiz hisseden Petra, \"Wie geht's?\" sorusuna olumsuz bir cevap vermek istemektedir.<br>Aşağıdakilerden hangisi Petra'nın durumuna uygun bir yanıttır?",
+                      "options": [
+                        "Danke, sehr gut!",
+                        "Danke, prima!",
+                        "Mir geht es auch sehr gut.",
+                        "Es geht mir nicht gut."
+                      ],
+                      "answer": 3,
+                      "explanation": "Olumsuz Hal Hatır: Keyfi yerinde olmayan biri \"Es geht mir nicht gut.\" (İyi değilim) der.",
+                      "year": null
+                    },
+                    {
+                      "id": "q12",
+                      "text": "Eril bir kişiden (örneğin erkek bir arkadaştan) bahsederken \"O\" anlamında kullanılan Almanca kişi zamiri aşağıdakilerden hangisidir?",
+                      "options": [
+                        "sie",
+                        "er",
+                        "es",
+                        "du"
+                      ],
+                      "answer": 1,
+                      "explanation": "Kişi Zamiri (Erkek): Almancada üçüncü tekil şahıs erkek için \"er\" (o) zamiri kullanılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q13",
+                      "text": "Birkaç gün sonra tekrar buluşacak olan iki arkadaş ayrılırken \"Yakında görüşürüz!\" demek istemektedir.<br>Bu anlama gelen Almanca vedalaşma sözü aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Bis bald!",
+                        "Guten Abend!",
+                        "Hallo!",
+                        "Wie geht's?"
+                      ],
+                      "answer": 0,
+                      "explanation": "Yakın Zaman Vedalaşması: \"Yakında görüşmek üzere\" anlamında \"Bis bald!\" ifadesi tercih edilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q14",
+                      "text": "Bir öğrenci okul müdürüne son derece kibar ve resmi bir şekilde halini hatırını sormak istemektedir.<br>Öğrencinin müdüre yöneltmesi gereken doğru cümle aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Wie geht es dir?",
+                        "Wer bist du?",
+                        "Wie heißt du?",
+                        "Wie geht es Ihnen?"
+                      ],
+                      "answer": 3,
+                      "explanation": "Resmi Hal Hatır: Saygı gösterilmesi gereken kişilere \"Nasılsınız?\" derken \"Wie geht es Ihnen?\" kullanılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q15",
+                      "text": "\"▶ Hallo, ich bin Michael. Wer bist du?<br>▷ Hi, ich bin Rudi.<br>▶ Und wie heißt .......?<br>▷ Er heißt Metin.\"<br>Diyalogdaki boşluğa anlamsal ve gramer olarak hangi zamir gelmelidir?",
+                      "options": [
+                        "du",
+                        "er",
+                        "Sie",
+                        "ich"
+                      ],
+                      "answer": 1,
+                      "explanation": "Üçüncü Şahıs Sorusu: Cevapta \"Er heißt Metin\" dendiği için soruda da erkek kişi kastedilerek \"er\" zamiri kullanılmalıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q16",
+                      "text": "Saat 19:30'da bir akşam yemeği davetine katılan konuğun ev sahibine söyleyeceği en uygun selamlaşma ifadesi aşağıdakilerden hangisidir?",
                       "options": [
                         "Guten Morgen!",
                         "Gute Nacht!",
                         "Guten Abend!",
-                        "Bis bald!"
+                        "Bis später!"
                       ],
                       "answer": 2,
-                      "explanation": "Selamlama Zamanları (Begrüßung), Akşam vakti selamlama için \"Guten Abend!\" (İyi akşamlar) kullanılır; \"Gute Nacht\" ise gece vedalaşırken söylenir.",
+                      "explanation": "Akşam Selamlaşması: Akşam saatlerinde bir mekâna girerken \"Guten Abend!\" (İyi akşamlar) denir.",
                       "year": null
                     },
                     {
-                      "id": "q6",
-                      "text": "Bir arkadaşımıza samimi ortamda \"Nasılsın?\" diye sormak istediğimizde hangi ifadeyi tercih ederiz?",
+                      "id": "q17",
+                      "text": "Dersten sonra sınıftan çıkan yakın iki arkadaşın birbirine söylediği samimi ve kısa vedalaşma kelimesi aşağıdakilerden hangisidir?",
                       "options": [
-                        "Wie geht es Ihnen?",
-                        "Wie geht es dir?",
-                        "Wer ist das?",
-                        "Wie bitte?"
-                      ],
-                      "answer": 1,
-                      "explanation": "Hatır Sorma (Befinden), Arkadaşlar arasında \"Nasılsın?\" demek için \"Wie geht es dir?\" (veya kısaca \"Wie geht's?\") yapısı kullanılır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q7",
-                      "text": "\"Sprechen\" (konuşmak) fiilinin \"du\" (sen) şahsına göre doğru çekimi aşağıdakilerden hangisidir?",
-                      "options": [
-                        "ich spreche",
-                        "du sprichst",
-                        "er spricht",
-                        "ihr sprecht"
-                      ],
-                      "answer": 1,
-                      "explanation": "Kök Değiştiren Fiil (Sprechen), \"Sprechen\" fiili \"du\" zamiriyle çekimlenirken kökteki \"e\" harfi \"i\"ye dönüşür ve \"sprichst\" olur.",
-                      "year": null
-                    },
-                    {
-                      "id": "q8",
-                      "text": "Birinin telefon numarasını öğrenmek için \"Wie ist deine Telefonnummer?\" dendiğinde yanıt nasıl başlar?",
-                      "options": [
-                        "Meine Telefonnummer ist...",
-                        "Ich komme aus...",
-                        "Ich wohne in...",
-                        "Mein Name ist..."
+                        "Tschüs!",
+                        "Guten Tag!",
+                        "Wie heißen Sie?",
+                        "Guten Morgen!"
                       ],
                       "answer": 0,
-                      "explanation": "İletişim Bilgisi (Telefonnummer), Telefon numarası paylaşılırken \"Meine Telefonnummer ist...\" (Benim telefon numaram...) cümlesi kurulur.",
+                      "explanation": "Samimi Vedalaşma: Arkadaşlar arasında günlük rahat vedalaşmada \"Tschüs!\" (Hoşça kal) kullanılır.",
                       "year": null
                     },
                     {
-                      "id": "q9",
-                      "text": "Gece vakti ayrılırken veya uyumadan önce söylenen vedalaşma sözü hangisidir?",
+                      "id": "q18",
+                      "text": "\"Er ....... Lehrer.\" cümlesinde veya \"Wer ....... das?\" sorusunda olduğu gibi 3. tekil şahıs için \"sein\" fiilinin çekimlenmiş hali aşağıdakilerden hangisidir?",
                       "options": [
-                        "Guten Tag!",
-                        "Guten Morgen!",
+                        "bin",
+                        "bist",
+                        "ist",
+                        "sind"
+                      ],
+                      "answer": 2,
+                      "explanation": "\"sein\" Fiil Çekimi: \"er / sie / es\" (o) zamirleri için \"sein\" fiili \"ist\" olarak çekimlenir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q19",
+                      "text": "\"Wie ist dein Name?\" sorusuna adını ifade ederek cevap vermek isteyen Tina'nın kuracağı cümle aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Ich heißt Tina.",
+                        "Er ist Tina.",
+                        "Du bist Tina.",
+                        "Mein Name ist Tina."
+                      ],
+                      "answer": 3,
+                      "explanation": "İsim İfadesi: \"Adım Tina'dır\" demek için \"Mein Name ist Tina.\" kalıbı kullanılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q20",
+                      "text": "Almancada \"Hallo\" ve \"Hi\" dışında özellikle samimi çevrelerde kullanılan selamlaşma/vedalaşma ifadelerinden biri aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Auf Wiedersehen",
+                        "Servus",
+                        "Guten Abend",
+                        "Wie geht es Ihnen"
+                      ],
+                      "answer": 1,
+                      "explanation": "Samimi Karşılama: \"Servus!\", samimi ortamlarda kullanılan alternatif bir selamlaşma sözüdür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q21",
+                      "text": "\"Wie geht es dir?\" sorusuna ne çok iyi ne de çok kötü olan, \"İşte şöyle böyle, idare eder\" anlamına gelen cevap aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Danke, prima!",
+                        "Danke, es geht mir sehr gut!",
+                        "Na ja, es geht.",
+                        "Schlecht."
+                      ],
+                      "answer": 2,
+                      "explanation": "Nötr Hal Hatır Cevabı: Durumu ne çok iyi ne de kötü olan biri \"Na ja, es geht.\" (İdare eder) der.",
+                      "year": null
+                    },
+                    {
+                      "id": "q22",
+                      "text": "Bir mülakatta görüşmeci, adayına resmi bir dille ismini sormak istemektedir.<br>Görüşmecinin kullanması gereken doğru soru cümlesi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Wie heißen Sie?",
+                        "Wer bist du?",
+                        "Wie heißt du?",
+                        "Wie geht's?"
+                      ],
+                      "answer": 0,
+                      "explanation": "Resmi İsim Sorma: Nezaket / siz biçiminde ad sormak için \"Wie heißen Sie?\" cümlesi kurulur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q23",
+                      "text": "Gün içinde birkaç saat sonra tekrar bir araya gelecek olan çalışma arkadaşlarının ayrılırken söylediği \"Sonra görüşürüz!\" ifadesinin Almanca karşılığı aşağıdakilerden hangisidir?",
+                      "options": [
                         "Gute Nacht!",
-                        "Auf Wiedersehen!"
-                      ],
-                      "answer": 2,
-                      "explanation": "Gece Vedalaşması (Verabschiedung), Gece ayrılırken veya yatarken \"Gute Nacht!\" (İyi geceler) ifadesi kullanılır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q10",
-                      "text": "\"Wohnen\" (oturmak/yaşamak) fiilinin \"er/sie/es\" (o) zamirine göre doğru çekimi hangisidir?",
-                      "options": [
-                        "wohne",
-                        "wohnst",
-                        "wohnt",
-                        "wohnen"
-                      ],
-                      "answer": 2,
-                      "explanation": "Düzenli Fiil Çekimi (Wohnen), Almancada 3. tekil şahıs (er/sie/es) fiil çekim eki \"-t\" olduğu için fiil \"wohnt\" haline gelir.",
-                      "year": null
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "uik8grk",
-              "title": "Die Schule",
-              "single": true,
-              "topics": [
-                {
-                  "id": "tk6cz79",
-                  "title": "Die Schule",
-                  "objective": "■ die Schulsachen nennen  ■ über den Stundenplan sprechen  ■ die Farben nennen  ■ Vorlieben ausdrücken und Meinungen sagen",
-                  "summary": {
-                    "type": "html",
-                    "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8Yd9l261qBfiwjV9jpHbOUMnhvvB1tGbeJ7yOyotR-bkobrKlgPwHMOIb3gMd88W989GePhxWeQF4GUrxBTi9quXumf64BcW-nfPCH2jhhSEs6Ml_en8gaumxahakrZKf6R_1RSbCJUot8Rp27Yd69j0Y_0poLLEXEcP0i7Hekpq1NA/s1600/1.jpeg\">"
-                  },
-                  "video": {
-                    "provider": "youtube",
-                    "id": "lS7Qb1lDYbE"
-                  },
-                  "questions": [
-                    {
-                      "id": "q1",
-                      "text": "Almancada \"makas\" anlamına gelen Schere kelimesinin belirli artikel ve belirsiz dişil hali hangisidir?",
-                      "options": [
-                        "die / eine",
-                        "der / ein",
-                        "das / ein",
-                        "den / einen"
-                      ],
-                      "answer": 0,
-                      "explanation": "Dişil Artikel, 'Schere' kelimesi dişil cinsiyette olduğu için belirli artikeli 'die', belirsiz artikeli ise 'eine' olur.",
-                      "year": null
-                    },
-                    {
-                      "id": "q2",
-                      "text": "\"Kurşun kalem\" anlamına gelen Bleistift kelimesinin belirli artikeli hangisidir?",
-                      "options": [
-                        "die",
-                        "der",
-                        "das",
-                        "den"
-                      ],
-                      "answer": 1,
-                      "explanation": "Eril Artikel, 'Bleistift' kelimesinin artikeli eril cinsiyet (maskulin) olup 'der'dir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q3",
-                      "text": "Almancada \"defter\" anlamına gelen Heft kelimesinin belirli artikeli hangisidir?",
-                      "options": [
-                        "der",
-                        "die",
-                        "das",
-                        "dem"
-                      ],
-                      "answer": 2,
-                      "explanation": "Nötr Artikel, 'Heft' kelimesi nötr cinsiyettedir ve artikeli 'das'tır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q4",
-                      "text": "Tekil hallerinde 'der', 'die' veya 'das' artikelini alan tüm isimler çoğul (Plural) yapıldığında belirli artikel ne olur?",
-                      "options": [
-                        "der",
-                        "das",
-                        "den",
-                        "die"
+                        "Guten Morgen!",
+                        "Hallo!",
+                        "Bis später!"
                       ],
                       "answer": 3,
-                      "explanation": "Çoğul Artikel, Almancada tüm çoğul isimlerin belirli artikeli 'die' olur.",
-                      "year": null
-                    },
-                    {
-                      "id": "q5",
-                      "text": "\"Das ist ______ Radiergummi.\" cümlesinde boşluğa gelebilecek olumlu belirsiz artikel hangisidir?",
-                      "options": [
-                        "ein",
-                        "eine",
-                        "keinen",
-                        "einer"
-                      ],
-                      "answer": 0,
-                      "explanation": "Belirsiz Artikel, 'Radiergummi' kelimesinin artikeli 'der' olduğu için belirsiz tekil hali 'ein' olur.",
-                      "year": null
-                    },
-                    {
-                      "id": "q6",
-                      "text": "\"Das ist ______ Schere, das ist ein Lineal.\" cümlesindeki boşluğa olumsuz belirsiz artikel olarak hangisi gelmelidir?",
-                      "options": [
-                        "kein",
-                        "keine",
-                        "keinen",
-                        "keines"
-                      ],
-                      "answer": 1,
-                      "explanation": "Olumsuz Artikel, 'Schere' ismi 'die' artikeline sahip olduğundan olumsuz belirsiz hali 'keine' olur.",
-                      "year": null
-                    },
-                    {
-                      "id": "q7",
-                      "text": "\"Das ist ______ Wörterbuch.\" (Bu bir sözlük değildir) cümlesindeki boşluğa olumsuzluk artikeli olarak hangisi gelmelidir?",
-                      "options": [
-                        "keine",
-                        "keinen",
-                        "kein",
-                        "keines"
-                      ],
-                      "answer": 2,
-                      "explanation": "Nötr Olumsuzluk, 'Wörterbuch' nötr ('das') bir isim olduğundan olumsuz artikeli 'kein' olur.",
-                      "year": null
-                    },
-                    {
-                      "id": "q8",
-                      "text": "Almancada \"harita\" anlamına gelen Landkarte kelimesinin artikeli hangisidir?",
-                      "options": [
-                        "der",
-                        "das",
-                        "den",
-                        "die"
-                      ],
-                      "answer": 3,
-                      "explanation": "Sınıf Eşyaları, 'Landkarte' kelimesi dişil cinsiyette olup artikeli 'die'dir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q9",
-                      "text": "\"Das ist ______ Mäppchen.\" (ich) cümlesinde boşluğa gelebilecek doğru iyelik zamiri hangisidir?",
-                      "options": [
-                        "mein",
-                        "meine",
-                        "dein",
-                        "deine"
-                      ],
-                      "answer": 0,
-                      "explanation": "İyelik Zamirleri, 'Mäppchen' nötr ('das') bir isim olduğundan 'ich' öznesine ait iyelik zamiri 'mein' olur.",
-                      "year": null
-                    },
-                    {
-                      "id": "q10",
-                      "text": "\"Ist das ______ Schultasche?\" (du) cümlesindeki boşluğa gelebilecek doğru iyelik zamiri hangisidir?",
-                      "options": [
-                        "dein",
-                        "deine",
-                        "mein",
-                        "seine"
-                      ],
-                      "answer": 1,
-                      "explanation": "Dişil İyelik Zamiri, 'Schultasche' dişil ('die') artikel aldığı için 'du' zamirinin iyeliği -e takısı alarak 'deine' olur.",
-                      "year": null
-                    },
-                    {
-                      "id": "q11",
-                      "text": "\"Das ist ______ Spitzer.\" (er) cümlesindeki boşluğa hangi iyelik zamiri gelmelidir?",
-                      "options": [
-                        "seine",
-                        "ihre",
-                        "sein",
-                        "ihr"
-                      ],
-                      "answer": 2,
-                      "explanation": "3. Tekil Şahıs İyeliği, 'Spitzer' ismi eril ('der') olduğu için 'er' öznesinin iyelik zamiri 'sein' biçimindedir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q12",
-                      "text": "\"Das ist ______ Buntstift.\" (sie - o/dişil) cümlesinde boşluğa hangi iyelik zamiri getirilmelidir?",
-                      "options": [
-                        "seine",
-                        "ihre",
-                        "mein",
-                        "ihr"
-                      ],
-                      "answer": 3,
-                      "explanation": "Dişil Şahıs İyeliği, 'sie' (o) öznesi için eril ('der') isimlerde kullanılan iyelik zamiri 'ihr'dir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q13",
-                      "text": "Almancada \"yeşil\" rengini ifade eden sözcük hangisidir?",
-                      "options": [
-                        "grün",
-                        "gelb",
-                        "grau",
-                        "groß"
-                      ],
-                      "answer": 0,
-                      "explanation": "Renkler, Almancada yeşil rengi 'grün' kelimesiyle ifade edilir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q14",
-                      "text": "\"Mein Wörterbuch ist ______.\" (Sarı) cümlesinde boşluğa yazılması gereken renk adı hangisidir?",
-                      "options": [
-                        "grün",
-                        "gelb",
-                        "blau",
-                        "schwarz"
-                      ],
-                      "answer": 1,
-                      "explanation": "Renk Bilgisi, Almancada sarı rengin karşılığı 'gelb' kelimesidir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q15",
-                      "text": "Karmaşık verilen \"r - o - t\" harflerinin oluşturduğu renk Türkçe hangisidir?",
-                      "options": [
-                        "Mavi",
-                        "Sarı",
-                        "Kırmızı",
-                        "Siyah"
-                      ],
-                      "answer": 2,
-                      "explanation": "Renkler, \"rot\" kelimesi Almancada kırmızı anlamına gelmektedir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q16",
-                      "text": "\"Mavi\" ve \"Siyah\" renklerinin Almanca karşılıkları sırasıyla hangi şıkta doğru verilmiştir?",
-                      "options": [
-                        "grün / gelb",
-                        "weiß / rot",
-                        "grau / braun",
-                        "blau / schwarz"
-                      ],
-                      "answer": 3,
-                      "explanation": "Renk Kelimeleri, Almancada mavi 'blau', siyah ise 'schwarz' demektir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q17",
-                      "text": "Gün isimlerinden önce (örneğin Montag) zaman bildirmek için hangi edat kullanılır?",
-                      "options": [
-                        "am",
-                        "um",
-                        "in",
-                        "im"
-                      ],
-                      "answer": 0,
-                      "explanation": "Zaman Edatı, Almancada gün isimlerinin önünde zaman belirtirken \"am\" edatı kullanılır (ör. am Montag).",
-                      "year": null
-                    },
-                    {
-                      "id": "q18",
-                      "text": "Dienstag (Salı) gününden hemen sonra gelen gün hangisidir?",
-                      "options": [
-                        "der Montag",
-                        "der Mittwoch",
-                        "der Donnerstag",
-                        "der Freitag"
-                      ],
-                      "answer": 1,
-                      "explanation": "Haftanın Günleri, Salı (Dienstag) gününü Çarşamba (der Mittwoch) takip eder.",
-                      "year": null
-                    },
-                    {
-                      "id": "q19",
-                      "text": "\"Louisa ______ am Montag Biologie.\" cümlesinde haben fiilinin doğru çekimi hangisidir?",
-                      "options": [
-                        "habe",
-                        "hast",
-                        "hat",
-                        "haben"
-                      ],
-                      "answer": 2,
-                      "explanation": "Haben Fiili, 3. tekil şahıs (er/sie/es) için 'haben' fiili 'hat' olarak çekimlenir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q20",
-                      "text": "\"______ hast du Deutsch?\" - \"Ich habe am Montag Deutsch.\" diyaloğundaki soru kelimesi hangisidir?",
-                      "options": [
-                        "Was",
-                        "Wie",
-                        "Wer",
-                        "Wann"
-                      ],
-                      "answer": 3,
-                      "explanation": "Soru Kalıpları, Zaman bildiren cevaplar (\"am Montag\") için ne zaman anlamına gelen \"Wann\" soru kelimesi kullanılır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q21",
-                      "text": "Sayılar ve hesaplamalarla ilgili dersin Almanca karşılığı nedir?",
-                      "options": [
-                        "Mathematik",
-                        "Musik",
-                        "Geschichte",
-                        "Kunst"
-                      ],
-                      "answer": 0,
-                      "explanation": "Ders İsimleri, Matematik dersi Almancada 'Mathematik' (kısaca Mathe) olarak adlandırılır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q22",
-                      "text": "Almancada Erdkunde dersinin Türkçe karşılığı hangisidir?",
-                      "options": [
-                        "Biyoloji",
-                        "Coğrafya",
-                        "Tarih",
-                        "Fizik"
-                      ],
-                      "answer": 1,
-                      "explanation": "Ders Terimleri, Almancada 'Erdkunde' Coğrafya dersine karşılık gelir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q23",
-                      "text": "Geschichte dersinin Türkçe anlamı nedir?",
-                      "options": [
-                        "Kimya",
-                        "Biyoloji",
-                        "Tarih",
-                        "Resim"
-                      ],
-                      "answer": 2,
-                      "explanation": "Okul Dersleri, 'Geschichte' kelimesi Tarih dersini ifade etmektedir.",
+                      "explanation": "Sonra Görüşme Vedası: Aynı gün içinde daha sonra görüşüleceğini belirten kelime grubu \"Bis später!\" ifadesidir.",
                       "year": null
                     },
                     {
                       "id": "q24",
-                      "text": "\"Ich ______ Geschichte spannend.\" cümlesinde finden fiilinin 'ich' zamirine göre doğru çekimi hangisidir?",
+                      "text": "Samimi iletişimde ikincil kişiye \"sen\" diye hitap ederken kullanılan Almanca şahıs zamiri aşağıdakilerden hangisidir?",
                       "options": [
-                        "findest",
-                        "findet",
-                        "finden",
-                        "finde"
+                        "ich",
+                        "du",
+                        "er",
+                        "Sie"
                       ],
-                      "answer": 3,
-                      "explanation": "Finden Çekimi, 'Ich' (ben) özneli cümlelerde 'finden' fiili 'finde' biçimini alır.",
+                      "answer": 1,
+                      "explanation": "Şahıs Zamiri (Sen): İkinci tekil şahıs samimi hitap zamiri \"du\" kelimesidir.",
                       "year": null
                     },
                     {
                       "id": "q25",
-                      "text": "\"Wie ______ du Biologie?\" sorusunda finden fiili 'du' zamirine göre nasıl çekimlenir?",
+                      "text": "Karşısındaki kişiye doğrudan \"Sen kimsin?\" sorusunu yöneltmek isteyen biri aşağıdaki Almanca cümlelerden hangisini tercih etmelidir?",
                       "options": [
-                        "findest",
-                        "finde",
-                        "findet",
-                        "finden"
-                      ],
-                      "answer": 0,
-                      "explanation": "Fiil Çekim Kuralları, 'du' öznesiyle çekimlenirken 'finden' fiili -est takısı alarak 'findest' olur.",
-                      "year": null
-                    },
-                    {
-                      "id": "q26",
-                      "text": "Almancada langweilig (sıkıcı) sıfatının zıt anlamlısı hangisidir?",
-                      "options": [
-                        "schwer",
-                        "spannend",
-                        "schlecht",
-                        "alt"
-                      ],
-                      "answer": 1,
-                      "explanation": "Sıfatlar, 'Langweilig' (sıkıcı) kelimesinin zıt anlamlısı 'spannend' (heyecanlı/sürükleyici) kelimesidir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q27",
-                      "text": "\"Ich finde Physik schwer.\" cümlesindeki schwer sıfatının Türkçe karşılığı hangisidir?",
-                      "options": [
-                        "Kolay",
-                        "Eğlenceli",
-                        "Zor",
-                        "Önemsiz"
-                      ],
-                      "answer": 2,
-                      "explanation": "Ders Değerlendirmeleri, Almancada 'schwer' sıfatı zor anlamına gelmektedir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q28",
-                      "text": "\"Magst du Deutsch?\" sorusuna verilecek olumlu cevap hangisidir?",
-                      "options": [
-                        "Nein, ich mag Deutsch.",
-                        "Ja, ich finde Deutsch langweilig.",
-                        "Nein, Deutsch ist gut.",
-                        "Ja, ich mag Deutsch."
-                      ],
-                      "answer": 3,
-                      "explanation": "Mögen Kullanımı, 'Magst du...?' sorusuna olumlu yanıt verirken \"Ja, ich mag...\" kalıbı tercih edilir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q29",
-                      "text": "\"Mein ______ ist Informatik.\" cümlesinde \"En sevdiğim ders\" anlamını tamamlayan sözcük hangisidir?",
-                      "options": [
-                        "Lieblingsfach",
-                        "Lieblingsfarbe",
-                        "Stundenplan",
-                        "Schulsachen"
-                      ],
-                      "answer": 0,
-                      "explanation": "Favori Ders, Almancada en çok sevilen ders 'Lieblingsfach' kelimesiyle ifade edilir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q30",
-                      "text": "\"Ich spiele ______ Gitarre.\" (Gitar çalmayı severim) cümlesinde eylemi severek yapmayı belirten zarf hangisidir?",
-                      "options": [
-                        "sehr",
-                        "gern",
-                        "nicht",
-                        "am"
-                      ],
-                      "answer": 1,
-                      "explanation": "Gern Zarfı, Almancada bir eylemi severek/isteleyerek yapmayı belirtmek için fiilden sonra 'gern' getirilir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q31",
-                      "text": "Resim çizme ve boyama faaliyetlerinin yürütüldüğü okul kulübünün (AG) adı nedir?",
-                      "options": [
-                        "Theater-AG",
-                        "Sport-AG",
-                        "Kunst-AG",
-                        "Musik-AG"
-                      ],
-                      "answer": 2,
-                      "explanation": "Okul Kulüpleri, Resim ve görsel sanatların yapıldığı kulüp 'Kunst-AG' olarak bilinir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q32",
-                      "text": "\"Gitarre spielen\" ve \"Schwimmen\" ifadelerinin Türkçe karşılıkları sırasıyla hangisidir?",
-                      "options": [
-                        "Piyano çalmak / Koşmak",
-                        "Şarkı söylemek / Dans etmek",
-                        "Resim yapmak / Patinaj yapmak",
-                        "Gitar çalmak / Yüzmek"
-                      ],
-                      "answer": 3,
-                      "explanation": "Aktiviteler, 'Gitarre spielen' gitar çalmak, 'schwimmen' ise yüzmek anlamına gelir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q33",
-                      "text": "Öğretmenin tekil bir öğrenciye \"Ayağa kalk!\" derken kullandığı emir formu hangisidir?",
-                      "options": [
-                        "Steh auf!",
-                        "Seid leise!",
-                        "Lies!",
-                        "Schreib!"
-                      ],
-                      "answer": 0,
-                      "explanation": "Emir Kipi (Imperativ), Tekil şahsa verilen \"Ayağa kalk!\" emri Almancada 'Steh auf!' biçimindedir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q34",
-                      "text": "Sınıf içinde kullanılan \"Sei leise!\" komutunun Türkçe karşılığı nedir?",
-                      "options": [
-                        "Oku!",
-                        "Sessiz ol!",
-                        "Gel!",
-                        "Yaz!"
-                      ],
-                      "answer": 1,
-                      "explanation": "Sınıf Komutları, 'Sei leise!' ifadesi Türkçe \"Sessiz ol!\" demektir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q35",
-                      "text": "\"Lies!\" ve \"Schreib!\" komutlarının Türkçe karşılıkları hangi seçenekte sırasıyla verilmiştir?",
-                      "options": [
-                        "Gel! / Git!",
-                        "Kalk! / Otur!",
-                        "Oku! / Yaz!",
-                        "Dinle! / Konuş!"
-                      ],
-                      "answer": 2,
-                      "explanation": "Emir Cümleleri, 'Lies!' \"Oku!\", 'Schreib!' ise \"Yaz!\" komutuna karşılık gelir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q36",
-                      "text": "Almancada \"Wann ist die Kunst-AG?\" sorusunun Türkçe anlamı nedir?",
-                      "options": [
-                        "Sanat kulübünde ne yapıyorsunuz?",
-                        "Sanat kulübünü nasıl buluyorsun?",
-                        "Sanat kulübüne kimler gidiyor?",
-                        "Sanat kulübü ne zaman?"
-                      ],
-                      "answer": 3,
-                      "explanation": "Soru Kalıpları, 'Wann' ne zaman anlamına geldiği için cümle \"Sanat kulübü ne zaman?\" demektir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q37",
-                      "text": "Almancada haftasonunu ifade eden das Wochenende terimi hangi iki günü kapsar?",
-                      "options": [
-                        "Samstag und Sonntag",
-                        "Montag und Dienstag",
-                        "Donnerstag und Freitag",
-                        "Mittwoch und Donnerstag"
-                      ],
-                      "answer": 0,
-                      "explanation": "Haftasonu Günleri, 'das Wochenende' Cumartesi (Samstag) ve Pazar (Sonntag) günlerini ifade eder.",
-                      "year": null
-                    },
-                    {
-                      "id": "q38",
-                      "text": "\"Ödev yapmak\" anlamına gelen Almanca eylem kalıbı hangisidir?",
-                      "options": [
-                        "Vokabeln lernen",
-                        "Hausaufgaben machen",
-                        "Computerspiele spielen",
-                        "Musik hören"
-                      ],
-                      "answer": 1,
-                      "explanation": "Eylemler, 'Hausaufgaben machen' ödev yapmak anlamına gelen eylem kalıbıdır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q39",
-                      "text": "\"Ich finde Chemie spannend.\" cümlesinin Türkçe karşılığı hangisidir?",
-                      "options": [
-                        "Kimya dersini zor buluyorum.",
-                        "Kimya dersini sıkıcı buluyorum.",
-                        "Kimya dersini heyecan verici/ilgi çekici buluyorum.",
-                        "Kimya dersini önemsiz buluyorum."
-                      ],
-                      "answer": 2,
-                      "explanation": "Cümle Anlamı, 'spannend' heyecan verici/sürükleyici anlamına geldiğinden cümle \"Kimya dersini heyecan verici buluyorum\" demektir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q40",
-                      "text": "\"Wir zeichnen und malen Bilder.\" cümlesi ne anlama gelmektedir?",
-                      "options": [
-                        "Müzik dinliyor ve şarkı söylüyoruz.",
-                        "Ders çalışıyor ve ödev yapıyoruz.",
-                        "Tiyatro oynuyor ve okuyoruz.",
-                        "Çizim yapıyor ve resim boyuyoruz."
-                      ],
-                      "answer": 3,
-                      "explanation": "Aktivite Tanımı, 'zeichnen' çizim yapmak, 'malen' ise resim yapmak/boyamak anlamına gelir.",
-                      "year": null
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "usugz7b",
-              "title": "Die Gesellschaft",
-              "single": true,
-              "topics": [
-                {
-                  "id": "t9jqdfw",
-                  "title": "Die Gesellschaft",
-                  "objective": "■ über die Familienmitglieder sprechen (Alter, Berufe)  ■ das Aussehen beschreiben",
-                  "summary": {
-                    "type": "html",
-                    "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg10i9MNj_zSbRl74GgMo5NHiaJf6Fo8U1UhoWaP33ftnWv_xDmzehEla3tPCcdh3HzzxOB30kO0sSuGI_JQgNhE2UYdgZfjdLHTy0qV2sNigTrZypuhGl3zGMfY8v2fEXqy4JNlTfs64dGWQIraewRWS1HCJr064H1YxzA4Hk86hXBgw/s1600/1.png\">"
-                  },
-                  "video": {
-                    "provider": "youtube",
-                    "id": "-GtGLsHCTV4"
-                  },
-                  "questions": [
-                    {
-                      "id": "q1",
-                      "text": "Örnek Metin: Sofia ailesini tanıtırken şöyle demektedir: *'Mein Name ist Sofia. Ich bin 15 Jahre alt und besuche die Realschule. Mein Vater heißt Udo und ist ein Lehrer. Meine Mutter heißt Ingrid. Wir wohnen in Düsseldorf.'*<br><br>Metinde verilen bilgilere göre, Sofia'nın babasının mesleği ve ailesiyle yaşadığı şehir aşağıdakilerden hangisidir?",
-                      "options": [
-                        "Lehrer - Düsseldorf",
-                        "Arzt - Münster",
-                        "Krankenpfleger - Aachen",
-                        "Architekt - Düsseldorf"
-                      ],
-                      "answer": 0,
-                      "explanation": "Anahtar Kavram: Metin İçi Bilgi. Sofia babasının öğretmen (*Lehrer*) olduğunu ve Düsseldorf'ta yaşadıklarını belirtmiştir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q2",
-                      "text": "Örnek Metin: Sofia akrabalarını anlatmaya devam etmektedir: *'Onkel Manfred und Tante Julia wohnen auch in Münster. Onkel Manfred und mein Vater sind Brüder. Onkel Manfred hat keine Kinder.'*<br><br>Bu metne göre Amca Manfred ile ilgili verilen bilgilerden hangisi doğrudur?",
-                      "options": [
-                        "Düsseldorf'ta Realschule'de öğretmendir.",
-                        "İki kız çocuğu vardır.",
-                        "Sofia'nın babası Udo ile kardeştir ve hiç çocuğu yoktur.",
-                        "Sofia'nın annesi Ingrid'in erkek kardeşidir."
-                      ],
-                      "answer": 2,
-                      "explanation": "Anahtar Kavram: Akrabalık İlişkileri. Onkel Manfred ile baba Udo kardeştir ve Manfred'in çocuğu yoktur (*hat keine Kinder*).",
-                      "year": null
-                    },
-                    {
-                      "id": "q3",
-                      "text": "Bilgi Notu: Almancada *haben* (sahip olmak) fiili nesnesini *Akkusativ* yapar. Eril kelimelerde (*der*) *einen/keinen*, dişil kelimelerde (*die*) *eine/keine*, nötr kelimelerde (*das*) *ein/kein* kullanılır.<br><br>*'Ich habe _______ Bruder und _______ Schwester.'* cümlesindeki boşluklara sırasıyla hangi tanımlıklar gelmelidir?",
-                      "options": [
-                        "einen / ein",
-                        "ein / eine",
-                        "einen / eine",
-                        "eine / einen"
-                      ],
-                      "answer": 2,
-                      "explanation": "Anahtar Kavram: Akkusativ Nesne Kullanımı. 'Bruder' eril (*der*) olduğu için *einen*, 'Schwester' dişil (*die*) olduğu için *eine* biçimini alır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q4",
-                      "text": "Bilgi Notu: Almancada özel isimlerin sonuna '-s' takısı getirilerek iyelik hali (*Genitiv*) oluşturulur (Örn: *Pauls Eltern* = Paul'ün anne-babası).<br><br>Buna göre 'Udo'nun kızı' ve 'Sofia'nın annesi' ifadelerinin Almanca doğru karşılığı aşağıdakilerden hangisidir?",
-                      "options": [
-                        "Udo Tochter / Sofia Mutter",
-                        "Udon Tochter / Sofien Mutter",
-                        "Udoes Tochter / Sofiased Mutter",
-                        "Udos Tochter / Sofias Mutter"
-                      ],
-                      "answer": 3,
-                      "explanation": "Anahtar Kavram: Genitiv '-s' Takısı. Özel isimlerin sonuna `-s` eklenerek iyelik bildirilir (*Udos Tochter*, *Sofias Mutter*).",
-                      "year": null
-                    },
-                    {
-                      "id": "q5",
-                      "text": "Bilgi Notu: Almancada toplu akrabalık terimleri şunlardır: *die Eltern* (anne-baba), *die Großeltern* (büyükanne-büyükbaba), *die Geschwister* (kardeşler) ve *die Enkelkinder* (torunlar).<br><br>Aşağıdaki eşleştirmelerden hangisi bu toplu terimlerin bileşenlerini yanlış vermiştir?",
-                      "options": [
-                        "die Enkelkinder = der Onkel + die Tante",
-                        "die Geschwister = der Bruder + die Schwester",
-                        "die Eltern = der Vater + die Mutter",
-                        "die Großeltern = der Großvater + die Großmutter"
-                      ],
-                      "answer": 0,
-                      "explanation": "Anahtar Kavram: Aile Kelime Bilgisi. *die Enkelkinder* torunlar demektir (*der Enkel + die Enkelin*). *Onkel ve Tante* ise amca/dayı ve hala/teyzedir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q6",
-                      "text": "Bilgi Notu: Almanca sayılarda 20 ve üzerindeki onluk sayılar kurulurken basamak ifadeleri özel yazılışlara sahiptir (Örn: 30 = *dreißig*, 40 = *vierzig*, 60 = *sechzig*, 70 = *siebzig*).<br><br>Buna göre 60 ve 70 sayılarının doğru yazılışı hangisidir?",
-                      "options": [
-                        "sechszig / siebenzig",
-                        "sechzehn / siebzehn",
-                        "sechster / siebter",
-                        "sechzig / siebzig"
-                      ],
-                      "answer": 3,
-                      "explanation": "Anahtar Kavram: Onluk Sayıların Yazılışı. 60 sayısı 'sechzig' (s düşer), 70 sayısı ise 'siebzig' (en düşer) şeklinde yazılır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q7",
-                      "text": "Örnek E-posta: Tuna şöyle yazmaktadır: *'Wir sind Geschwister und heißen Tuna und Merve. Unsere Eltern heißen Selim und Cemre. Vater ist 55 und Mutter ist 48 Jahre alt. Tante heißt Semra und ihr Mann heißt Nedim. Sie haben zwei Kinder und sie heißen Levent und Zeynep.'*<br><br>Bu metne göre aşağıdakilerden hangisi yanlıştır?",
-                      "options": [
-                        "Tuna ve Merve kardeştir.",
-                        "Levent ve Zeynep, Tuna'nın anne ve babasıdır.",
-                        "Tuna'nın babası Selim 55 yaşındadır.",
-                        "Teyze Semra'nın eşinin adı Nedim'dir."
-                      ],
-                      "answer": 1,
-                      "explanation": "Anahtar Kavram: Soy Ağacı Analizi. Levent ve Zeynep teyzenin çocuklarıdır, yani Tuna ve Merve'nin kuzenleridir (*Cousins*).",
-                      "year": null
-                    },
-                    {
-                      "id": "q8",
-                      "text": "Örnek Metin: Tuna'nın e-postasında şu bilgi verilmektedir: *'Recep und Beyhan sind Großeltern.'*<br><br>Buna göre Merve ve Tuna'nın dedesi ile babaannesinin/anneannesinin isimleri aşağıdakilerden hangisidir?",
-                      "options": [
-                        "Selim und Cemre",
-                        "Levent und Zeynep",
-                        "Recep und Beyhan",
-                        "Heinz und Dagmar"
-                      ],
-                      "answer": 2,
-                      "explanation": "Anahtar Kavram: Metin İçi Kişi Tespiti. Metinde büyükanne ve büyükbabalarının Recep ve Beyhan olduğu açıklanmıştır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q9",
-                      "text": "Bilgi Notu: Almancada *wir* (biz) şahsı için iyelik zamiri eril/nötr isimlerde *unser*, dişil ve çoğul isimlerde *unsere* kullanılır.<br><br>'Bizim kızlarımız hukuk okuyor' cümlesinde 'Töchter' (çoğul) kelimesinin önüne hangi iyelik zamiri gelmelidir?",
-                      "options": [
-                        "Unsere",
-                        "Unser",
-                        "Euer",
-                        "Eure"
-                      ],
-                      "answer": 0,
-                      "explanation": "Anahtar Kavram: Çoğul İyelik Zamiri. 'Töchter' çoğul bir kelime olduğu için *wir* zamirinin iyelik hali *unsere* olur.",
-                      "year": null
-                    },
-                    {
-                      "id": "q10",
-                      "text": "Bilgi Notu: *ihr* (siz - çoğul) şahıs zamirinin iyelik hali eril ve nötr isimlerle *euer*, dişil ve çoğul isimlerle *eure* olur.<br><br>'Sizin kız kardeşinizin adı nedir?' sorusundaki *'Wie heißt _______ Schwester? (ihr)'* cümlesinde boşluğa ne gelmelidir?",
-                      "options": [
-                        "euer",
-                        "eure",
-                        "ihr",
-                        "Ihre"
-                      ],
-                      "answer": 1,
-                      "explanation": "Anahtar Kavram: *ihr* Şahsının İyelik Hali. 'Schwester' dişil (*die*) olduğu için *ihr* şahsının iyelik zamiri *eure* şeklinde çekimlenir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q11",
-                      "text": "Bilgi Notu: Eril meslek isimleri dişil yapılırken sonuna '-in' takısı eklenir ve kökteki 'a, o, u' harfleri umlaut alabilir (*der Arzt -> die Ärztin*, *der Anwalt -> die Anwältin*, *der Koch -> die Köchin*).<br><br>Buna göre 'erkek avukat' (der Anwalt) kelimesinin dişil karşılığı aşağıdakilerden hangisidir?",
-                      "options": [
-                        "die Anwalterin",
-                        "die Anwalt",
-                        "die Anwältin",
-                        "die Anwälten"
-                      ],
-                      "answer": 2,
-                      "explanation": "Anahtar Kavram: Dişil Meslek Türetimi. 'der Anwalt' kelimesi dişil yapılırken 'a' harfi umlaut alarak 'ä' olur ve '-in' takısı eklenir: *die Anwältin*.",
-                      "year": null
-                    },
-                    {
-                      "id": "q12",
-                      "text": "Bilgi Notu: Meslekler ve çalışma yerleri eşleştirildiğinde her meslek grubunun kendine özgü bir çalışma mekânı (*Arbeitsstelle*) bulunur.<br><br>Aşağıdaki meslek ve çalışma mekânı eşleştirmelerinden hangisi yanlıştır?",
-                      "options": [
-                        "der Apotheker -> die Apotheke",
-                        "der Kellner -> das Restaurant",
-                        "der Tierarzt -> die Tierarztpraxis",
-                        "der Lehrer -> die Feuerwehr"
-                      ],
-                      "answer": 3,
-                      "explanation": "Anahtar Kavram: Çalışma Mekânları. Öğretmenin (*Lehrer*) çalışma mekânı okuldur (*die Schule*). *die Feuerwehr* ise itfaiyedir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q13",
-                      "text": "Örnek İfade: *'Ich bin Martin. Meine Arbeitsstelle ist die Apotheke. Ich verkaufe Medikamente.'*<br><br>Martin'in yaptığı işe ve çalıştığı yere bakarak mesleği aşağıdakilerden hangisidir?",
-                      "options": [
-                        "der Tierarzt",
-                        "der Apotheker",
-                        "der Koch",
-                        "der Kellner"
-                      ],
-                      "answer": 1,
-                      "explanation": "Anahtar Kavram: Meslek Tanımı. Eczanede (*Apotheke*) çalışan ve ilaç satan (*verkaufe Medikamente*) kişi eczacıdır (*Apotheker*).",
-                      "year": null
-                    },
-                    {
-                      "id": "q14",
-                      "text": "Örnek İfade: Bir çalışan şöyle demektedir: *'Ich lösche Brände. Ich bin eine Feuerwehrfrau. Meine Arbeitsstelle ist die Feuerwehr.'*<br><br>Bu kişinin yaptığı temel eylem aşağıdakilerden hangisidir?",
-                      "options": [
-                        "Yangın söndürmek (Brände löschen)",
-                        "Yemek pişirmek (kochen)",
-                        "Saç kesmek (Haare schneiden)",
-                        "İlaç satmak (Medikamente verkaufen)"
-                      ],
-                      "answer": 0,
-                      "explanation": "Anahtar Kavram: Mesleki Eylemler. İtfaiyeci kadın (*Feuerwehrfrau*) yangın söndürme (*Brände löschen*) eylemini gerçekleştirir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q15",
-                      "text": "Örnek İfade: Bir çalışan görevini şöyle anlatmaktadır: *'Das ist eine Firma. Ich bin eine Sekretärin. Ich telefoniere viel und schreibe E-Mails.'*<br><br>Bu metne göre sekreterin çalıştığı yer ve yürüttüğü işler hangisinde doğru verilmiştir?",
-                      "options": [
-                        "Hastane - Hastaları muayene etmek",
-                        "Restoran - Yemek servis etmek",
-                        "Şirket (Firma) - Telefon görüşmesi yapmak ve e-posta yazmak",
-                        "Okul - Matematik öğretmek"
-                      ],
-                      "answer": 2,
-                      "explanation": "Anahtar Kavram: Çalışma Ortamı ve Görevler. Sekreter bir şirkette (*Firma*) çalışır, telefonla konuşur ve e-posta yazar.",
-                      "year": null
-                    },
-                    {
-                      "id": "q16",
-                      "text": "Örnek Tanıtım Metni: Sabine anlatmaktadır: *'Meine Mutter heißt Fiona und ist 46 Jahre alt. Sie ist Ärztin. Sie untersucht die Patienten... Mein Vater ist Otto. Er ist 49 Jahre alt und ist Architekt. Er plant Häuser...'* <br><br>Sabine'in annesi Fiona'nın mesleği ve yaptığı iş nedir?",
-                      "options": [
-                        "Gazetecidir - Haber yazar.",
-                        "Mimardır - Ev planlar.",
-                        "Hasta bakıcıdır - Aachen'da çalışır.",
-                        "Doktordur - Hastaları muayene eder (untersucht die Patienten)."
-                      ],
-                      "answer": 3,
-                      "explanation": "Anahtar Kavram: Okuduğunu Anlama. Metinde Fiona'nın 46 yaşında bir doktor (*Ärztin*) olduğu ve hastaları muayene ettiği belirtilmiştir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q17",
-                      "text": "Örnek Tanıtım Metni: Sabine'in metninde babası Otto için şu bilgiler verilmektedir: *'Mein Vater ist Otto. Er ist 49 Jahre alt und ist Architekt. Er plant Häuser und mag seine Arbeit.'*<br><br>Buna göre babası Otto'nun yaşı ve mesleki görevi aşağıdakilerden hangisidir?",
-                      "options": [
-                        "49 yaşında - Ev planlamak (Häuser planen)",
-                        "46 yaşında - İlaç satmak",
-                        "26 yaşında - Röportaj yapmak",
-                        "24 yaşında - Hasta bakmak"
-                      ],
-                      "answer": 0,
-                      "explanation": "Anahtar Kavram: Metin İçi Detay. Babası Otto 49 yaşındadır ve mimar (*Architekt*) olarak evler planlamaktadır (*plant Häuser*).",
-                      "year": null
-                    },
-                    {
-                      "id": "q18",
-                      "text": "Örnek Tanıtım Metni: Sabine kardeşini anlatırken şöyle demektedir: *'Mein Bruder ist 24 Jahre alt und er heißt Lukas. Er ist ein Krankenpfleger und arbeitet in Aachen.'*<br><br>Metne göre Sabine'in kardeşi Lukas'ın mesleği ve çalıştığı şehir hangisidir?",
-                      "options": [
-                        "Arzt - Düsseldorf",
-                        "Krankenpfleger - Aachen",
-                        "Journalist - Münster",
-                        "Pilot - München"
-                      ],
-                      "answer": 1,
-                      "explanation": "Anahtar Kavram: Kişi ve Mekân Bilgisi. Lukas 24 yaşında bir erkek hasta bakıcıdır (*Krankenpfleger*) ve Aachen'da çalışmaktadır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q19",
-                      "text": "Bilgi Notu: Meslekler ve yürütülen eylemler eşleşir: *Bäcker -> Brot backen*, *Pilot -> Flugzeuge steuern*, *Friseur -> Haare schneiden*, *Kellner -> Essen servieren*.<br><br>Buna göre 'Flugzeuge steuern' (uçak yönetmek/kullanmak) eylemini gerçekleştiren meslek hangisidir?",
-                      "options": [
-                        "der Bäcker",
-                        "der Kellner",
-                        "der Pilot",
-                        "der Tierarzt"
-                      ],
-                      "answer": 2,
-                      "explanation": "Anahtar Kavram: Meslek ve Eylem Uyumu. Uçak kullanan/yöneten meslek sahibi pilottur (*der Pilot*).",
-                      "year": null
-                    },
-                    {
-                      "id": "q20",
-                      "text": "Bilgi Notu: Gazetecilik (*Journalist/Journalistin*) mesleğini yapan kişilerin temel görevleri arasında röportaj yapmak ve haber/rapor yazmak yer alır.<br><br>Bu görevi Almanca ifade eden *'Ich mache Interviews und schreibe Berichte.'* cümlesini kuran kişinin mesleği hangisidir?",
-                      "options": [
-                        "der Mechaniker",
-                        "der Gärtner",
-                        "die Verkäuferin",
-                        "die Journalistin / der Journalist"
-                      ],
-                      "answer": 3,
-                      "explanation": "Anahtar Kavram: Mesleki Eylemler. Röportaj yapmak (*Interviews machen*) ve rapor/haber yazmak (*Berichte schreiben*) gazetecinin görevidir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q21",
-                      "text": "Bilgi Notu: Yüz organları Almancada şu artikellerle anılır: *das Auge* (göz), *die Nase* (burun), *der Mund* (ağız), *die Lippen* (dudaklar).<br><br>Buna göre 'göz' ve 'ağız' kelimelerinin Almanca karşılıkları artikelleriyle birlikte hangisinde doğru verilmiştir?",
-                      "options": [
-                        "das Auge / der Mund",
-                        "die Nase / die Lippen",
-                        "das Ohr / der Kopf",
-                        "die Haare / das Gesicht"
-                      ],
-                      "answer": 0,
-                      "explanation": "Anahtar Kavram: Yüz Organları ve Artikelleri. 'Göz' kelimesi *das Auge*, 'ağız' kelimesi ise *der Mund* olarak tanımlanır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q22",
-                      "text": "Bilgi Notu: Yüz şekillerini tanımlamak için Almancada *oval* (oval), *eckig* (köşeli), *rund* (yuvarlak) ve *schmal* (dar/ince) sıfatları kullanılır.<br><br>Köşeli bir yüz yapısını ifade etmek isteyen biri hangi sıfatı tercih etmelidir?",
-                      "options": [
-                        "rund",
-                        "eckig",
-                        "oval",
-                        "schmal"
-                      ],
-                      "answer": 1,
-                      "explanation": "Anahtar Kavram: Yüz Şekli Sıfatları. 'eckig' kelimesi Türkçe 'köşeli' anlamına gelmektedir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q23",
-                      "text": "Bilgi Notu: Saç tiplerini betimlerken *glatt* (düz), *lockig* (kıvırcık), *kurz* (kısa) ve *lang* (uzun) sıfatlarından yararlanılır.<br><br>'Ihre Haare sind kurz und lockig.' cümlesinin Türkçe anlamı aşağıdakilerden hangisidir?",
-                      "options": [
-                        "Onun saçları uzun ve düzdür.",
-                        "Onun saçları kısa ve kıvırcıktır.",
-                        "Onun saçları siyah ve uzundur.",
-                        "Onun saçları sarı ve dalgalıdır."
-                      ],
-                      "answer": 1,
-                      "explanation": "Anahtar Kavram: Saç Sıfatları. 'kurz' kısa, 'lockig' kıvırcık demektir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q24",
-                      "text": "Bilgi Notu: Almancada *tragen* (giymek/takmak) fiili kök ünlüsü değişen bir fiildir. Tekil şahıslarda kökteki 'a' harfi 'ä' olur: *ich trage, du trägst, er/sie/es trägt*.<br><br>Buna göre 'Meryem bir başörtüsü takıyor' cümlesindeki boşluğa fiilin hangi çekimi gelmelidir?<br>*'Meryem _______ ein Kopftuch.'*",
-                      "options": [
-                        "trage",
-                        "trägst",
-                        "tragen",
-                        "trägt"
-                      ],
-                      "answer": 3,
-                      "explanation": "Anahtar Kavram: *tragen* Fiil Çekimi. 'Meryem' 3. tekil şahıs (*sie*) olduğu için düzensiz fiil *trägt* biçimini alır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q25",
-                      "text": "Örnek Metin: *'Jürgen ist mein Vater. Er ist 1,65 m groß und schlank. Sein Gesicht ist oval. Seine Haare sind blond. Seine Augen sind blau. Sein Mund ist klein. Seine Nase ist groß.'*<br><br>Bu parçaya göre babası Jürgen'in saç ve göz rengi hangisinde doğru verilmiştir?",
-                      "options": [
-                        "Sarışın (blond) saç - Mavi (blau) göz",
-                        "Siyah saç - Yeşil göz",
-                        "Kahverengi saç - Siyah göz",
-                        "Kızıl saç - Mavi göz"
-                      ],
-                      "answer": 0,
-                      "explanation": "Anahtar Kavram: Fiziksel Betimleme. Metinde Jürgen'in saçlarının sarı (*blond*) ve gözlerinin mavi (*blau*) olduğu belirtilmiştir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q26",
-                      "text": "Örnek Metin: *'Nicole ist meine Mutter. Sie ist vollschlank. Ihre Haare sind schwarz, lang und glatt. Ihr Gesicht ist eckig. Ihr Mund ist groß. Ihre Augen sind grün.'*<br><br>Metne göre anne Nicole'ün vücut yapısı (*Figur*) ve saç tipi aşağıdakilerden hangisidir?",
-                      "options": [
-                        "Zayıf (schlank) / Kısa saçlar",
-                        "Şişman (dick) / Sarı saçlar",
-                        "Balık etli-dolgun (vollschlank) / Siyah, uzun ve düz saçlar",
-                        "Minyon / Kahverengi saçlar"
-                      ],
-                      "answer": 2,
-                      "explanation": "Anahtar Kavram: Fiziksel Niteleme. Metinde Nicole için 'vollschlank' (balık etli/dolgun) ve saçları için 'schwarz, lang und glatt' (siyah, uzun, düz) ifadeleri kullanılmıştır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q27",
-                      "text": "Örnek Metin: *'Stefanie ist meine Schwester. Sie ist dick. Ihre Haare sind kurz, lockig und braun. Ihr Gesicht ist rund. Ihre Nase ist spitz.'*<br><br>Metindeki bilgilere dayanarak Stefanie'nin burnu (*Nase*) ve yüz yapısı (*Gesicht*) nasıldır?",
-                      "options": [
-                        "Büyük burun - Oval yüz",
-                        "Sivri burun (spitz) - Yuvarlak yüz (rund)",
-                        "Küçük burun - Dar yüz",
-                        "Uzun burun - Köşeli yüz"
-                      ],
-                      "answer": 1,
-                      "explanation": "Anahtar Kavram: Organ Niteleme Sıfatları. Stefanie'nin burnu sivri (*spitz*), yüzü ise yuvarlaktır (*rund*).",
-                      "year": null
-                    },
-                    {
-                      "id": "q28",
-                      "text": "Örnek Metin: *'Das ist Meryem... Sie kommt aus Türkiye und trägt ein Kopftuch. Sie ist dünn. Ihre Nase ist lang. Ihr Gesicht ist schmal. Ihre Augen sind schwarz. Ihre Beine sind kurz und ihre Arme sind dünn.'*<br><br>Meryem ile ilgili parçada verilen ifadelerden hangisi yanlıştır?",
-                      "options": [
-                        "Türkiye'den gelmektedir ve başörtüsü takmaktadır.",
-                        "Yüzü dar (schmal) ve gözleri siyahtır.",
-                        "Zayıf/ince (dünn) bir yapıya sahiptir.",
-                        "Bacakları uzun, kolları ise kalındır."
-                      ],
-                      "answer": 3,
-                      "explanation": "Anahtar Kavram: Metin İçi Yanlış Bilgi Tespiti. Metinde Meryem'in bacaklarının kısa (*Beine sind kurz*) ve kollarının ince (*Arme sind dünn*) olduğu belirtilmiştir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q29",
-                      "text": "Bilgi Notu: Üçüncü tekil şahıslarda iyelik zamirleri öznenin cinsiyetine göre seçilir: Eril özne (*er*) için *sein/seine*, dişil özne (*sie*) için *ihr/ihre* kullanılır.<br><br>'Mert'in ağzı küçüktür' cümlesini Almanca kurmak için boşluğa ne getirilmelidir?<br>*'_______ Mund ist klein. (Mert)'*",
-                      "options": [
-                        "Sein",
-                        "Ihr",
-                        "Mein",
-                        "Euer"
-                      ],
-                      "answer": 0,
-                      "explanation": "Anahtar Kavram: Eril Şahıs İyelik Zamiri (*Sein*). Mert eril şahıs (*er*) olduğu için onun anlamına gelen iyelik zamiri *Sein* olur.",
-                      "year": null
-                    },
-                    {
-                      "id": "q30",
-                      "text": "Bilgi Notu: Dişil tekil özne (*sie*) için 'onun' derken *ihr/ihre* kullanılır. Eğer tamamlanan kelime çoğul ise *ihre* biçimini alır.<br><br>'Klara'nın gözleri mavidir' ifadesinde 'Augen' çoğul bir kelime olduğuna göre boşluğa ne gelmelidir?<br>*'_______ Augen sind blau. (Klara)'*",
-                      "options": [
-                        "Seine",
-                        "Ihre",
-                        "Eure",
-                        "Meine"
-                      ],
-                      "answer": 1,
-                      "explanation": "Anahtar Kavram: Dişil Şahıs İyelik Zamiri (*Ihre*). Klara dişil şahıs (*sie*) olduğu ve 'Augen' çoğul olduğu için iyelik zamiri *Ihre* biçimini alır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q31",
-                      "text": "Bilgi Notu: Almancada beden boyu ve saç rengi tarif edilirken *groß, klein, braun, blond* gibi sıfatlar kullanılır.<br><br>'Birgit ist klein und ihre Haare sind braun.' cümlesinin Türkçe karşılığı nedir?",
-                      "options": [
-                        "Birgit uzundur ve saçları siyahtır.",
-                        "Birgit orta boyludur ve saçları sarıdır.",
-                        "Birgit kısadır ve saçları kahverengidir.",
-                        "Birgit şişmandır ve saçları kızıldır."
-                      ],
-                      "answer": 2,
-                      "explanation": "Anahtar Kavram: Fiziksel Betimleme Çevirisi. 'klein' kısa boylu/küçük, 'braun' kahverengi demektir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q32",
-                      "text": "Bilgi Notu: *'Aylin ist groß und schlank. Ihre Haare sind lang und schwarz.'*<br><br>Bu cümlede verilen bilgilere göre uzun boylu, zayıf, uzun ve siyah saçlı olan kişi kimdir?",
-                      "options": [
-                        "Sandra",
-                        "Birgit",
-                        "Stefanie",
-                        "Aylin"
-                      ],
-                      "answer": 3,
-                      "explanation": "Anahtar Kavram: Tanımlamadan Kişi Bulma. Verilen fiziksel özellikler (groß, schlank, lang und schwarz) Aylin'e aittir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q33",
-                      "text": "Bilgi Notu: Sabine'in annesi Fiona 46 yaşında, babası Otto 49 yaşındadır. İkisinin yaşları toplamını (46 + 49 = 95) gösteren sayının Almanca yazılışı hangisidir?",
-                      "options": [
-                        "fünfundneunzig",
-                        "sechsundvierzig",
-                        "neunundvierzig",
-                        "fünfundachtzig"
-                      ],
-                      "answer": 0,
-                      "explanation": "Anahtar Kavram: Sayıların Okunuşu ve Hesaplama. 46 + 49 = 95 eder. 95 sayısı Almancada 'fünfundneunzig' şeklinde yazılır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q34",
-                      "text": "Bilgi Notu: *haben* fiili ile olumsuzluk yapılırken nötr kelimelerde (*das Kind*) *kein* kullanılır.<br><br>'Onkel Manfred'in hiç çocuğu yoktur' cümlesindeki boşluğa ne gelmelidir?<br>*'Onkel Manfred hat _______ Kind.'*",
-                      "options": [
-                        "keinen",
-                        "kein",
-                        "keine",
-                        "eine"
-                      ],
-                      "answer": 1,
-                      "explanation": "Anahtar Kavram: Nötr Kelimelerde Akkusativ Olumsuzluk. 'Kind' kelimesi nötr (*das*) olduğu için Akkusativ olumsuzluk hali *kein* olur.",
-                      "year": null
-                    },
-                    {
-                      "id": "q35",
-                      "text": "Bilgi Notu: Vücut organları tekil-çoğul: *das Bein -> die Beine* (bacaklar), *der Arm -> die Arme* (kollar).<br><br>'Ihre Beine sind kurz und ihre Arme sind dünn.' cümlesinde bahsedilen organlar sırasıyla hangileridir?",
-                      "options": [
-                        "Gözler / Kulaklar",
-                        "Eller / Ayaklar",
-                        "Bacaklar / Kollar",
-                        "Saçlar / Yüz"
-                      ],
-                      "answer": 2,
-                      "explanation": "Anahtar Kavram: Vücut Organları. 'Beine' bacaklar, 'Arme' ise kollar anlamına gelir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q36",
-                      "text": "Bilgi Notu: 'Apotheke' (eczane) kelimesi dişil bir isimdir ve tanımlığı (*artikel*) *die*'dir.<br><br>'Çalışma yerim eczanedir' diyen birinin *'Meine Arbeitsstelle ist _______ Apotheke.'* cümlesindeki boşluğa hangi artikel gelmelidir?",
-                      "options": [
-                        "der",
-                        "das",
-                        "den",
-                        "die"
-                      ],
-                      "answer": 3,
-                      "explanation": "Anahtar Kavram: İsim Artikelleri. 'Apotheke' dişil bir kelimedir ve tanımlığı *die* olur.",
-                      "year": null
-                    },
-                    {
-                      "id": "q37",
-                      "text": "Bilgi Notu: Almancada akrabalık terimlerinden *der Neffe* erkek yeğen, *der Onkel* amca/dayı, *der Cousin* erkek kuzen anlamına gelir.<br><br>Buna göre 'erkek yeğen' anlamına gelen Almanca kelime hangisidir?",
-                      "options": [
-                        "der Neffe",
-                        "der Cousin",
-                        "der Onkel",
-                        "der Enkel"
-                      ],
-                      "answer": 0,
-                      "explanation": "Anahtar Kavram: Akrabalık Kelimeleri. Almancada 'der Neffe' erkek yeğen, 'der Enkel' ise erkek torun demektir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q38",
-                      "text": "Bilgi Notu: Sayıların yazılışında 30 sayısı tek istisna olarak 'ß' ile yazılır: *dreißig*. Diğer onluklar '-zig' ile biter (*vierzig, fünfzig*).<br><br>Buna göre '30' sayısının doğru yazılışı hangisidir?",
-                      "options": [
-                        "dreizig",
-                        "dreißig",
-                        "dreizehn",
-                        "dreier"
-                      ],
-                      "answer": 1,
-                      "explanation": "Anahtar Kavram: Sayıların Yazılış İstisnası. 30 sayısı '-zig' yerine 'ß' içeren 'dreißig' biçiminde yazılır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q39",
-                      "text": "Bilgi Notu: Dudak yapısını tanımlarken *schmal* (ince) veya *voll* (dolgun) sıfatları kullanılır.<br><br>'Bizim dudaklarımız incedir' cümlesini kurmak isteyen biri *'Unsere Lippen sind _______.'* boşluğuna hangi kelimeyi getirmelidir?",
-                      "options": [
-                        "kurz",
-                        "lang",
-                        "schmal",
-                        "rund"
-                      ],
-                      "answer": 2,
-                      "explanation": "Anahtar Kavram: Dudak Niteleme Sıfatı. 'schmal' kelimesi ince/dar anlamında dudaklar için kullanılır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q40",
-                      "text": "Bilgi Notu: Almancada meslek sorusu sorulurken *'Was bist du von Beruf?'* veya *'Was ist dein Vater von Beruf?'* kalıpları kullanılır.<br><br>'Babanın mesleği nedir?' sorusunun Almanca doğru karşılığı aşağıdakilerden hangisidir?",
-                      "options": [
-                        "Wie heißt dein Vater?",
-                        "Wo wohnt dein Vater?",
-                        "Wie alt ist dein Vater?",
-                        "Was ist dein Vater von Beruf?"
-                      ],
-                      "answer": 3,
-                      "explanation": "Anahtar Kavram: Meslek Sorma Kalıbı. Bir kişinin mesleğini sormak için 'Was ist ... von Beruf?' kalıbı kullanılır.",
-                      "year": null
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "uvxrej5",
-              "title": "Tägliches Leben",
-              "single": true,
-              "topics": [
-                {
-                  "id": "t7tjbjd",
-                  "title": "Tägliches Leben",
-                  "objective": "■ Uhrzeit und Tageszeit angeben  ■ über Tagesabläufe sprechen  ■ etwas im Café bestellen",
-                  "summary": {
-                    "type": "html",
-                    "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhulUBZ4fhChqI2oYSsKhb1itGttMpQ-VhLIrK7Bbr1pJRUrkO0S9B96IfChZyJi3ap-I0OyholTKdTE4zYMdcaHqaAGIW6k888ZwZwEktLCxU4ke-efmgfJYYBUtCghLBPBWfZQKGq-olqP00PUFYeuI3qICtbDqyG8Q7EAs0w4sOM7g/s1600/1.png\">"
-                  },
-                  "video": {
-                    "provider": "youtube",
-                    "id": "HLDgeD2KKpE"
-                  },
-                  "questions": [
-                    {
-                      "id": "q1",
-                      "text": "Almancada 'Saat kaç?' anlamına gelen ve zamanı sormak için kullanılan standart kalıp aşağıdakilerden hangisidir?",
-                      "options": [
-                        "Wie spät ist es?",
-                        "Wie alt bist du?",
+                        "Wer bist du?",
                         "Wie geht es dir?",
-                        "Woher kommst du?"
+                        "Guten Tag!",
+                        "Wie ist Ihr Name?"
                       ],
                       "answer": 0,
-                      "explanation": "Zaman Sorma Kalıbı: Almancada saati sormak için 'Wie spät ist es?' veya 'Wie viel Uhr ist es?' kalıpları kullanılır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q2",
-                      "text": "Almancada resmi (formell) saat anlatımında '16:40' zaman dilimi nasıl ifade edilir?",
-                      "options": [
-                        "Es ist sechzehn Uhr vierzig.",
-                        "Es ist zwanzig vor fünf.",
-                        "Es ist vier Uhr vierzig.",
-                        "Es ist sechzehn nach vier."
-                      ],
-                      "answer": 0,
-                      "explanation": "Resmi Saat Anlatımı: Resmi saatlerde önce dijital saat sayısı (sechzehn), ardından 'Uhr' ve dakika sayısı (vierzig) söylenir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q3",
-                      "text": "Günlük (informell) saat anlatımında '16:40' zamanı ifade edilirken kullanılan 'Es ist zwanzig vor fünf.' cümlesindeki 'vor' kelimesinin işlevi nedir?",
-                      "options": [
-                        "Geçiyor anlamı katar.",
-                        "Buçuk anlamı katar.",
-                        "Kala / var anlamı katar.",
-                        "Çeyrek anlamı katar."
-                      ],
-                      "answer": 2,
-                      "explanation": "Saatlerde Vor Kullanımı: Günlük konuşmada 'vor' edatı bir sonraki saate kaç dakika kaldığını (kala/var) belirtir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q4",
-                      "text": "Dijital saat '07:50' olduğunda günlük (informell) dilde saatin '8'e 10 var' olduğunu söyleyen biri hangi cümleyi kurmalıdır?",
-                      "options": [
-                        "Es ist zehn nach acht.",
-                        "Es ist sieben Uhr fünfzig.",
-                        "Es ist Viertel vor acht.",
-                        "Es ist zehn vor acht."
-                      ],
-                      "answer": 3,
-                      "explanation": "Günlük Saat İfadesi: '07:50' saati günlük dilde 8'e 10 dakika kaldığını belirtmek için 'Es ist zehn vor acht.' şeklinde söylenir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q5",
-                      "text": "Almancada 'sabahleyin / sabahları' anlamında kullanılan zaman zarfı aşağıdakilerden hangisidir?",
-                      "options": [
-                        "morgens",
-                        "abends",
-                        "nachts",
-                        "mittags"
-                      ],
-                      "answer": 0,
-                      "explanation": "Zaman Zarfları: Günün bölümlerine '-s' takısı eklenerek 'morgens' (sabahları/sabahleyin) zaman zarfı elde edilir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q6",
-                      "text": "Almancada günün bölümlerinden bahsederken 'öğleden sonra' ifadesinin edatlı kullanımı (am ...) aşağıdakilerden hangisidir?",
-                      "options": [
-                        "am Morgen",
-                        "am Vormittag",
-                        "am Nachmittag",
-                        "in der Nacht"
-                      ],
-                      "answer": 2,
-                      "explanation": "Günün Bölümleri: 'Nachmittag' (öğleden sonra) kelimesi zaman belirten 'am' edatı ile kullanılır: 'am Nachmittag'.",
-                      "year": null
-                    },
-                    {
-                      "id": "q7",
-                      "text": "Günün bölümlerinden 'gece' anlamına gelen 'Nacht' kelimesi zaman bildirirken diğer gün bölümlerinden farklı olarak hangi edat yapısıyla kullanılır?",
-                      "options": [
-                        "am Nacht",
-                        "in der Nacht",
-                        "um Nacht",
-                        "im Nacht"
-                      ],
-                      "answer": 1,
-                      "explanation": "Gece Zaman İfadesi: Diğer gün bölümleri 'am' ile kullanılırken, 'Nacht' kelimesi dişil (die) olduğu için 'in der Nacht' biçiminde kullanılır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q8",
-                      "text": "Almancada tam saatlerde eylemin gerçekleştiği zamanı belirtmek için kullanılan edat hangisidir? (Örn: Saat 10:00'da -> ... 10:00 Uhr)",
-                      "options": [
-                        "am",
-                        "im",
-                        "an",
-                        "um"
-                      ],
-                      "answer": 3,
-                      "explanation": "Saat Edatı: Saatlerde belirli bir zaman noktasını bildirmek için daima 'um' edatı kullanılır (um 10:00 Uhr).",
-                      "year": null
-                    },
-                    {
-                      "id": "q9",
-                      "text": "'Es ist Viertel nach eins.' cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
-                      "options": [
-                        "Saat bire çeyrek var.",
-                        "Saat bir buçuk.",
-                        "Saat biri çeyrek geçiyor.",
-                        "Saat ikiye çeyrek var."
-                      ],
-                      "answer": 2,
-                      "explanation": "Viertel nach Kullanımı: 'Viertel nach eins' ifadesi 'biri çeyrek geçiyor' anlamına gelir; 'nach' geçe anlamı katar.",
-                      "year": null
-                    },
-                    {
-                      "id": "q10",
-                      "text": "Almancada 'halb' (buçuk) ifadesi kullanılırken saat sayısı bir sonraki saate yuvarlanır. Buna göre '07:30' saati günlük dilde nasıl söylenir?",
-                      "options": [
-                        "Es ist halb acht.",
-                        "Es ist halb sieben.",
-                        "Es ist sieben Uhr dreißig.",
-                        "Es ist Viertel nach sieben."
-                      ],
-                      "answer": 0,
-                      "explanation": "Halb Kullanımı: Günlük dilde 'halb' kelimesinden sonra bir sonraki saat söylenir. 07:30 için 'halb acht' kullanılır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q11",
-                      "text": "Stefan e-postasında 'Ich schlafe um zehn Uhr.' demektedir. Bu cümleye göre Stefan saat kaçta uyumaktadır?",
-                      "options": [
-                        "08:00",
-                        "09:00",
-                        "10:00",
-                        "11:00"
-                      ],
-                      "answer": 2,
-                      "explanation": "Saat Okuma: 'zehn Uhr' ifadesi saat 10:00'u temsil etmektedir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q12",
-                      "text": "Almancada 'Öğleyin saat 12:00'de yemek yiyorum' demek isteyen biri zaman bildiren hangi zarfı kullanmalıdır?",
-                      "options": [
-                        "morgens",
-                        "abends",
-                        "nachts",
-                        "mittags"
-                      ],
-                      "answer": 3,
-                      "explanation": "Mittags Zarfı: Öğle vaktini belirtmek için 'mittags' (öğleyin/öğleleri) zaman zarfı kullanılır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q13",
-                      "text": "'Es ist Viertel vor vier.' ifadesinin sayısal dijital karşılığı aşağıdakilerden hangisidir?",
-                      "options": [
-                        "04:15",
-                        "03:45",
-                        "04:45",
-                        "03:15"
-                      ],
-                      "answer": 1,
-                      "explanation": "Viertel vor Kullanımı: 'Viertel vor vier', dörde çeyrek var demektir, bu da dijital olarak 03:45 saatine karşılık gelir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q14",
-                      "text": "Almancada ayrılabilen fiillerde (trennbare Verben) fiilin ön eki (Vorsilbe) düz bir cümlede nerede yer alır?",
-                      "options": [
-                        "Cümlenin en başında",
-                        "Özneden hemen sonra",
-                        "Cümlenin en sonunda",
-                        "Çekimlenen fiilin hemen yanında"
-                      ],
-                      "answer": 2,
-                      "explanation": "Ayrılabilen Fiil Kuralı: Düz cümlelerde çekimlenen fiil 2. sırada yer alırken, ayrılan ön ek cümlenin en sonuna gider.",
-                      "year": null
-                    },
-                    {
-                      "id": "q15",
-                      "text": "'aufstehen' (yataktan kalkmak) fiilinin 'ich' (ben) öznesine göre geniş/şimdiki zamanda doğru cümle kuruluşu aşağıdakilerden hangisidir?",
-                      "options": [
-                        "Ich stehe morgens um sieben Uhr auf.",
-                        "Ich aufstehe morgens um sieben Uhr.",
-                        "Ich stehe auf morgens um sieben Uhr.",
-                        "Aufstehe ich morgens um sieben Uhr."
-                      ],
-                      "answer": 0,
-                      "explanation": "Aufstehen Fiil Çekimi: 'aufstehen' fiilinde 'stehe' 2. sırada, 'auf' ön eki ise cümlenin sonunda yer alır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q16",
-                      "text": "'essen' (yemek yemek) kökten düzensiz fiilinin 'du' (sen) öznesine göre doğru çekimi aşağıdakilerden hangisidir?",
-                      "options": [
-                        "esst",
-                        "esse",
-                        "esstet",
-                        "isst"
-                      ],
-                      "answer": 3,
-                      "explanation": "Essen Fiil Çekimi: 'essen' fiili 2. tekil şahısta (du) kökteki 'e' harfini 'i'ye dönüştürerek 'isst' halini alır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q17",
-                      "text": "'trinken' (içmek) düzenli fiilinin 'er/sie/es' (o) öznesine göre şimdiki zaman çekimi aşağıdakilerden hangisidir?",
-                      "options": [
-                        "trinke",
-                        "trinkst",
-                        "trinkt",
-                        "trinken"
-                      ],
-                      "answer": 2,
-                      "explanation": "Trinken Fiil Çekimi: Düzenli 'trinken' fiili 3. tekil şahısta (er/sie/es) '-t' takısı alarak 'trinkt' olur.",
-                      "year": null
-                    },
-                    {
-                      "id": "q18",
-                      "text": "'Der Unterricht ... um 08:15 Uhr ...' cümlesinde 'başlamak' anlamındaki ayrılabilen 'anfangen' fiili boşluklara sırasıyla nasıl yerleştirilmelidir?",
-                      "options": [
-                        "fängt / an",
-                        "fangen / an",
-                        "an / fängt",
-                        "fängt / auf"
-                      ],
-                      "answer": 0,
-                      "explanation": "Anfangen Fiili: 'anfangen' fiili 3. tekil şahısta 'fängt' olarak 2. sıraya, 'an' ön eki ise cümle sonuna gelir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q19",
-                      "text": "Almancada 'televizyon izlemek' anlamına gelen ayrılabilen fiil aşağıdakilerden hangisidir?",
-                      "options": [
-                        "aufräumen",
-                        "einkaufen",
-                        "anrufen",
-                        "fernsehen"
-                      ],
-                      "answer": 3,
-                      "explanation": "Fernsehen Fiili: Televizyon izlemek eylemi 'fern' ön eki ve 'sehen' köküyle oluşan 'fernsehen' fiili ile ifade edilir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q20",
-                      "text": "'Albert räumt abends sein Zimmer auf.' cümlesindeki 'aufräumen' fiilinin Türkçe anlamı nedir?",
-                      "options": [
-                        "Odada uyumak",
-                        "Odada ders çalışmak",
-                        "Odadan ayrılmak",
-                        "Odayı toplamak / temizlemek"
-                      ],
-                      "answer": 3,
-                      "explanation": "Aufräumen Fiil Anlamı: 'aufräumen' fiili odayı veya bir yeri toplamak, düzene sokmak anlamına gelir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q21",
-                      "text": "'anrufen' (telefonla aramak) fiilinin 'er' öznesi için kurulduğu 'Am Nachmittag ruft er seine Freunde ...' cümlesinde son boşluğa hangi ön ek gelmelidir?",
-                      "options": [
-                        "auf",
-                        "ein",
-                        "aus",
-                        "an"
-                      ],
-                      "answer": 3,
-                      "explanation": "Anrufen Ön Eki: 'anrufen' ayrılabilen fiilinin ayrılan ön eki 'an' olup cümlenin en sonuna yazılır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q22",
-                      "text": "Almancada zorunluluk bildiren 'müssen' modal fiilinin 'ich' (ben) öznesine göre çekimi aşağıdakilerden hangisidir?",
-                      "options": [
-                        "musst",
-                        "müssen",
-                        "muss",
-                        "müsst"
-                      ],
-                      "answer": 2,
-                      "explanation": "Müssen Çekimi: 'müssen' tarz fiili 1. tekil şahısta (ich) nokta işareti olmadan 'muss' şeklini alır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q23",
-                      "text": "'Katrin ... am Samstag ihr Zimmer aufräumen.' cümlesinde Katrin'in odasını toplamak zorunda olduğunu belirtmek için boşluğa hangi 'müssen' çekimi gelmelidir?",
-                      "options": [
-                        "muss",
-                        "musst",
-                        "müsst",
-                        "müssen"
-                      ],
-                      "answer": 0,
-                      "explanation": "3. Tekil Şahıs Müssen: Katrin (sie) 3. tekil şahıs olduğu için 'müssen' fiili 'muss' olarak çekimlenir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q24",
-                      "text": "Modal fiil (Modalverb) içeren düz bir cümlede esas fiil (yalın/Infinitiv haldeki fiil) cümlenin neresinde bulunur?",
-                      "options": [
-                        "Özneden hemen önce",
-                        "İkinci sırada",
-                        "Modal fiilden hemen önce",
-                        "Cümlenin en sonunda"
-                      ],
-                      "answer": 3,
-                      "explanation": "Modal Fiil Cümle Yapısı: Modal fiil çekimlenerek 2. sıraya girer, cümlenin anlamını tamamlayan esas fiil ise yalın halde en sona gider.",
-                      "year": null
-                    },
-                    {
-                      "id": "q25",
-                      "text": "Almancada bir yere yönelme bildirirken 'okula gitmek' ifadesindeki doğru edatlı kullanım (Wohin? -> ...) hangisidir?",
-                      "options": [
-                        "nach die Schule",
-                        "in die Schule",
-                        "zu die Schule",
-                        "bei die Schule"
-                      ],
-                      "answer": 1,
-                      "explanation": "Yönelme Edatları: Okula gitmek yönelme belirtirken 'in die Schule' kalıbı kullanılır.",
+                      "explanation": "Kim Olduğunu Sorma: Karşıdakinin kimliğini doğrudan sormak için \"Wer bist du?\" ifadesi kullanılır.",
                       "year": null
                     },
                     {
                       "id": "q26",
-                      "text": "Almancada 'eve gitmek / eve gelmek' derken kullanılan yönelme kalıbı aşağıdakilerden hangisidir?",
+                      "text": "\"▶ Wie geht es dir?<br>▷ Danke, es geht mir gut. Und dir?<br>▶ .......\"<br>Diyalogun akışına göre en son konuşanın \"Ben de çok iyiyim, teşekkürler\" anlamında söyleyeceği cümle aşağıdakilerden hangisidir?",
                       "options": [
-                        "zu Hause",
-                        "nach Hause",
-                        "in Hause",
-                        "an Hause"
-                      ],
-                      "answer": 1,
-                      "explanation": "Nach Hause Kalıbı: Bir kişinin eve doğru hareket etmesi / yönelmesi 'nach Hause' ifadesiyle belirtilir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q27",
-                      "text": "'einkaufen' (alışveriş yapmak) fiili 'Er kauft an Wochenenden ...' cümlesinde tamamlanmak istenirse cümle sonuna hangi ön ek getirilmelidir?",
-                      "options": [
-                        "ein",
-                        "an",
-                        "auf",
-                        "aus"
-                      ],
-                      "answer": 0,
-                      "explanation": "Einkaufen Ön Eki: 'einkaufen' fiilinin ayrılan ön eki 'ein' kelimesidir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q28",
-                      "text": "Kafede veya restoranda istek ve sipariş belirtirken kullanılan 'möchten' modal fiilinin 'ich' öznesine göre çekimi hangisidir?",
-                      "options": [
-                        "möchtest",
-                        "möchtet",
-                        "möchten",
-                        "möchte"
-                      ],
-                      "answer": 3,
-                      "explanation": "Möchten Çekimi: 'möchten' fiili 1. tekil şahısta (ich) 'möchte' şeklini alır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q29",
-                      "text": "'Ich möchte einen Kaffee mit ...' cümlesinde kahvesini 'şekerli' içmek isteyen bir kişi boşluğa hangi kelimeyi getirmelidir?",
-                      "options": [
-                        "Milch",
-                        "Zucker",
-                        "Zwiebeln",
-                        "Knoblauch"
-                      ],
-                      "answer": 1,
-                      "explanation": "Zucker Kelimesi: Almancada 'Zucker' şeker anlamına gelmektedir; 'mit Zucker' şekerli demektir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q30",
-                      "text": "Almancada 'ile / -lı, -li' anlamı katan edat 'mit' iken, 'olmaksızın / -sız, -siz' anlamı katan edat aşağıdakilerden hangisidir?",
-                      "options": [
-                        "oder",
-                        "ohne",
-                        "für",
-                        "und"
-                      ],
-                      "answer": 1,
-                      "explanation": "Ohne Edatı: 'ohne' edatı bir şeyin bulunmadığını veya çıkarıldığını belirtir (-sız/-siz/-suz/-süz).",
-                      "year": null
-                    },
-                    {
-                      "id": "q31",
-                      "text": "Bir garsonun müşteriye 'Ne sipariş etmek istersiniz?' diye sormak için kurabileceği doğru cümle aşağıdakilerden hangisidir?",
-                      "options": [
-                        "Was möchten Sie bestellen?",
-                        "Wie viel Uhr ist es?",
-                        "Wo wohnen Sie?",
-                        "Was machen Sie beruflich?"
-                      ],
-                      "answer": 0,
-                      "explanation": "Sipariş Sorma İfadesi: Restoranda sipariş alırken 'Was möchten Sie bestellen?' (Ne sipariş etmek istersiniz?) cümlesi kullanılır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q32",
-                      "text": "Selin restoranda 'Ich möchte ein Glas Orangensaft.' demektedir. Selin ne sipariş etmektedir?",
-                      "options": [
-                        "Bir fincan çay",
-                        "Bir şişe maden suyu",
-                        "Bir bardak portakal suyu",
-                        "Bir kutu limonata"
-                      ],
-                      "answer": 2,
-                      "explanation": "Getränk İfadesi: 'ein Glas Orangensaft' ifadesi 'bir bardak portakal suyu' anlamına gelmektedir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q33",
-                      "text": "Seçenek sunarken kullanılan 'veya / yahut' anlamındaki Almanca bağlaç aşağıdakilerden hangisidir? (Örn: Tee ... Kaffee?)",
-                      "options": [
-                        "aber",
-                        "und",
-                        "denn",
-                        "oder"
-                      ],
-                      "answer": 3,
-                      "explanation": "Oder Bağlacı: İki alternatif arasında seçim yaparken 'oder' (veya) bağlacı kullanılır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q34",
-                      "text": "'Kartoffelsuppe' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
-                      "options": [
-                        "Tavuk çorbası",
-                        "Sebze çorbası",
-                        "Patates çorbası",
-                        "Mercimek çorbası"
-                      ],
-                      "answer": 2,
-                      "explanation": "Yemek Kelimeleri: 'Kartoffel' (patates) ve 'Suppe' (çorba) kelimelerinin birleşimi patates çorbası anlamına gelir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q35",
-                      "text": "Restoranda garsonun yemek servis ettikten sonra müşterilere 'Afiyet olsun!' demek için söylediği Almanca ifade hangisidir?",
-                      "options": [
-                        "Guten Tag!",
-                        "Guten Appetit!",
-                        "Auf Wiedersehen!",
+                        "Es geht mir nicht gut.",
+                        "Schlecht.",
+                        "Danke, mir geht es auch sehr gut!",
                         "Gute Nacht!"
                       ],
-                      "answer": 1,
-                      "explanation": "Afiyet Olsun İfadesi: Almancada yemek öncesi veya servisinde 'Guten Appetit!' temennisi kullanılır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q36",
-                      "text": "'Möchten Sie den Tee mit Milch oder ... Milch?' cümlesinde süt istemediğini vurgulayan seçenek için boşluğa ne gelmelidir?",
-                      "options": [
-                        "mit",
-                        "ohne",
-                        "aus",
-                        "von"
-                      ],
-                      "answer": 1,
-                      "explanation": "Mit-Ohne Karşıtlığı: 'mit Milch' (sütlü) ifadesinin zıttı 'ohne Milch' (sütsüz) şeklindedir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q37",
-                      "text": "Peter restoranda 'Ich möchte Schnitzel mit Pommes.' demektedir. Peter yemeğinin yanında ne istemektedir?",
-                      "options": [
-                        "Pirinç pilavı",
-                        "Patates kızartması",
-                        "Kuru fasulye",
-                        "Haşlanmış sebze"
-                      ],
-                      "answer": 1,
-                      "explanation": "Pommes Kelimesi: 'Pommes' (Pommes frites) patates kızartması anlamına gelir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q38",
-                      "text": "'Wir möchten eine Gemüsesuppe ohne Knoblauch.' cümlesinde müşterinin çorbasında istemediği malzeme hangisidir?",
-                      "options": [
-                        "Soğan (Zwiebeln)",
-                        "Sarımsak (Knoblauch)",
-                        "Şeker (Zucker)",
-                        "Süt (Milch)"
-                      ],
-                      "answer": 1,
-                      "explanation": "Knoblauch Kelimesi: 'Knoblauch' sarımsak demektir; 'ohne Knoblauch' sarımsaksız demektir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q39",
-                      "text": "'möchten' fiilinin 'ihr' (sizler) öznesine göre doğru çekimi aşağıdakilerden hangisidir?",
-                      "options": [
-                        "möchte",
-                        "möchtest",
-                        "möchtet",
-                        "möchten"
-                      ],
                       "answer": 2,
-                      "explanation": "İhr Öznesi Möchten Çekimi: 'möchten' fiili 'ihr' (ikinci çoğul şahıs) öznesinde 'möchtet' biçimini alır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q40",
-                      "text": "'Toast mit Thunfisch' ifadesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
-                      "options": [
-                        "Ton balıklı tost",
-                        "Peynirli tost",
-                        "Sucuklu tost",
-                        "Yumurtalı tost"
-                      ],
-                      "answer": 0,
-                      "explanation": "Thunfisch Kelimesi: 'Thunfisch' ton balığı demektir; 'Toast mit Thunfisch' ton balıklı tost anlamına gelir.",
-                      "year": null
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "usofzvo",
-              "title": "Essen und Trinken",
-              "single": true,
-              "topics": [
-                {
-                  "id": "tu2uzjl",
-                  "title": "Essen und Trinken",
-                  "objective": "■ über Essen und Trinken sprechen ■ Obst- und Gemüsenamen nennen (Sing./Pl.) ■ Preise nennen ■ Mengen angeben ■ Zutaten von einem Gericht aufzählen und eine Liste erstellen",
-                  "summary": {
-                    "type": "html",
-                    "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGzXh_JatqwWwm4awRMLhQTr7Rj4J7JSUfnNYGGObaZHrUT9ZZ8b3mbUSWNZ6DpjdMusiLTkN3qXFjT9B_G-BZKV3w3wb_EDZj1ouAKUlyCZx0xkO-jW08rkW0Uc-zXCsOu_3EuK7azmBhUVHpza3TgzVmha9iK-DmxwvQXww1t9ex0g/s1600/01.png\">"
-                  },
-                  "video": {
-                    "provider": "youtube",
-                    "id": "q64fvzYZIAE"
-                  },
-                  "questions": [
-                    {
-                      "id": "q1",
-                      "text": "Almanca dersinde meyve ve sebze isimlerini artikelleriyle öğrenen bir öğrenci, \"Apfel\" (elma) sözcüğünün artikelini defterine yazmak istemektedir. Bu meyvenin doğru artikeli aşağıdakilerden hangisidir?",
-                      "options": [
-                        "der",
-                        "die",
-                        "das",
-                        "den"
-                      ],
-                      "answer": 0,
-                      "explanation": "Kelime Bilgisi ve Artikel: Ders notlarında \"elma\" anlamına gelen \"Apfel\" sözcüğünün artikeli \"der\" (der Apfel) olarak verilmiştir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q2",
-                      "text": "Market alışverişinde Almanca miktar ifadelerini kullanan Ahmet, manava \"ein Pfund Käse\" (bir pfund peynir) siparişi vermiştir. Almancadaki \"ein Pfund\" ifadesinin gram cinsinden karşılığı aşağıdakilerden hangisidir?",
-                      "options": [
-                        "100 g",
-                        "250 g",
-                        "500 g",
-                        "1000 g"
-                      ],
-                      "answer": 2,
-                      "explanation": "Miktar İfadeleri: Ders kaynağında verilen ölçü birimlerine göre \"ein Pfund\" tam olarak 500 grama (500 g) karşılık gelmektedir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q3",
-                      "text": "Lisa elinde tuttuğu sebzeyi göstererek \"Ist das eine Banane?\" diye sorar. Yanındaki arkadaşı ise \"Nein, das ist ______ Banane. Das ist ein Brokkoli.\" yanıtını verir. Cümledeki boşluğa gelebilecek en uygun olumsuzluk kelimesi aşağıdakilerden hangisidir?",
-                      "options": [
-                        "kein",
-                        "keine",
-                        "nicht",
-                        "einen"
-                      ],
-                      "answer": 1,
-                      "explanation": "Dilbilgisi ve Olumsuzluk: \"Banane\" sözcüğü dişil (die) bir isme karşılık geldiği için olumsuz biçimi \"keine\" olmalıdır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q4",
-                      "text": "\"Tarhana-Suppe ist eine Spezialität und kommt aus Türkiye. Das ist eine Pulvermischung aus Joghurt, Mehl, Gemüse und Gewürze. Die Zubereitung ist einfach und schnell.\" Metinde verilen bilgilere göre, Tarhana çorbası hakkında aşağıdakilerden hangisi söylenemez?",
-                      "options": [
-                        "Türkiye menşeli geleneksel bir lezzettir.",
-                        "Yoğurt, un, sebze ve baharat karışımından oluşur.",
-                        "Hazırlanışı kolay ve hızlıdır.",
-                        "Hazırlanması çok zor ve karmaşık bir çorbadır."
-                      ],
-                      "answer": 3,
-                      "explanation": "Okuma-Anlama: Metinde Tarhana çorbasının hazırlanışının kolay ve hızlı olduğu (\"einfach und schnell\") açıkça ifade edilmektedir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q5",
-                      "text": "Bir tarif metninde çorbanın pişirilme aşaması anlatılırken \"Salz zufügen und 15 Minuten ______\" ifadesi yer almaktadır. Çorbanın 15 dakika boyunca kaynatılması/pişirilmesini ifade eden eylem aşağıdakilerden hangisidir?",
-                      "options": [
-                        "kochen",
-                        "schneiden",
-                        "schälen",
-                        "servieren"
-                      ],
-                      "answer": 0,
-                      "explanation": "Mutfak Eylemleri: Çorba yapımında tuz eklendikten sonra 15 dakika pişirme/kaynatma işlemi için \"kochen\" fiili kullanılır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q6",
-                      "text": "Pazarda satıcı ile müşteri arasında şöyle bir diyalog geçer:<br>Verkäufer: \"Guten Tag! Was möchten Sie bitte?\"<br>Kunde: \"Ich möchte ein Kilo Tomaten. Wie viel kostet das?\"<br>Verkäufer: \"Das kostet 2 Euro. ______?\"<br>Kunde: \"Nein danke, das ist alles.\"<br>Satıcının \"Başka bir şey ister misiniz?\" anlamında müşteriyle diyaloğu sürdürürken kullandığı kalıp aşağıdakilerden hangisidir?",
-                      "options": [
-                        "Wie geht es Ihnen?",
-                        "Sonst noch etwas?",
-                        "Wie viel Uhr ist es?",
-                        "Woher kommen Sie?"
-                      ],
-                      "answer": 1,
-                      "explanation": "Alışveriş Kalıpları: Alışveriş diyaloglarında satıcının başka bir istek olup olmadığını sormak için kullandığı standart kalıp \"Sonst noch etwas?\" ifadesidir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q7",
-                      "text": "\"Ich heiße Jürgen. Ich esse gern Ei, Käse und Honig. Ich trinke gern Milch zum Frühstück.\" Verilen bilgilere göre, Jürgen kahvaltıda içecek olarak aşağıdakilerden hangisini tercih etmektedir?",
-                      "options": [
-                        "Kaffee",
-                        "Tee",
-                        "Limonade",
-                        "Milch"
-                      ],
-                      "answer": 3,
-                      "explanation": "Okuma-Anlama: Metinde Jürgen'in kahvaltıda süt içmeyi sevdiği (\"trinke gern Milch zum Frühstück\") belirtilmiştir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q8",
-                      "text": "Yemek tariflerinde ölçü kısaltması olarak kullanılan \"1 EL\" ifadesinin açık yazılışı ve Türkçe anlamı aşağıdakilerden hangisidir?",
-                      "options": [
-                        "1 Teelöffel (1 Tatlı/Çay kaşığı)",
-                        "1 Glas (1 Su bardağı)",
-                        "1 Esslöffel (1 Yemek kaşığı)",
-                        "1 Packung (1 Paket)"
-                      ],
-                      "answer": 2,
-                      "explanation": "Ölçü Kısaltmaları: Ders notlarında \"1 EL\" kısaltmasının \"1 Esslöffel\" (1 Yemek kaşığı) anlamına geldiği gösterilmiştir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q9",
-                      "text": "Meyve isimlerini öğrenen bir öğrenci \"Orange\" (portakal) kelimesinin artikelini doğru kullanmak istemektedir. \"Orange\" kelimesinin tekil artikeli aşağıdakilerden hangisidir?",
-                      "options": [
-                        "die",
-                        "der",
-                        "das",
-                        "dem"
-                      ],
-                      "answer": 0,
-                      "explanation": "Artikel Bilgisi: Ders kaynağındaki kelime listesinde portakal kelimesi \"die Orange\" şeklinde verilmiştir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q10",
-                      "text": "Pazarda alışveriş yaparken etikette \"2,20 €\" yazısını gören bir öğrenci, bu fiyatı Almanca söylerken aşağıdaki ifadelerden hangisini kullanmalıdır?",
-                      "options": [
-                        "ein Euro",
-                        "zwei Euro",
-                        "fünfundsechzig Cent",
-                        "zwei Euro zwanzig"
-                      ],
-                      "answer": 3,
-                      "explanation": "Fiyat İfadeleri: Ders notlarında \"2,20 €\" fiyatının Almanca okunuşu \"zwei Euro zwanzig\" olarak belirtilmiştir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q11",
-                      "text": "Frau Maurer pazarda satıcı ile konuşurken \"Ich möchte bitte zwei Kilo Tomaten, ein Pfund Käse und ein Bund ______.\" der. Maydanoz satın almak isteyen Frau Maurer'in cümleyi tamamlamak için kullandığı kelime aşağıdakilerden hangisidir?",
-                      "options": [
-                        "Zwiebeln",
-                        "Petersilie",
-                        "Äpfel",
-                        "Trauben"
-                      ],
-                      "answer": 1,
-                      "explanation": "Kelime Bilgisi ve Demet İfadesi: \"Ein Bund\" (bir demet) ölçüsüyle birlikte maydanoz için \"Petersilie\" kelimesi kullanılır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q12",
-                      "text": "Zeynep ve Klara krep (Pfannkuchen) yapmak için mutfaktadır. Zeynep malzemeleri şöyle sıralar: \"Wir brauchen Mehl, Eier, Butter, Milch, Zucker und Salz.\" Aşağıdakilerden hangisi Zeynep'in saydığı krep malzemelerinden biri değildir?",
-                      "options": [
-                        "Mehl (Un)",
-                        "Eier (Yumurta)",
-                        "Fleisch (Et)",
-                        "Milch (Süt)"
-                      ],
-                      "answer": 2,
-                      "explanation": "Tarif İçeriği: Krep tarifinde un, yumurta, tereyağı, süt, şeker ve tuz yer alırken et (\"Fleisch\") malzemeler arasında bulunmaz.",
-                      "year": null
-                    },
-                    {
-                      "id": "q13",
-                      "text": "Mutfakta sebzeleri kesme eylemini ifade etmek için kullanılan Almanca fiil aşağıdakilerden hangisidir?",
-                      "options": [
-                        "schneiden",
-                        "schälen",
-                        "mischen",
-                        "rühren"
-                      ],
-                      "answer": 0,
-                      "explanation": "Mutfak Fiilleri: Ders notlarında yer alan eylem resimleşmesinde kesme işlemi için \"schneiden\" fiili kullanılmaktadır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q14",
-                      "text": "Max ve Klaus akşam yemeği için alışveriş listesi hazırlamaktadır. Klaus \"Haben wir Fleisch?\" diye sorar. Max ise \"Nein, wir haben kein Fleisch. Dann kaufen wir ein Kilo Fleisch.\" der. Max ve Klaus akşam yemeğinde ne pişirmeye karar verirler?",
-                      "options": [
-                        "Nur Obstsalat",
-                        "Nur Tarhana-Suppe",
-                        "Fisch und Reis",
-                        "Fleisch und Gemüse"
-                      ],
-                      "answer": 3,
-                      "explanation": "Diyalog ve Anlama: Diyaloğun devamında Klaus ve Max akşam yemeği için et ve sebze (\"Fleisch und Gemüse\") pişirmeye karar verirler.",
-                      "year": null
-                    },
-                    {
-                      "id": "q15",
-                      "text": "Aylin kendi yemek tercihlerini şöyle anlatmaktadır: \"Ich esse gern Erdbeeren und Orangen, aber Fleisch- und Fischgerichte esse ich nicht so gern.\" Metne göre Aylin'in sevmediği/tercih etmediği yemek türü aşağıdakilerden hangisidir?",
-                      "options": [
-                        "Meyveler",
-                        "Sebzeler",
-                        "Et ve balık yemekleri",
-                        "Tatlılar"
-                      ],
-                      "answer": 2,
-                      "explanation": "Okuma-Anlama: Aylin metinde et ve balık yemeklerini pek sevmediğini (\"Fleisch- und Fischgerichte nicht so gern\") ifade etmiştir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q16",
-                      "text": "Almanca sebze isimlerinden \"Gurke\" (salatalık) kelimesinin artikelini doğru belirtmek isteyen bir öğrenci hangi seçeneği işaretlemelidir?",
-                      "options": [
-                        "der Gurke",
-                        "die Gurke",
-                        "das Gurke",
-                        "den Gurke"
-                      ],
-                      "answer": 1,
-                      "explanation": "Artikel Bilgisi: Ders notlarında salatalık kelimesi \"die Gurke\" olarak verilmektedir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q17",
-                      "text": "Marketten 1 şişe elma suyu almak isteyen biri Almanca olarak \"eine ______ Apfelsaft\" ifadesini kullanır. Şişe anlamına gelen miktar kelimesi aşağıdakilerden hangisidir?",
-                      "options": [
-                        "Flasche",
-                        "Dose",
-                        "Packung",
-                        "Pfund"
-                      ],
-                      "answer": 0,
-                      "explanation": "Miktar İfadeleri: İçecekler ve sıvılar için kullanılan \"şişe\" kelimesinin Almancadaki karşılığı \"Flasche\"dir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q18",
-                      "text": "\"Ich heiße Erika. Zu Mittag esse ich nur Gemüse und trinke gern Limonade.\" Verilen cümleye göre Erika öğle yemeğinde ne yemekte ve ne içmektedir?",
-                      "options": [
-                        "Et yemeği ve maden suyu",
-                        "Tavuk ve çay",
-                        "Balık ve süt",
-                        "Sadece sebze ve limonata"
-                      ],
-                      "answer": 3,
-                      "explanation": "Okuma-Anlama: Erika öğle yemeğinde sadece sebze yediğini ve limonata içtiğini (\"nur Gemüse und trinke gern Limonade\") belirtmektedir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q19",
-                      "text": "Bir ürünü satın almadan önce fiyatını öğrenmek isteyen bir müşteri satıcıya aşağıdaki sorulardan hangisini yöneltmelidir?",
-                      "options": [
-                        "Was machst du?",
-                        "Wie viel kostet das?",
-                        "Wo wohnst du?",
-                        "Wie alt bist du?"
-                      ],
-                      "answer": 1,
-                      "explanation": "Alışveriş Diyaloğu: Bir ürünün fiyatını sormak için Almancada \"Wie viel kostet das?\" (Bu ne kadar?) kalıbı kullanılır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q20",
-                      "text": "\"Mutter schält die Tomaten und Gurken.\" cümlesindeki \"schälen\" fiilinin Türkçe karşılığı aşağıdakilerden hangisidir?",
-                      "options": [
-                        "Pişirmek",
-                        "Karıştırmak",
-                        "Soymak",
-                        "Servis etmek"
-                      ],
-                      "answer": 2,
-                      "explanation": "Mutfak Fiilleri: \"Schälen\" fiili sebze ve meyvelerin kabuğunu soymak anlamına gelir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q21",
-                      "text": "Pazardan maydanoz veya taze ot alırken kullanılan \"bir demet\" ifadesinin Almanca karşılığı aşağıdakilerden hangisidir?",
-                      "options": [
-                        "ein Bund",
-                        "ein Kilo",
-                        "ein Pfund",
-                        "eine Dose"
-                      ],
-                      "answer": 0,
-                      "explanation": "Miktar Ölçüleri: Ders notlarında \"1 Bund Petersilie\" örneğinde olduğu gibi demet ölçüsü için \"ein Bund\" kullanılır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q22",
-                      "text": "Almancada tüm çoğul isimlerin belirli artikeli (Bestimmter Artikel) aşağıdakilerden hangisidir?",
-                      "options": [
-                        "der",
-                        "das",
-                        "die",
-                        "ein"
-                      ],
-                      "answer": 2,
-                      "explanation": "Dilbilgisi - Çoğul Artikel: İsmin tekil artikeli ne olursa olsun, çoğul hâle geldiğinde belirli artikeli daima \"die\" olur (örneğin die Zwiebeln, die Eier).",
-                      "year": null
-                    },
-                    {
-                      "id": "q23",
-                      "text": "Tarhana çorbası tarifinde toplamda kaç bardak su kullanılacağı belirtilmektedir?<br>\"5 Gläser Wasser zufügen. Das Tarhana-Pulver zusammen mit 1 Glas Wasser rühren...\"",
-                      "options": [
-                        "3 bardak",
-                        "6 bardak",
-                        "2 bardak",
-                        "10 bardak"
-                      ],
-                      "answer": 1,
-                      "explanation": "Tarif Detayı: Tencereye 5 bardak su eklenip tarhana tozu da 1 bardak su ile karıştırıldığından toplam 6 bardak su kullanılır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q24",
-                      "text": "\"Kayısı\" anlamına gelen \"Aprikose\" sözcüğünün artikel ve tekil yazılışı ders kaynağında nasıl verilmiştir?",
-                      "options": [
-                        "der Aprikose",
-                        "das Aprikose",
-                        "ein Aprikose",
-                        "die Aprikose"
-                      ],
-                      "answer": 3,
-                      "explanation": "Kelime Bilgisi: Ders notlarındaki sebze-meyve listesinde kayısı \"die Aprikose\" olarak yer almaktadır.",
-                      "year": null
-                    },
-                    {
-                      "id": "q25",
-                      "text": "\"Ich heiße Kerem. Zu Mittag esse ich gern Hähnchen mit Pommes und Salat.\" Kerem'in öğle yemeğinde yemeyi sevdiği yemek grubu aşağıdakilerden hangisidir?",
-                      "options": [
-                        "Patates kızartması ve salata eşliğinde tavuk",
-                        "Balık ve pilav",
-                        "Sadece çorba ve meyve",
-                        "Peynirli sandviç ve kahve"
-                      ],
-                      "answer": 0,
-                      "explanation": "Okuma-Anlama: Kerem öğle yemeğinde patates kızartması ve salata ile tavuk (\"Hähnchen mit Pommes und Salat\") yediğini belirtmektedir.",
-                      "year": null
-                    },
-                    {
-                      "id": "q26",
-                      "text": "Konserve kutusundaki gıdaları (örneğin konserve domates veya mısır) ifade etmek için kullanılan Almanca ölçü birimi aşağıdakilerden hangisidir?",
-                      "options": [
-                        "die Flasche",
-                        "das Bund",
-                        "die Dose",
-                        "das Pfund"
-                      ],
-                      "answer": 2,
-                      "explanation": "Miktar İfadeleri: Ders notlarında konserve kutuları için \"eine Dose\" ifadesi kullanılmaktadır (ör. 1 Dose = 0,95 €).",
+                      "explanation": "Karşılıklı İyilik İfadesi: \"Ben de iyiyim\" derken \"Mir geht es auch sehr gut\" kalıbı kullanılır.",
                       "year": null
                     },
                     {
                       "id": "q27",
-                      "text": "Bir hamur veya sıvı karışımı çırpma/karıştırma eylemi anlatılırken \"Anita rührt den Teig.\" cümlesinde geçen \"rühren\" fiilinin anlamı nedir?",
+                      "text": "\"Guten\" kelimesiyle başlayan selamlaşma kalıplarında akşam vaktini ifade etmek için kullanılan kelime aşağıdakilerden hangisidir?",
                       "options": [
-                        "Kesmek",
-                        "Karıştırmak / Çırpmak",
-                        "Soymak",
-                        "Pişirmek"
+                        "Morgen",
+                        "Abend",
+                        "Tag",
+                        "Nacht"
                       ],
                       "answer": 1,
-                      "explanation": "Mutfak Fiilleri: \"Rühren\" fiili çorba veya hamuru karıştırmak/çırpmak eylemini ifade eder.",
+                      "explanation": "Akşam Kalıbı: \"Guten\" sıfatı \"Abend\" ile birleşerek \"Guten Abend!\" (İyi akşamlar) kalıbını oluşturur.",
                       "year": null
                     },
                     {
                       "id": "q28",
-                      "text": "Pazarcı Frau Maurer'e taze üzümlerin 4 Euro olduğunu ve portakalların indirimde (\"im Angebot\") 2 Euro olduğunu söyler. Frau Maurer ise şöyle yanıt verir: \"Danke, ich möchte keine Trauben und auch keine Orangen.\" Frau Maurer bu iki meyveden kaç kilo satın almıştır?",
+                      "text": "\"sein\" (olmak) fiilinin \"du\" şahsına göre doğru çekimlenmiş hali aşağıdakilerden hangisidir?",
                       "options": [
-                        "Hiç satın almamıştır (0 kilo)",
-                        "Her birinden birer kilo",
-                        "İkişer kilo",
-                        "Beş kilo"
+                        "bin",
+                        "ist",
+                        "sind",
+                        "bist"
                       ],
-                      "answer": 0,
-                      "explanation": "Okuma-Anlama: Frau Maurer \"keine Trauben und auch keine Orangen\" diyerek üzüm de portakal da istemediğini açıkça belirtmiş, hiçbirini almamıştır.",
+                      "answer": 3,
+                      "explanation": "Fiil Çekimi (bist): \"du\" zamiri ile \"sein\" fiili \"bist\" biçiminde çekimlenir.",
                       "year": null
                     },
                     {
                       "id": "q29",
-                      "text": "Yemek tariflerinde \"1 TL Salz\" ifadesinde geçen \"TL\" kısaltmasının açık yazılışı aşağıdakilerden hangisidir?",
+                      "text": "Almancada yaygın olarak kullanılan \"Hallo!\" ve \"Hi!\" sözcüklerinin Türkçe karşılığı aşağıdakilerden hangisidir?",
                       "options": [
-                        "TomatenLöffel",
-                        "TassenLöffel",
-                        "TopfLöffel",
-                        "Teelöffel"
+                        "Hoşça kal",
+                        "İyi geceler",
+                        "Merhaba / Selam",
+                        "Görüşürüz"
                       ],
-                      "answer": 3,
-                      "explanation": "Kısaltmalar: Ders kaynağında \"1 TL\" kısaltmasının \"1 Teelöffel\" (1 çay/tatlı kaşığı) olduğu gösterilmektedir.",
+                      "answer": 2,
+                      "explanation": "Karşılama Sözü: \"Hallo!\" ve \"Hi!\" Almancada \"Merhaba\" veya \"Selam\" anlamına gelir.",
                       "year": null
                     },
                     {
                       "id": "q30",
-                      "text": "\"Wassermelone\" (karpuz) kelimesinin Almancadaki artikeli aşağıdakilerden hangisidir?",
+                      "text": "Almancada yabancılara veya resmi ortamlarda kişilere saygılı bir şekilde \"Siz\" diye hitap etmek için kullanılan ve büyük harfle yazılan zamir aşağıdakilerden hangisidir?",
                       "options": [
-                        "der",
-                        "die",
-                        "das",
-                        "dem"
+                        "Sie",
+                        "du",
+                        "er",
+                        "es"
                       ],
-                      "answer": 1,
-                      "explanation": "Kelime Bilgisi: Meyve listesinde karpuz kelimesi \"die Wassermelone\" şeklinde yer almaktadır.",
+                      "answer": 0,
+                      "explanation": "Resmi Hitap Zamiri: Nezaket biçiminde (Höflichkeitsform) \"Siz\" anlamına gelen \"Sie\" zamiri kullanılır.",
                       "year": null
                     },
                     {
                       "id": "q31",
-                      "text": "Pazarcı Frau Maurer'e \"Es kostet insgesamt 13 Euro.\" der. Cümlede geçen \"insgesamt\" kelimesinin Türkçe anlamı nedir?",
+                      "text": "\"Kadın bir arkadaştan bahsederken 'O, Stefanie'dir' demek isteyen biri cümleye hangi zamirle başlamalıdır?\"",
                       "options": [
-                        "İndirimli",
-                        "Tane başı",
-                        "Toplam / Toplamda",
-                        "Kilo işi"
+                        "er",
+                        "ich",
+                        "du",
+                        "sie"
                       ],
-                      "answer": 2,
-                      "explanation": "Alışveriş Terimleri: \"Insgesamt\" sözcüğü tutarın toplamını belirtmek için kullanılır (toplamda 13 Euro).",
+                      "answer": 3,
+                      "explanation": "Dişil Şahıs Zamiri: Kadınlar için üçüncü tekil şahıs \"o\" anlamında \"sie\" zamiri tercih edilir.",
                       "year": null
                     },
                     {
                       "id": "q32",
-                      "text": "\"Banane\" (muz) sözcüğünün tekil hali Almancada hangi artikel ile kullanılır?",
+                      "text": "Günlük konuşma dilinde \"Wie geht es dir?\" sorusunun kısaltılmış ve oldukça yaygın hali aşağıdakilerden hangisidir?",
                       "options": [
-                        "die Banane",
-                        "der Banane",
-                        "das Banane",
-                        "den Banane"
+                        "Wie heißt du?",
+                        "Wie geht's?",
+                        "Wer bist du?",
+                        "Wie ist dein Name?"
                       ],
-                      "answer": 0,
-                      "explanation": "Kelime Bilgisi: Ders notlarında muz kelimesi \"die Banane\" olarak verilmektedir.",
+                      "answer": 1,
+                      "explanation": "Kısaltılmış Kalıp: \"Wie geht es dir?\" sorusu günlük dilde kısaca \"Wie geht's?\" şeklinde sorulur.",
                       "year": null
                     },
                     {
                       "id": "q33",
-                      "text": "Tarhana çorbası yapımının ilk adımını anlatan \"die Butter in einen Topf geben\" cümlesindeki \"Topf\" kelimesinin anlamı nedir?",
+                      "text": "\"ich\" (ben) zamiri ile \"heißen\" fiili kullanıldığında fiilin doğru çekimi aşağıdakilerden hangisi olur?",
                       "options": [
-                        "Tava",
-                        "Bardak",
-                        "Tabak",
-                        "Tencere"
+                        "heißt",
+                        "heiße",
+                        "heißen",
+                        "bin"
                       ],
-                      "answer": 3,
-                      "explanation": "Mutfak Terimleri: \"Der Topf\" kelimesi Almancada tencere anlamına gelir.",
+                      "answer": 1,
+                      "explanation": "Birinci Tekil Şahıs Fiil Çekimi: \"ich\" zamiri fiil köküne \"-e\" eki getirilerek \"heiße\" şeklinde çekimlenir.",
                       "year": null
                     },
                     {
                       "id": "q34",
-                      "text": "\"1 Kilogramm\" ifadesinin gram cinsinden tam değeri ders notlarında nasıl gösterilmektedir?",
+                      "text": "\"▶ Guten Morgen, Frau Meier!<br>▷ ......., Selim! Wie geht es dir?\"<br>Frau Meier'in Selim'in günaydın selamına vermesi gereken en doğal karşılık aşağıdakilerden hangisidir?",
                       "options": [
-                        "100 g",
-                        "500 g",
-                        "1000 g / 1 kg",
-                        "250 g"
+                        "Guten Morgen",
+                        "Gute Nacht",
+                        "Tschüs",
+                        "Bis bald"
                       ],
-                      "answer": 2,
-                      "explanation": "Ölçü Birimleri: Ders notlarındaki ölçü tablosunda \"1 Kilogramm : 1 kg\" (1000 gram) olarak belirtilmektedir.",
+                      "answer": 0,
+                      "explanation": "Selamlaşma Yanıtı: \"Guten Morgen!\" diyen birine verilecek en uygun karşılık yine \"Guten Morgen!\" ifadesidir.",
                       "year": null
                     },
                     {
                       "id": "q35",
-                      "text": "Max ve Klaus arasında geçen diyalogda Kirschen (kiraz) hakkında ne söylenmiştir?<br>Max: \"Ich esse gern Kirschen.\"<br>Klaus: \"Ich mag keine Kirschen.\"<br>Buna göre kiraz hakkındaki doğru ifade aşağıdakilerden hangisidir?",
+                      "text": "Aşağıdaki Almanca selamlaşma/vedalaşma ifadelerinden hangisi kullanıldığı zaman dilimi açısından yanlış eşleştirilmiştir?",
                       "options": [
-                        "Hem Max hem Klaus kirazı çok sever.",
-                        "Max kiraz sever, ancak Klaus kiraz sevmez.",
-                        "Klaus kiraz sever, Max ise nefret eder.",
-                        "İkisi de kiraz almaktan vazgeçer."
+                        "Guten Morgen – Sabah",
+                        "Guten Abend – Akşam",
+                        "Gute Nacht – Öğlen saat 12:00",
+                        "Guten Tag – Gün ortası / Öğlen"
                       ],
-                      "answer": 1,
-                      "explanation": "Diyalog ve Okuma-Anlama: Diyalogda Max kiraz sevdiğini, Klaus ise kiraz sevmediğini (\"Ich mag keine Kirschen\") belirtmektedir.",
+                      "answer": 2,
+                      "explanation": "Zaman Eşleştirmesi: \"Gute Nacht\" gece yatarken söylenir; öğlen saatlerinde \"Guten Tag\" kullanılır.",
                       "year": null
                     },
                     {
                       "id": "q36",
-                      "text": "Yemeğin hazırlanıp masaya sunulması aşamasını ifade eden \"mit Minze und Pfeffer würzen und servieren\" cümlesindeki \"servieren\" fiilinin anlamı nedir?",
+                      "text": "Bir öğrenci öğretmenine \"Wie heißt du?\" diye soramaz, çünkü bu samimi bir ifadedir.<br>Öğrencinin öğretmenine ismini sormak için seçmesi gereken doğru ve saygılı kalıp aşağıdakilerden hangisidir?",
                       "options": [
-                        "Servis etmek",
-                        "Doğramak",
-                        "Yıkamak",
-                        "Satın almak"
+                        "Wer bist du?",
+                        "Wie geht's?",
+                        "Tschüs!",
+                        "Wie heißen Sie?"
                       ],
-                      "answer": 0,
-                      "explanation": "Mutfak Fiilleri: \"Servieren\" fiili hazırlanan yemeği servis etmek anlamındadır.",
+                      "answer": 3,
+                      "explanation": "Nezaket Düzeyi: Öğretmen gibi makam sahibi kişilere samimi \"du\" yerine resmi \"Sie\" kalıbıyla (\"Wie heißen Sie?\") soru sorulur.",
                       "year": null
                     },
                     {
                       "id": "q37",
-                      "text": "\"Ich heiße Erika und esse gern Butterbrot, Marmelade und trinke gern Kaffee zum Frühstück.\" Erika kahvaltıda içecek olarak ne içmektedir?",
+                      "text": "Resmi hitap olan \"Sie\" (Siz) zamiri ile \"sein\" (olmak) fiili kullanıldığında fiilin doğru çekimi aşağıdakilerden hangisidir?",
                       "options": [
-                        "Milch (Süt)",
-                        "Tee (Çay)",
-                        "Kaffee (Kahve)",
-                        "Wasser (Su)"
+                        "bin",
+                        "bist",
+                        "sind",
+                        "ist"
                       ],
                       "answer": 2,
-                      "explanation": "Okuma-Anlama: Erika kahvaltıda kahve içtiğini (\"trinke gern Kaffee zum Frühstück\") belirtmektedir.",
+                      "explanation": "Resmi Çekim (sein): \"Sie\" (Siz) zamiri ile \"sein\" fiili \"sind\" şeklinde çekimlenir.",
                       "year": null
                     },
                     {
                       "id": "q38",
-                      "text": "Sebze isimlerinden \"Blumenkohl\" (karnabahar) kelimesinin artikeli aşağıdakilerden hangisidir?",
+                      "text": "Almancada \"Wer bist du?\" sorusunda yer alan \"Wer\" soru kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
                       "options": [
-                        "die",
-                        "der",
-                        "das",
-                        "keine"
+                        "Nasıl",
+                        "Ne zaman",
+                        "Nerede",
+                        "Kim"
                       ],
-                      "answer": 1,
-                      "explanation": "Kelime Bilgisi ve Artikel: Ders notlarındaki sebze tablosunda karnabahar \"der Blumenkohl\" olarak eril bir artikel taşır.",
+                      "answer": 3,
+                      "explanation": "Soru Kelimesi: Almancada \"Wer\" kelimesi kişileri sormak için kullanılan \"Kim\" anlamına gelir.",
                       "year": null
                     },
                     {
                       "id": "q39",
-                      "text": "Zeynep krep (Pfannkuchen) yaparken şeker miktarını belirtmek için hangisini kullanır?<br>\"Sie braucht 4 Esslöffel Zucker.\"",
+                      "text": "Dillerde selamlaşma kalıplarından \"Guten Morgen\", \"Guten Tag\", \"Guten Abend\" ifadelerinde \"Guten\" kullanılırken, \"Nacht\" sözcüğünde neden \"Gute Nacht\" denmektedir?<br>Aşağıdakilerden hangisi bu durumun temel nedenini açıklar?",
                       "options": [
-                        "4 Teelöffel Zucker",
-                        "1 Kilo Zucker",
-                        "1 Prise Zucker",
-                        "4 Esslöffel Zucker"
+                        "\"Nacht\" kelimesinin artıkelinin (die) dişil olması nedeniyle sıfat takısının farklılaşması.",
+                        "Geceleyin selamlaşma yapılmaması.",
+                        "\"Nacht\" kelimesinin fiil olması.",
+                        "Yalnızca arkadaş arasında söylenmesi."
                       ],
-                      "answer": 3,
-                      "explanation": "Tarif Bilgisi: Krep malzemelerinde 4 yemek kaşığı şeker (\"4 Esslöffel Zucker\") kullanılmaktadır.",
+                      "answer": 0,
+                      "explanation": "Dilbilgisi Özelliği: Diğer kelimeler eril (der) iken \"die Nacht\" dişil olduğu için kalıp \"Gute Nacht\" biçimindedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q40",
+                      "text": "Bir kişinin \"Wie geht es dir?\" sorusuna \"Schlecht\" veya \"Nicht so gut\" cevabını vermesi aşağıdakilerden hangisini gösterir?",
+                      "options": [
+                        "Çok mutlu ve neşeli olduğunu.",
+                        "Keyifsiz, hasta veya durumunun iyi olmadığını.",
+                        "Karşıdakinin adını öğrenmek istediğini.",
+                        "Vedalaşmak üzere olduğunu."
+                      ],
+                      "answer": 1,
+                      "explanation": "Ruh Hali Analizi: \"Schlecht\" (Kötü) ve \"Nicht so gut\" (Pek iyi değil), kişinin olumsuz bir durumda olduğunu belirtir.",
                       "year": null
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "ul4x3pb",
-              "title": "Besondere Tage",
-              "single": true,
-              "topics": [
-                {
-                  "id": "t3td8uo",
-                  "title": "Besondere Tage",
-                  "objective": "■ die Jahreszeiten und die Monate nennen  ■ das Datum angeben  ■ einen Wunsch äußern  ■ über Feste sprechen",
-                  "summary": {
-                    "type": "html",
-                    "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf3hgGKbMiThYmerj6AxBfFevL3uTtVsL7kuNcs9V3ilftN8i8hpxAyiihIWv38tvH2Gwk6qVBLYe5i7LNMgnE2TZIBhOpJfU_BFYCs0QijU67w_5myIBheUQzyXjpGe9X7iIOojojTcouqZLAcnMkZZtwTPtO5MmYz4_ZeQGyIezafQ/s1600/01.png\">"
-                  },
-                  "video": null,
-                  "questions": []
                 }
               ]
             }
@@ -11151,7 +9368,14 @@
           "status": "published",
           "flipbook": "https://online.fliphtml5.com/wdwra/biyoloji_03/",
           "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKHQjDU2m2n-TC43y6wosqD12welcf_ntUUj6Sc9QK8ElgC9ygOLYZUwSqMsyWdxQbUvRCkQqTYt_2KlnMul9AjBq1EO8GlYudupcOZvazIx0uVVXVtAVgga_pNczA80xmRL8XMrhLVABX6mGmuGPyPBb92R8LdlrGmDRXo-Uj1fgEVg/s1600/01.webp",
-          "units": []
+          "units": [
+            {
+              "id": "u0rfnyo",
+              "title": "",
+              "single": false,
+              "topics": []
+            }
+          ]
         },
         {
           "id": "biyoloji-4",
@@ -11955,29 +10179,7 @@
           "status": "published",
           "flipbook": "",
           "image": "",
-          "units": [
-            {
-              "id": "u1",
-              "title": "Sayılar",
-              "single": false,
-              "topics": [
-                {
-                  "id": "t1",
-                  "title": "Doğal Sayılar",
-                  "objective": "",
-                  "summary": {
-                    "type": "text",
-                    "body": ""
-                  },
-                  "video": {
-                    "provider": "youtube",
-                    "id": "6EMDoZpFafo"
-                  },
-                  "questions": []
-                }
-              ]
-            }
-          ]
+          "units": []
         },
         {
           "id": "matematik-2",
