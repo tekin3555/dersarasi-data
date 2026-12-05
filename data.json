@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-05T17:20:32.075Z",
+  "updatedAt": "2026-12-05T18:15:36.752Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -727,7 +727,7 @@
                 {
                   "id": "t6we5nx",
                   "title": "Hallo!",
-                  "objective": "Sich begrüßen und verabschieden",
+                  "objective": "■ sich begrüßen und verabschieden ■ sich und andere vorstellen",
                   "summary": {
                     "type": "html",
                     "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIITdbXaVbjx27CB7kWJlaRpPHHLF7_TY9-w6vNIKT-ccluyfbxmve6pwjmGgaws2KGwbVDv0BjJdkINnI0aOeqzDYYF86JubLIZ4vv2SRQuBKF0qTuh57RrXVUuv_TLfnPLBXARVsldakMT07zVx7JzHF2vZUTvkphsKlJG3bIROEGQ/s1600/01.webp\">"
@@ -1255,6 +1255,538 @@
                       ],
                       "answer": 1,
                       "explanation": "Ruh Hali Analizi: \"Schlecht\" (Kötü) ve \"Nicht so gut\" (Pek iyi değil), kişinin olumsuz bir durumda olduğunu belirtir.",
+                      "year": null
+                    }
+                  ]
+                },
+                {
+                  "id": "tvopk3u",
+                  "title": "Wo wohnst du?",
+                  "objective": "■ die Telefonnummer nennen ■ Namen, Adressen buchstabieren",
+                  "summary": {
+                    "type": "html",
+                    "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzuuaVVeimZvV5itLeD1xWR3CYUKNhwuOFrtTAA5tpfGTXjdlO7vK54n7f24FYu7xUn1s1akTOitBzqugpGhFnxxXjkj6A5a4y22YtlK_rH82ZQ2IPd555kdglwJN6ZYDb4fV-w4W7_c-XT1LcitLjfKHuK40B555NmXiNoZ9qyBlJdg/s1600/2.webp\">"
+                  },
+                  "video": null,
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "text": "Almanca alfabesinde bazı harflerin okunuşları Türkçeden farklıdır. Örneğin 'V' harfi Almancada [f] sesi verir. Buna göre Almanca alfabesinde 'V' harfinin okunuşu aşağıdakilerden hangisidir?",
+                      "options": [
+                        "fau",
+                        "ve",
+                        "we",
+                        "ef"
+                      ],
+                      "answer": 0,
+                      "explanation": "Harf Okunuşu: Almancada 'V' harfi fau şeklinde okunur ve kelime içinde sıklıkla [f] sesini verir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q2",
+                      "text": "Almanca alfabesinde yer alan 'J' harfi kelime başında genellikle 'y' sesiyle okunur. Almanca alfabe fonetiğinde 'J' harfinin harf adı okunuşu aşağıdakilerden hangisidir?",
+                      "options": [
+                        "yot",
+                        "ce",
+                        "ka",
+                        "tset"
+                      ],
+                      "answer": 0,
+                      "explanation": "Harf İsmi: Almanca alfabede 'J' harfinin ismi yot olarak adlandırılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q3",
+                      "text": "Almancada 'Z' harfi okunurken [ts] sesi çıkarılır. Buna göre Almanca alfabe sıralamasında 'Z' harfinin kodlama/okunuş ismi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "zet",
+                        "tset",
+                        "tse",
+                        "es"
+                      ],
+                      "answer": 1,
+                      "explanation": "Almanca Z Harfi: 'Z' harfi Almanca alfabede tset şeklinde telaffuz edilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q4",
+                      "text": "Almancada noktalı harflere 'Umlaut' adı verilir. Çift 's' sesini veren özel harf ise 'ß' (Eszett) olarak bilinir. Aşağıdakilerden hangisi Almanca alfabe sistemindeki 'Umlaut' harflerinden biri değildir?",
+                      "options": [
+                        "Ä",
+                        "Ö",
+                        "Ü",
+                        "ß"
+                      ],
+                      "answer": 3,
+                      "explanation": "Umlaut ve Eszett: Ä, Ö ve Ü harfleri Umlaut olarak sınıflandırılırken, 'ß' harfi es'tset adıyla bilinen özel bir harftir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q5",
+                      "text": "Almancada 'W' harfi Türkçe 'v' sesine karşılık gelir. Almanca alfabe sayımında 'W' harfinin okunuş ismi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "double-u",
+                        "fau",
+                        "ve",
+                        "we"
+                      ],
+                      "answer": 2,
+                      "explanation": "Harf Telaffuzu: Almanca alfabede 'W' harfi ve şeklinde okunur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q6",
+                      "text": "Almancada 1'den 10'a kadar sayılar öğrenilirken 7 sayısı 'sieben' olarak yazılır. 17 sayısı yazılırken ise kökte küçük bir değişiklik yapılır. 17 sayısının Almanca doğru yazılışı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "siebensehn",
+                        "siebenzehn",
+                        "siebzehn",
+                        "siebzehnte"
+                      ],
+                      "answer": 2,
+                      "explanation": "Almanca Sayılar: 17 sayısı oluşturulurken 'sieben' kelimesinin sonundaki '-en' takısı düşer ve siebzehn halini alır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q7",
+                      "text": "Almanca sayılarda 6 sayısı 'sechs' kelimesiyle ifade edilir. Ancak 16 (on altı) sayısı oluşturulurken sondaki 's' harfi düşer. Buna göre 16 sayısının Almanca yazılışı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "sechzehnte",
+                        "sechszehn",
+                        "sechszig",
+                        "sechzehn"
+                      ],
+                      "answer": 3,
+                      "explanation": "Sayı Türetme: 16 sayısı yazılırken 'sechs' kelimesinin sondaki 's' harfi düşer ve sechzehn şeklinde yazılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q8",
+                      "text": "Bir arkadaşınız telefon numarasındaki '12' sayısını Almanca ifade etmek istemektedir. 12 sayısının Almanca karşılığı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "elf",
+                        "zwölf",
+                        "zehn",
+                        "zwanzig"
+                      ],
+                      "answer": 1,
+                      "explanation": "Sayı Bilgisi: Almancada 12 sayısı zwölf kelimesi ile ifade edilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q9",
+                      "text": "Almanca sayılarda 11 sayısı kuralsız sayılardan biridir ve 'elf' olarak adlandırılır. 20 sayısı ise düzeltmeli yapıdadır. 20 sayısının Almanca yazılışı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "zwanzig",
+                        "dreißig",
+                        "vierzig",
+                        "zweizig"
+                      ],
+                      "answer": 0,
+                      "explanation": "Onluk Sayılar: Almancada 20 sayısı zwanzig kelimesi ile ifade edilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q10",
+                      "text": "Bir Almanca dinleme metninde 'eins-null-zwei-vier-drei' şeklinde kodlanan posta kodu sayısal olarak aşağıdakilerden hangisine karşılık gelir?",
+                      "options": [
+                        "10423",
+                        "10234",
+                        "12043",
+                        "10243"
+                      ],
+                      "answer": 3,
+                      "explanation": "Kodlama ve Sayılar: 'eins (1) - null (0) - zwei (2) - vier (4) - drei (3)' sıralaması 10243 rakamını oluşturur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q11",
+                      "text": "Almancada birinin adını öğrenmek için 'Wie heißt du?' veya 'Wer bist du?' soruları sorulur. 'Adın ne?' sorusuna verilebilecek en uygun Almanca cevap cümlesi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Ich wohne in Berlin.",
+                        "Ich bin 19 Jahre alt.",
+                        "Ich heiße Sabine.",
+                        "Mir geht es gut."
+                      ],
+                      "answer": 2,
+                      "explanation": "İsim Sorma ve Cevaplama: 'Wie heißt du?' sorusunun karşılığı olarak kişi ismini Ich heiße Sabine şeklinde belirtir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q12",
+                      "text": "Almancada bir kişinin yaşını sormak için 'Wie alt bist du?' (Kaç yaşındasın?) kalıbı kullanılır. Bu soruya yaşımızı belirtirken hangi kalıpla cevap veririz?",
+                      "options": [
+                        "Ich habe ... Jahre alt.",
+                        "Meine Jahre ist ...",
+                        "Ich bin ... Jahre alt.",
+                        "Ich wohne ... Jahre alt."
+                      ],
+                      "answer": 2,
+                      "explanation": "Yaş Belirtme: Yaş ifade edilirken 'sein' fiili kullanılır ve cümle Ich bin ... Jahre alt yapısıyla kurulur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q13",
+                      "text": "Bir arkadaşınıza ikamet ettiği şehri sormak istediğinizde Almanca 'Wo wohnst du?' (Nerede oturuyorsun?) sorusunu yöneltirsiniz. Bu soruya verilecek doğru cevap kalıbı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Ich bin aus Berlin.",
+                        "Mein Wohnort ist Berlin.",
+                        "Ich wohne in Berlin.",
+                        "Ich heiße Berlin."
+                      ],
+                      "answer": 2,
+                      "explanation": "Nerede Yaşadığını Söyleme: İkamet yeri belirtilirken 'wohnen' fiili ve 'in' edatı kullanılarak Ich wohne in Berlin denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q14",
+                      "text": "Almancada telefon numarası sorulurken 'Wie ist deine Telefonnummer?' kalıbı tercih edilir. Bu soruya telefon numarasını söyleyerek cevap veren biri cümleye nasıl başlamalıdır?",
+                      "options": [
+                        "Ich habe Telefonnummer ...",
+                        "Meine Telefonnummer ist ...",
+                        "Telefonnummer hat ...",
+                        "Mein Telefon ist ..."
+                      ],
+                      "answer": 1,
+                      "explanation": "Telefon Numarası İfadesi: Telefon numarası verilirken Meine Telefonnummer ist ... ifadesi kullanılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q15",
+                      "text": "Karşınızdaki birine adresini resmî biçimde (siz hitabıyla) sormak istediğinizde hangi Almanca soru cümlesini kullanmalısınız?",
+                      "options": [
+                        "Wie ist deine Adresse?",
+                        "Wie ist Ihre Adresse?",
+                        "Wo ist deine Adresse?",
+                        "Wer ist Ihre Adresse?"
+                      ],
+                      "answer": 1,
+                      "explanation": "Resmî Soru Kalıbı: Resmî/kibar hitapta 'Ihre' iyelik zamiri kullanılarak Wie ist Ihre Adresse? sorusu yöneltilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q16",
+                      "text": "Almancada düzenli fiiller öznelere göre çekimlenirken fiil köküne belirli ekler getirilir (-e, -st, -t, -en). 'Wohnen' (oturmak/yaşamak) fiilinin 'du' (sen) öznesine göre doğru çekimi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "wohne",
+                        "wohnt",
+                        "wohnen",
+                        "wohnst"
+                      ],
+                      "answer": 3,
+                      "explanation": "Fiil Çekimi (wohnen): 'Wohnen' fiili 'du' öznesiyle çekimlendiğinde köke '-st' eki gelir ve wohnst olur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q17",
+                      "text": "Almancada olmak anlamına gelen 'sein' fiili düzensiz bir fiildir ve öznelere göre tamamen değişir. 'Ich' (ben) öznesi için 'sein' fiilinin doğru çekimi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "bist",
+                        "sind",
+                        "ist",
+                        "bin"
+                      ],
+                      "answer": 3,
+                      "explanation": "Sein Fiili Çekimi: 'Sein' fiilinin 'ich' birinci tekil şahıs çekimi bin şeklindedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q18",
+                      "text": "Almancada 'heißen' (adı olmak) fiili 'er/sie/es' (o) özneleri ile çekimlendiğinde fiil köküne '-t' eki alır. Buna göre 'O (kız) adı Nicole'dur' cümlesinin Almancası aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Sie heiße Nicole.",
+                        "Sie heißen Nicole.",
+                        "Sie heißt Nicole.",
+                        "Sie heißt du Nicole."
+                      ],
+                      "answer": 2,
+                      "explanation": "Heißen Çekimi: Üçüncü tekil şahıs (sie - o) için 'heißen' fiili heißt olarak çekimlenir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q19",
+                      "text": "Almancada bir kelimeyi veya ismi harf harf kodlamak/hecelemek için 'buchstabieren' fiili kullanılır. 'Ich' (ben) öznesiyle 'Kodluyorum / Harf harf söylüyorum' ifadesinin Almancası nedir?",
+                      "options": [
+                        "Ich buchstabierst",
+                        "Ich buchstabiere",
+                        "Ich buchstabiert",
+                        "Ich buchstabieren"
+                      ],
+                      "answer": 1,
+                      "explanation": "Fiil Çekimi: 'Buchstabieren' fiili 'ich' öznesiyle çekimlendiğinde '-e' takısı alır ve Ich buchstabiere olur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q20",
+                      "text": "Almancada kibar/resmî hitap olan 'Sie' (Siz) öznesi ile 'wohnen' fiili kullanılırken fiil çekim eki ne olmalıdır?",
+                      "options": [
+                        "wohnst",
+                        "wohnt",
+                        "wohnen",
+                        "wohne"
+                      ],
+                      "answer": 2,
+                      "explanation": "Resmî Hitap Çekimi: Resmî 'Sie' öznesiyle fiiller yalın haldeki gibi '-en' takısı alır: wohnen.",
+                      "year": null
+                    },
+                    {
+                      "id": "q21",
+                      "text": "Almancada 'Benim adım...' veya 'Benim telefon numaram...' derken mülkiyet belirten iyelik zamirleri (Possessivpronomen) kullanılır. Eril/nötr kelimeler için 'mein', dişil (feminim) kelimeler için 'meine' kullanılır. 'Telefonnummer' dişil bir kelime olduğuna göre 'Benim telefon numaram' ifadesi nasıl yazılır?",
+                      "options": [
+                        "Mein Telefonnummer",
+                        "Meines Telefonnummer",
+                        "Meine Telefonnummer",
+                        "Meiner Telefonnummer"
+                      ],
+                      "answer": 2,
+                      "explanation": "İyelik Zamiri: Dişil isimlerle (die Telefonnummer) iyelik zamiri sonuna '-e' eklenerek Meine Telefonnummer şeklinde kullanılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q22",
+                      "text": "Almancada kişiyi tanıtmak için 'Bu kimdir?' sorusu sorulurken 'Wer ist das?' kalıbı kullanılır. Cevap verirken 'Bu ...' demek için hangi gösterme zamiri kullanılır?",
+                      "options": [
+                        "Es wohnt ...",
+                        "Du bist ...",
+                        "Wer ist ...",
+                        "Das ist ..."
+                      ],
+                      "answer": 3,
+                      "explanation": "Tanıtma Kalıbı: Birini tanıtırken Das ist ... (Bu ...) yapısı tercih edilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q23",
+                      "text": "Almancada W-Fragen (Soru kelimesiyle başlayan sorular) kurulurken soru kelimesi (Wer, Wie, Wo) cümlenin ilk elemanıdır. Çekimli fiil ise kaçıncı sırada yer alır?",
+                      "options": [
+                        "Birinci sırada",
+                        "Üçüncü sırada",
+                        "En son sırada",
+                        "İkinci sırada"
+                      ],
+                      "answer": 3,
+                      "explanation": "Soru Cümlesi Yapısı: Almanca W-Fragen sorularında çekimli fiil daima ikinci sırada bulunur (Örn: Wo *wohnst* du?).",
+                      "year": null
+                    },
+                    {
+                      "id": "q24",
+                      "text": "Almancada Ja/Nein Fragen (Evet/Hayır soruları) fiil başa getirilerek kurulur. Örneğin 'Bist du sechzehn Jahre alt?' (16 yaşında mısın?). Bu soruya olumsuz yanıt verirken hangi kelime kullanılır?",
+                      "options": [
+                        "Ja, ich bin sechzehn.",
+                        "Doch, ich bin sechzehn.",
+                        "Nein, ich bin nicht sechzehn Jahre alt.",
+                        "Danke, mir geht es gut."
+                      ],
+                      "answer": 2,
+                      "explanation": "Olumsuz Cevap Kalıbı: Evet/Hayır sorularına olumsuz yanıt verirken cümlenin başında 'Nein' ve fiilden sonra nicht olumsuzluk kelimesi kullanılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q25",
+                      "text": "Almancada bir erkek kişiden bahsederken 'o' anlamında 'er', bir kadın kişiden bahsederken 'sie' zamiri kullanılır. Stefan hakkında konuşurken 'O 19 yaşındadır' demek için hangi zamir kullanılmalıdır?",
+                      "options": [
+                        "Sie ist 19 Jahre alt.",
+                        "Er ist 19 Jahre alt.",
+                        "Es ist 19 Jahre alt.",
+                        "Ich bin 19 Jahre alt."
+                      ],
+                      "answer": 1,
+                      "explanation": "Kişi Zamiri (Er): Erkek şahıslar için üçüncü tekil şahıs zamiri er kullanılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q26",
+                      "text": "Bir konuşmada söylenen bir ismi veya cümleyi anlayamayıp 'Efendim? / Nasıl anlayamadım?' anlamında tekrar ettirmek için Almancada hangi ifade kullanılır?",
+                      "options": [
+                        "Wie geht's?",
+                        "Wie bitte?",
+                        "Wie alt?",
+                        "Wer ist das?"
+                      ],
+                      "answer": 1,
+                      "explanation": "Nezaket İfadesi: Anlaşılmayan bir durumu tekrar sordurmak için Almancada Wie bitte? kalıbı kullanılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q27",
+                      "text": "Almanca bir diyalogda birisi size 'Wie geht es dir?' (Nasılsın?) diye sorduğunda 'Teşekkürler, iyiyim' cevabını vermek için hangi ifadeyi kullanmalısınız?",
+                      "options": [
+                        "Macht nichts.",
+                        "Ich heiße gut.",
+                        "Ich bin in Ordnung.",
+                        "Danke, mir geht es gut."
+                      ],
+                      "answer": 3,
+                      "explanation": "Hal Hatır Sorma: 'Nasılsın?' sorusuna verilen standart olumlu cevap Danke, mir geht es gut şeklindedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q28",
+                      "text": "Telefonda yanlış bir numara arandığında arayan kişinin 'Oh, Verzeihung!' (Özür dilerim!) demesi üzerine karşı tarafın 'Önemli değil / Rica ederim' anlamında verdiği yanıt aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Wie bitte?",
+                        "Ich weiß nicht.",
+                        "Guten Tag.",
+                        "Macht nichts."
+                      ],
+                      "answer": 3,
+                      "explanation": "Özür Kabul Etme: Özür dilendiğinde verilen 'Zararı yok / Önemli değil' cevabı Almancada Macht nichts kalıbıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q29",
+                      "text": "Bir kişiyle tanışırken veya diyalog başlatırken günün ortasında kullanılan yaygın Almanca selamlama ifadesi 'Guten Tag' (İyi günler) şeklindedir. Arkadaşlar arasında kullanılan daha samimi selamlaşma sözcüğü aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Hallo",
+                        "Tschüss",
+                        "Auf Wiedersehen",
+                        "Gute Nacht"
+                      ],
+                      "answer": 0,
+                      "explanation": "Selamlaşma Sözcüğü: Almancada samimi selamlaşma ifadesi Hallo sözcüğüdür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q30",
+                      "text": "Diyalogda karşınızdaki kişiye 'Ya sen? / Sen nasılsın?' diye kısa yoldan soru yöneltmek istediğinizde kullanılan Almanca pratik kalıp aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Und du?",
+                        "Wer du?",
+                        "Wo du?",
+                        "Was du?"
+                      ],
+                      "answer": 0,
+                      "explanation": "Pratik Soru: Karşı tarafa aynı soruyu yöneltmek için Und du? (Ya sen?) ifadesi kullanılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q31",
+                      "text": "Şu diyaloğu inceleyiniz:<br>Nicole: 'Wie alt bist du, Ludmilla?'<br>Ludmilla: 'Ich bin siebzehn Jahre alt. Und du?'<br>Nicole: 'Ich bin achtzehn Jahre alt.'<br><br>Bu diyalogda verilen bilgilere göre Nicole kaç yaşındadır?",
+                      "options": [
+                        "16",
+                        "17",
+                        "19",
+                        "18"
+                      ],
+                      "answer": 3,
+                      "explanation": "Diyalog Okuma (Yaş): Metinde Nicole kendisinin 18 yaşında olduğunu (achtzehn Jahre alt) ifade etmektedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q32",
+                      "text": "Şu telefon görüşmesi diyalogunu okuyunuz:<br>Thomas: 'Guten Tag, hier ist Thomas Schmidt. Sind Sie Frau Steiner?'<br>Maria: 'Guten Tag, nein ich bin Maria Müller.'<br>Thomas: 'Ist das nicht die Telefonnummer 24125889?'<br>Maria: 'Nein, das ist die Nummer 24115889.'<br><br>Metne göre Thomas'ın aradığı ama yanlış ulaşamadığı kişinin adı nedir?",
+                      "options": [
+                        "Thomas Schmidt",
+                        "Maria Müller",
+                        "Frau Steiner",
+                        "Sabine Obermann"
+                      ],
+                      "answer": 2,
+                      "explanation": "Diyalog Analizi: Thomas görüşmede Bayan Steiner'ı (Frau Steiner) aradığını belirtmektedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q33",
+                      "text": "Şu diyalog kesitini okuyunuz:<br>Stefan: 'Das ist Ludmilla Omelinksya.'<br>Nicole: 'Wie bitte?'<br>Stefan: 'Ich buchstabiere: e-l-u-d-m-i-l-l-a.'<br><br>Stefan burada hangi işlemi gerçekleştirmektedir?",
+                      "options": [
+                        "İsmi harf harf hecelemektedir (kodlamaktadır).",
+                        "Yaşını belirtmektedir.",
+                        "Telefon numarasını söylemektedir.",
+                        "Adres bilgisi vermektedir."
+                      ],
+                      "answer": 0,
+                      "explanation": "Buchstabieren Eylemi: Harfleri teker teker telaffuz ederek ismi kodlama/heceleme işlemi yapılmaktadır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q34",
+                      "text": "Şu metni okuyunuz:<br>'Ich wohne in Berlin-Mitte. Die Postleitzahl ist 10243.'<br><br>Metinde kişinin yaşadığı semt ve şehir neresidir?",
+                      "options": [
+                        "Berlin - Mitte",
+                        "Hamburg - Bergedorf",
+                        "München - Zentrum",
+                        "Stuttgart - Süd"
+                      ],
+                      "answer": 0,
+                      "explanation": "Metin İnceleme: Cümlede kişinin Berlin-Mitte semtinde ikamet ettiği açıkça yazmaktadır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q35",
+                      "text": "Şu diyaloğu okuyunuz:<br>Person A: 'Wohnst du in Stuttgart?'<br>Person B: 'Nein, ich wohne in Hamburg.'<br><br>Person B'nin ikamet ettiği şehir aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Hamburg",
+                        "Berlin",
+                        "Stuttgart",
+                        "Mannheim"
+                      ],
+                      "answer": 0,
+                      "explanation": "Okuduğunu Anlama: Person B Stuttgart'ta yaşamadığını, Hamburg şehrinde yaşadığını belirtmiştir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q36",
+                      "text": "Almancada adres sorulup verilirken sokak/cadde ismi verilir. Örneğin 'Pınarbaşı Caddesi 15'. Adres sorusunun Almanca soru kalıbı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Wo ist deine Telefonnummer?",
+                        "Wie ist deine Adresse?",
+                        "Wie alt bist du?",
+                        "Wer ist deine Adresse?"
+                      ],
+                      "answer": 1,
+                      "explanation": "Adres Sorma: Adres öğrenmek için Wie ist deine Adresse? sorusu yöneltilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q37",
+                      "text": "Almancada 'Postleitzahl' kelimesi ne anlama gelmektedir?",
+                      "options": [
+                        "Telefon Numarası",
+                        "Posta Kodu",
+                        "Ev Adresi",
+                        "Sokak Adı"
+                      ],
+                      "answer": 1,
+                      "explanation": "Kelime Bilgisi: 'Die Postleitzahl' terimi Almancada Posta Kodu anlamına gelir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q38",
+                      "text": "Bir tanıtım cümlesinde 'Ich bin ... Jahre alt' kalıbındaki boşluğa gelmesi gereken kavram aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Şehir ismi",
+                        "Yaş sayısı",
+                        "Telefon numarası",
+                        "Posta kodu"
+                      ],
+                      "answer": 1,
+                      "explanation": "Gramatik Kalıp: 'Jahre alt' ifadesinin önüne kişinin yaş sayısı getirilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q39",
+                      "text": "Almancada 'Wohnort' terimi kişisel bilgi formlarında neyi ifade etmek için kullanılır?",
+                      "options": [
+                        "İkamet Yeri / Yaşanan Şehir",
+                        "Meslek Unvanı",
+                        "Doğum Tarihi",
+                        "Cep Telefonu"
+                      ],
+                      "answer": 0,
+                      "explanation": "Terim Anlamı: 'Wohnort' kelimesi kişinin ikamet ettiği yeri/şehri temsil eder.",
+                      "year": null
+                    },
+                    {
+                      "id": "q40",
+                      "text": "Almancada 'Wie' soru kelimesi 'nasıl' anlamına gelse de isim, telefon numarası ve adres sorarken Türkçedeki 'ne / nedir' sorusu yerine kullanılır. Buna göre aşağıdakilerden hangisi 'Wie' ile başlar?",
+                      "options": [
+                        "Wie ist deine Telefonnummer?",
+                        "Wer ist das?",
+                        "Wo wohnst du?",
+                        "Wo liegt Berlin?"
+                      ],
+                      "answer": 0,
+                      "explanation": "Soru Kelimeleri Kullanımı: Telefon numarası sorulurken 'Wie' soru kelimesi kullanılarak Wie ist deine Telefonnummer? yazılır.",
                       "year": null
                     }
                   ]
