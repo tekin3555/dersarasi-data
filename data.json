@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-05T10:57:30.854Z",
+  "updatedAt": "2026-12-05T11:10:29.422Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -14,7 +14,7 @@
     "examMin": 0,
     "goal": 150,
     "footer": "© 2026 Ders Arası",
-    "dataUrl": "https://gist.githubusercontent.com/tekin3555/ef85af29c35f2c7baf44352d3650a1f9/raw/data.json",
+    "dataUrl": "https://raw.githubusercontent.com/tekin3555/dersarasi-data/refs/heads/main/data.json",
     "groups": [
       {
         "id": "g1",
