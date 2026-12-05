@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-05T08:30:00.000Z",
+  "updatedAt": "2026-12-05T08:44:53.847Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -10073,6 +10073,538 @@
                       ],
                       "answer": 3,
                       "explanation": "Ekzositoz enerji harcanan bir aktif geçiş biçimidir; pasif geçiş değildir.",
+                      "year": null
+                    }
+                  ]
+                },
+                {
+                  "id": "tv5ne4m",
+                  "title": "Küçük Moleküllerin Hareketi: Difüzyon ve Ozmoz",
+                  "objective": "Küçük moleküllerin hücre zarından pasif geçişi ile ilgili deney yapmanız beklenmektedir.",
+                  "summary": {
+                    "type": "html",
+                    "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrkP0DuYZt5NQl7tz1Om0HGxZM61f6QCoyHcpFStO3VH6Iczw3SznPoWnCncyISCK5JiEQbuB9vq8eZzdZ9i23ux5lQUtlQkMpCFp-BhERIwfiCAvYSmdfHwcq8yTt1tMPOBTHvXYs3R_6Jjd5OeO4AyLRU_R82eCiBtZlEEku8nbsSQ/s1600/02.webp\">"
+                  },
+                  "video": null,
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "text": "Bir biyoloji dersinde öğretmen, ATP harcanmadan gerçekleşen ve maddelerin kendi kinetik enerjileriyle hareket ettiği taşıma biçimlerini genel bir başlık altında toplamak istemektedir. Bu doğrultuda, difüzyon ve ozmoz olaylarının ortaklaşa dâhil edildiği taşıma kategorisi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Pasif taşıma",
+                        "Aktif taşıma",
+                        "Endositoz",
+                        "Ekzositoz"
+                      ],
+                      "answer": 0,
+                      "explanation": "Pasif Taşıma: Enerji gereksinimi olmayan ve moleküllerin hareketini sağlayan taşıma çeşitleridir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q2",
+                      "text": "Suyun seçici geçirgen bir zardan, su moleküllerinin çok olduğu (az yoğun) ortamdan su moleküllerinin az olduğu (çok yoğun) ortama doğru net geçişi gerçekleşmektedir. Bu tanıma göre suyun yarı geçirgen bir zardan difüzyonuna ne ad verilir?",
+                      "options": [
+                        "Diyaliz",
+                        "Plazmoliz",
+                        "Ozmoz",
+                        "Turgor"
+                      ],
+                      "answer": 2,
+                      "explanation": "Ozmoz: Suyun yarı geçirgen bir zardan difüzyonudur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q3",
+                      "text": "Hücre içi madde yoğunluğu %0,9 NaCl içeren bir alyuvar hücresi, yine %0,9 NaCl yoğunluğuna sahip bir çözeltiye konulduğunda hücre hacminde net bir değişim gözlenmemektedir. Hücrenin iç yoğunluğu ile eş yoğunlukta olan bu tür çözeltilere ne ad verilir?",
+                      "options": [
+                        "Hipertonik çözelti",
+                        "İzotonik çözelti",
+                        "Hipotonik çözelti",
+                        "Saf su çözeltisi"
+                      ],
+                      "answer": 1,
+                      "explanation": "İzotonik Çözelti: Hücrenin iç yoğunluğu ile eş yoğunlukta olan çözeltidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q4",
+                      "text": "Bitki hücreleri yoğunluğu kendisinden çok düşük olan ortamlara (örneğin saf suya) koyulduğunda hücre içine su girer ve hücre şişer. Bitki hücrelerinin saf suya konmasıyla içine su alıp şişerek hücre çeperine uyguladığı bu itme kuvvetine ne ad verilir?",
+                      "options": [
+                        "Osmotik basınç",
+                        "Plazmoliz basıncı",
+                        "Emme kuvveti",
+                        "Turgor basıncı"
+                      ],
+                      "answer": 3,
+                      "explanation": "Turgor Basıncı: Bitki hücrelerinin saf suya konmasıyla içine su alıp şişerek hücre çeperine itme kuvveti uygulamasıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q5",
+                      "text": "Bir araştırmacı, bir hücrenin içine su alarak şiştiğini gözlemlemektedir. Hücrenin içine su alarak şişmesine neden olan, hücreye göre daha az yoğun (daha yüksek su potansiyeline sahip) çözelti türü aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Hipertonik çözelti",
+                        "Hipotonik çözelti",
+                        "İzotonik çözelti",
+                        "Doymuş çözelti"
+                      ],
+                      "answer": 1,
+                      "explanation": "Hipotonik Çözelti: Hücrenin içine su alarak şiştiği çözeltidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q6",
+                      "text": "Bir kahve dükkânının önünden geçerken taze çekilmiş kahve kokusunun sokaktaki insanlar tarafından hemen algılanması, moleküllerin yayılma davranışı ile ilgilidir. Kahve kokusunun ortama yayılmasının temel fiziksel nedeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Gaz moleküllerinin yüksek konsantrasyondan düşük konsantrasyona difüzyonu",
+                        "Koku moleküllerinin ozmoz yoluyla hücre içine çekilmesi",
+                        "Hücrelerin ATP harcayarak koku moleküllerini aktif taşıması",
+                        "Kahve taneciklerinin zardan süzülerek diyaliz olması"
+                      ],
+                      "answer": 0,
+                      "explanation": "Difüzyon: Koku moleküllerinin yoğun ortamdan az yoğun ortama doğru yayılması olayına günlük yaşamdan bir örnektir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q7",
+                      "text": "Sıcak bir bardak suyun içerisine tek kullanımlık bir poşet çay bırakıldığında, çayın renginin ve aromasının zamanla bardağın tamamına dağıldığı görülür. Poşet çayın demlenmesi sırasında gerçekleşen bu olay aşağıdakilerin hangisine doğrudan örnektir?",
+                      "options": [
+                        "Ozmoz",
+                        "Plazmoliz",
+                        "Aktif taşıma",
+                        "Difüzyon"
+                      ],
+                      "answer": 3,
+                      "explanation": "Difüzyon: Poşet çayın demlenmesi, maddelerin yoğun ortamdan az yoğun ortama doğru hareketine günlük yaşam örneğidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q8",
+                      "text": "Bir ev hanımı doğradığı taze salatalıkların üzerine sofra tuzu serptiğinde, bir süre sonra tabağın dibinde sıvı biriktiğini ve salatalıkların sulandığını fark etmiştir. Salatalığın sulanmasına neden olan temel mekanizma aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Tuz moleküllerinin salatalık içine girerek su üretmesi",
+                        "Salatalık hücrelerinin aktif taşıma ile dışarıya su pompalaması",
+                        "Oluşan hipertonik ortam nedeniyle suyun hücre içinden dışarıya ozmozla çıkması",
+                        "Salatalık çeperinin basınca dayanamayıp parçalanması"
+                      ],
+                      "answer": 2,
+                      "explanation": "Ozmoz ve Hipertonik Ortam: Salataya tuz eklendiğinde hipertonik ortam oluşur ve su, hücre içinden dışarıya ozmozla hareket ederek salatayı sulandırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q9",
+                      "text": "Salataya tuz döküldüğünde tuz moleküllerinin sebzelerin yüzeyinden iç kısımlarına doğru yayılması hangi taşıma olayı ile gerçekleşir?",
+                      "options": [
+                        "Tuz moleküllerinin yüksek konsantrasyondan düşük konsantrasyona difüzyonu",
+                        "Tuz moleküllerinin zardan ozmoz ile geçişi",
+                        "Tuzun hücre tarafından ekzositozla içeri alınması",
+                        "Tuzun turgor basıncı oluşturarak hücreyi şişirmesi"
+                      ],
+                      "answer": 0,
+                      "explanation": "Difüzyon: Tuz molekülleri yüksek konsantrasyonlu bölgeden düşük konsantrasyonlu bölgeye doğru difüzyonla hareket eder.",
+                      "year": null
+                    },
+                    {
+                      "id": "q10",
+                      "text": "Bir odaya sıkılan kolonya veya parfüm kokusunun kısa sürede odanın en uzak köşesinden bile hissedilmesi durumunda moleküllerin hareket yönü nasıldır?",
+                      "options": [
+                        "Düşük konsantrasyondan yüksek konsantrasyona doğru aktif hareket",
+                        "Sıvı halden katı hale geçerek çökme hareketi",
+                        "Ozmotik basınç farkıyla zardan süzülme hareketi",
+                        "Yüksek konsantrasyonlu bölgeden düşük konsantrasyonlu bölgeye doğru yayılma"
+                      ],
+                      "answer": 3,
+                      "explanation": "Difüzyon Yönü: Parfüm kokusunun yayılması, maddelerin yoğun ortamdan az yoğun ortama doğru hareketidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q11",
+                      "text": "Sirke içerisinde tutularak kabuğu eritilmiş bir çiğ yumurta saf su dolu bir kaba konduğunda yumurtanın hacminin arttığı ve şiştiği gözlemlenmiştir. Yumurtanın şişmesinin nedeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Yumurta içindeki proteinlerin dışarıya difüzyonla çıkması",
+                        "Dış ortamın hipotonik olması ve suyun ozmozla yumurtanın içine girmesi",
+                        "Yumurtanın hücre zarının aktif taşıma ile mineral alması",
+                        "Dış ortamdaki çözeltinin hipertonik olup yumurtadan su çekmesi"
+                      ],
+                      "answer": 1,
+                      "explanation": "Ozmoz ve Hücre Zarı: Sulu ortama konulan yumurta, dış ortamın hipotonik olması nedeniyle içine su alarak şişer.",
+                      "year": null
+                    },
+                    {
+                      "id": "q12",
+                      "text": "Bir grup öğrenci patates dilimlerinin farklı tuz yoğunluğuna sahip çözeltilerde ağırlık değişimini incelemek üzere bir deney tasarlamıştır. Bu deneyde patateslerin bekleme süresi ve ortamın tuz yoğunluğu aşağıdakilerden hangisini oluşturur?",
+                      "options": [
+                        "Bağımlı değişken",
+                        "Sabit tutulan kontrol değişkeni",
+                        "Bağımsız değişken",
+                        "Deneyin hata parametresi"
+                      ],
+                      "answer": 2,
+                      "explanation": "Bağımsız Değişken: Patates deneyi tasarımında bekleme süresi ve ortamın tuz yoğunluğu bağımsız değişkenlerdir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q13",
+                      "text": "Patates dilimlerinin farklı tuz çözeltilerinde bekletilmesi deneyi sonucunda ölçülen patates ağırlıkları ve doku sertlik derecesi değişkenler açısından nasıl sınıflandırılır?",
+                      "options": [
+                        "Bağımlı değişken",
+                        "Bağımsız değişken",
+                        "Nitel değişken",
+                        "Rastgele değişken"
+                      ],
+                      "answer": 0,
+                      "explanation": "Bağımlı Değişken: Patateslerin ağırlıkları ve doku yapısı, bağımsız değişkenlere bağlı olarak değişen bağımlı değişkenlerdir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q14",
+                      "text": "Böbrek yetmezliği olan hastalarda kanda biriken zararlı atık maddelerin ve fazla sıvının yarı geçirgen bir zar yardımıyla temizlenmesi işlemine diyaliz denir. Diyaliz makinesinde gerçekleşen bu temizleme süreci temel olarak hangi fiziksel ilkeye dayanır?",
+                      "options": [
+                        "Fagositoz ile hücresel yutma",
+                        "ATP harcanarak yapılan aktif taşıma",
+                        "Turgor basıncı oluşturma",
+                        "Küçük moleküllerin yarı geçirgen zardan difüzyonu ve süzülmesi"
+                      ],
+                      "answer": 3,
+                      "explanation": "Diyaliz: Kanın diyaliz makinesinde temizlenmesi difüzyon ve ozmoz ilkelerine dayanan bir pasif süzülme olayıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q15",
+                      "text": "Sıcak bir yaz gününde tezgahta bırakılan taze sebzelerin bir süre sonra suyunu kaybederek büzüştüğü ve pörsüdüğü görülür. Kuru ortamlarda sebzelerin büzüşmesine yol açan temel neden aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Sebzelerin dış ortamdan aktif olarak tuz alması",
+                        "Hücre duvarının çözünerek yok olması",
+                        "Sebze hücrelerinin dış ortama su kaybetmesi (ozmoz)",
+                        "Hücre içinde turgor basıncının aşırı artması"
+                      ],
+                      "answer": 2,
+                      "explanation": "Su Kaybı ve Ozmoz: Kuru ortamda sebzelerin buruşması hücrelerin ozmoz yoluyla su kaybetmesiyle gerçekleşir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q16",
+                      "text": "Ateş yakıldığında oluşan dumanın kısa sürede atmosfere doğru yayılması olayını en iyi açıklayan kavram aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Ozmoz",
+                        "Difüzyon",
+                        "Plazmoliz",
+                        "Turgor"
+                      ],
+                      "answer": 1,
+                      "explanation": "Difüzyon: Dumanın atmosfere yayılması maddelerin yoğun ortamdan az yoğun ortama hareketine örnektir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q17",
+                      "text": "Bir su bardağına damlatılan bir damla mürekkebin hiçbir karıştırma yapılmaksızın tüm bardağı renklendirmesi olayı ile ilgili aşağıdakilerden hangisi doğrudur?",
+                      "options": [
+                        "Mürekkep molekülleri yüksek konsantrasyondan düşük konsantrasyona difüze olmuştur",
+                        "Suyun molekülleri aktif taşıma ile mürekkebi yutmuştur",
+                        "Mürekkep molekülleri ozmoz ile dibe çökmüştür",
+                        "Kinetik enerji harcanmadığı için yayılma durmuştur"
+                      ],
+                      "answer": 0,
+                      "explanation": "Mürekkebin Yayılması: Damlatılan boyanın tüm suyu renklendirmesi difüzyon kuralına göre yoğun ortamdan az yoğun ortama harekettir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q18",
+                      "text": "Özdeş üç patates bloğu %0 (saf su), %5 ve %20 tuz içeren çözeltilere konulmuştur. Belirli bir süre sonunda en çok ağırlık kaybeden ve en yumuşak dokuya sahip olan patates hangi çözeltideki patatestir?",
+                      "options": [
+                        "Saf su içeren kaptaki patates",
+                        "%5 tuz çözeltisindeki patates",
+                        "Tüm patateslerin ağırlık kaybı eşittir",
+                        "%20 tuz çözeltisindeki patates"
+                      ],
+                      "answer": 3,
+                      "explanation": "Hipertonik Değişim: En yüksek tuz yoğunluğuna (%20) sahip ortam en hipertonik ortam olup patatesten en fazla suyu çekerek ağırlık kaybını ve yumuşamayı artırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q19",
+                      "text": "Bitkiler sulandığında yapraklarının ve gövdesinin daha dik ve canlı görünmesinin temel nedeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Hücrelerin su kaybederek plazmolize uğraması",
+                        "Köklerden alınan suyun hücrelere girerek turgor basıncı oluşturması",
+                        "Bitkinin aktif taşıma ile hücre dışına su pompalaması",
+                        "Hücre zarlarının kalınlaşarak sertleşmesi"
+                      ],
+                      "answer": 1,
+                      "explanation": "Turgor ve Canlılık: Bitkiler sulandığında hücre içine su girer ve oluşan turgor basıncı yaprakların canlı görünmesini sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q20",
+                      "text": "Denizde uzun süre kalan bir insanın parmak uçlarındaki derinin buruşmasının temel sebebi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Deniz suyunun hipotonik olup hücrelere aşırı su doldurması",
+                        "Deri hücrelerinin aktif taşıma ile denizdeki tuzu içeri alması",
+                        "Deniz suyunun hipertonik olması nedeniyle deri hücrelerinden dışarı su çıkması",
+                        "Deri hücrelerinin turgor basıncı nedeniyle patlaması"
+                      ],
+                      "answer": 2,
+                      "explanation": "Derinin Buruşması: Deniz suyu vücut sıvısına göre hipertonik olduğundan ozmozla su kaybına ve derinin buruşmasına neden olur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q21",
+                      "text": "Aşağıdaki düzenekte bir huni %20'lik şeker çözeltisi ile doldurulmuş ve ağzı yarı geçirgen zar ile kapatılarak %5'lik şeker çözeltisi bulunan bir behere daldırılmıştır. Süreç içerisinde hunideki sıvı seviyesinde nasıl bir değişim beklenir?",
+                      "options": [
+                        "Hunideki sıvı seviyesi düşer çünkü şeker dışarı çıkar",
+                        "Sıvı seviyesi değişmez çünkü şeker zardan geçemez",
+                        "Beherdeki sıvı tamamen kurur",
+                        "Hunideki sıvı seviyesi yükselir çünkü beherden huniye su girer"
+                      ],
+                      "answer": 3,
+                      "explanation": "Ozmoz Düzeneği: Huni içindeki çözelti (%20) behere (%5) göre daha yoğun (hipertonik) olduğu için dışarıdan huniye ozmozla su girer ve sıvı seviyesi yükselir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q22",
+                      "text": "Küçük moleküllerin yarı geçirgen zardan pasif olarak geçişiyle ilgili verilen ilkelerden hangisi difüzyon ve ozmoz için ortaktır?",
+                      "options": [
+                        "Hücre tarafından ATP (metabolik enerji) harcanmaması",
+                        "Sadece su moleküllerinin taşınması",
+                        "Taşıyıcı proteinlerin zorunlu olarak kullanılması",
+                        "Yalnızca canlı hücrelerde gerçekleşmesi"
+                      ],
+                      "answer": 0,
+                      "explanation": "Pasif Taşıma Ortak Özelliği: Pasif taşıma çeşitleri olan difüzyon ve ozmozda ATP enerjisi harcanmaz.",
+                      "year": null
+                    },
+                    {
+                      "id": "q23",
+                      "text": "Bir bitki hücresi kendisinden daha yoğun (hipertonik) bir çözeltiye konulduğunda su kaybederek büzülür. Bu olaya biyolojide ne ad verilir?",
+                      "options": [
+                        "Deplazmoliz",
+                        "Hemoliz",
+                        "Plazmoliz",
+                        "Turgor"
+                      ],
+                      "answer": 2,
+                      "explanation": "Plazmoliz: Hücrenin hipertonik ortamda su kaybederek büzülmesidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q24",
+                      "text": "Plazmolize uğrayarak büzülmüş bir bitki hücresi saf suya (hipotonik ortam) konulduğunda yeniden su alarak eski hacmine ve formuna kavuşur. Bu olaya ne ad verilir?",
+                      "options": [
+                        "Plazmoliz",
+                        "Deplazmoliz",
+                        "Diyaliz",
+                        "Difüzyon"
+                      ],
+                      "answer": 1,
+                      "explanation": "Deplazmoliz: Plazmolize uğramış hücrenin su alarak eski haline dönmesidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q25",
+                      "text": "İçinde %5'lik şeker çözeltisi bulunan bir behere %2'lik şeker çözeltisi içeren bir huni daldırılıyor (zar yarı geçirgen). Düzenekte su hareketinin yönü ve hunideki sıvı seviyesi değişimi nasıl olur?",
+                      "options": [
+                        "Su huniye girer, huni seviyesi yükselir",
+                        "Şeker beherden huniye geçer, seviye değişmez",
+                        "Su hareket etmez çünkü şeker oranları düşüktür",
+                        "Su huniden behere çıkar, huni sıvı seviyesi düşer"
+                      ],
+                      "answer": 3,
+                      "explanation": "Ozmetik Su Hareketi: Huni içi (%2) beherden (%5) daha az yoğun (hipotonik) olduğundan su huniden behere geçer ve huni seviyesi düşer.",
+                      "year": null
+                    },
+                    {
+                      "id": "q26",
+                      "text": "Difüzyon hızı üzerinde etkili olan faktörlerle ilgili olarak, ortam sıcaklığının artırılması difüzyon hızını nasıl etkiler?",
+                      "options": [
+                        "Moleküllerin kinetik enerjisi arttığı için difüzyon hızı artar",
+                        "Sıcaklık arttıkça difüzyon tamamen durur",
+                        "Sıcaklık artışı sadece suyun difüzyonunu yavaşlatır",
+                        "Sıcaklığın difüzyon hızına hiçbir etkisi yoktur"
+                      ],
+                      "answer": 0,
+                      "explanation": "Sıcaklık ve Difüzyon: Sıcaklık ve akışkanlığın artması moleküler hareketi hızlandırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q27",
+                      "text": "Bahçedeki bir çiçeğin kokusunun rüzgarsız bir günde çevredeki geniş bir alana yayılması hangi biyolojik/fiziksel süreçle açıklanır?",
+                      "options": [
+                        "Turgor basıncı",
+                        "Aktif taşıma",
+                        "Gaz difüzyonu",
+                        "Deplazmoliz"
+                      ],
+                      "answer": 2,
+                      "explanation": "Çiçek Kokusunun Yayılması: Çiçeğin kokusunun çevreye yayılması gaz moleküllerinin difüzyonuna örnektir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q28",
+                      "text": "Bir biyoloji deneyinde özdeş patates dilimleri farklı yoğunluklardaki çözeltilere konulmuş ve belirli aralıklarla sertlik dereceleri (1: Çok sert, 5: Çok yumuşak) ölçülmüştür. Sertlik derecesi 5 olarak ölçülen bir patatesin bulunduğu çözelti ortamı hakkında ne söylenebilir?",
+                      "options": [
+                        "Saf su (hipotonik) ortamındadır",
+                        "Yüksek tuz derişimine sahip (hipertonik) bir ortamdadır",
+                        "Hücre ile eş yoğunlukta (izotonik) bir ortamdadır",
+                        "Çeperi patlamış turgor durumundaki bir ortamdadır"
+                      ],
+                      "answer": 1,
+                      "explanation": "Sertlik Ölçümü ve Yoğunluk: Patates su kaybettikçe dokusal sertliğini kaybedip yumuşar (derece 5); bu durum hipertonik ortamı gösterir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q29",
+                      "text": "Seçici geçirgen zar ile ayrılmış iki bölmeli bir kapta A bölmesine %10 nişasta, B bölmesine %2 nişasta koyulmuştur. Nişasta zardan geçemeyecek büyüklükte olduğuna göre sistemde nasıl bir denge oluşur?",
+                      "options": [
+                        "B bölmesinden A bölmesine ozmozla su geçer",
+                        "A bölmesinden B bölmesine nişasta difüze olur",
+                        "İki taraftaki su miktarı eşit kalır, değişim olmaz",
+                        "A bölmesinden B bölmesine aktif taşıma ile su pompalanır"
+                      ],
+                      "answer": 0,
+                      "explanation": "Zardan Geçemeyen Maddeler ve Ozmoz: Zar nişastaya geçirgen olmadığından su, az yoğun olan B bölmesinden çok yoğun olan A bölmesine ozmozla geçer.",
+                      "year": null
+                    },
+                    {
+                      "id": "q30",
+                      "text": "Hücre zarından madde geçişiyle ilgili olarak aşağıda verilen moleküllerden hangisi zardan doğrudan difüzyonla geçebilen küçük moleküllerden biridir?",
+                      "options": [
+                        "Nişasta",
+                        "Protein",
+                        "Glikojen",
+                        "Su ve mineraller"
+                      ],
+                      "answer": 3,
+                      "explanation": "Küçük Moleküllerin Hareketi: Su, mineral, tuz ve şeker gibi küçük moleküller difüzyon ve ozmoz ile zardan geçebilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q31",
+                      "text": "Patates deneyinde sonuçların güvenilirliğini sağlamak amacıyla kontrol altında tutulması gereken ve deneysel hataları önleyen tedbirlerden biri aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Her kapta farklı türde sebze kullanmak",
+                        "Sıcaklığı sürekli değiştirmek",
+                        "Çözeltilerin taze hazırlanması ve patateslerin taze olması",
+                        "Bekleme sürelerini rastgele belirlemek"
+                      ],
+                      "answer": 2,
+                      "explanation": "Deney Güvenilirliği: Deneyde çözeltilerin taze hazırlanması ve patateslerin bayat olmaması güvenilirlik tedbirlerindendir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q32",
+                      "text": "Bir laboratuvarda hücre içi maddelerin yoğunluğu %1 olan bir bitki hücresi sırasıyla X, Y ve Z kaplarına konuluyor. X kabında hücre şişiyor, Y kabında hacmi değişmiyor, Z kabında büzülüyor. Kapların yoğunluk sıralaması nasıldır?",
+                      "options": [
+                        "X > Y > Z",
+                        "Z > Y > X",
+                        "Y > X > Z",
+                        "X = Y = Z"
+                      ],
+                      "answer": 1,
+                      "explanation": "Çözelti Yoğunlukları: Hücrenin büzüldüğü Z kabı en yoğun (hipertonik), değişmediği Y izotonik, şiştiği X hipotoniktir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q33",
+                      "text": "Ozmoz olayı gerçekleşirken su moleküllerinin hareketini sağlayan temel kuvvet aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Hücrelerin osmotik basınç farkından doğan emme kuvveti ve kinetik enerji",
+                        "Mitokondride üretilen ATP enerjisi",
+                        "Hücre çeperinin kasılma hareketi",
+                        "Endositoz kofili oluşumu"
+                      ],
+                      "answer": 0,
+                      "explanation": "Ozmoz İtici Gücü: Ozmoz pasif bir olay olup suyun kendi kinetik enerjisi ve osmotik basınç farkıyla gerçekleşir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q34",
+                      "text": "Seçici geçirgen zar düzeneklerinde bağımlı değişken olarak sıvı yüksekliğinin seçildiği bir deneyde bağımsız değişken aşağıdakilerden hangisi olabilir?",
+                      "options": [
+                        "Huninin cam kalınlığı",
+                        "Kullanılan kabın rengi",
+                        "Ortamdaki ışık şiddeti",
+                        "Hunideki ve beherdeki çözeltilerin yoğunluk farkı"
+                      ],
+                      "answer": 3,
+                      "explanation": "Deney Değişkenleri: Çözelti yoğunluk farkı bağımsız değişken olup sıvı yüksekliğindeki değişimi (bağımlı değişken) belirler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q35",
+                      "text": "Zardan geçebilen çözünmüş maddelerin derişim farkına bağlı olarak çok oldukları yerden az oldukları yere doğru kendiliğinden yayılmasına ne denir?",
+                      "options": [
+                        "Ozmoz",
+                        "Turgor",
+                        "Difüzyon",
+                        "Plazmoliz"
+                      ],
+                      "answer": 2,
+                      "explanation": "Difüzyon Tanımı: Maddelerin yoğun ortamdan az yoğun ortama doğru hareketidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q36",
+                      "text": "Tuzlu su çözeltisinde bekletilen bir patates diliminin deney öncesi ve sonrası tartıldığında kütlesinin azaldığı tespit edilmiştir. Kütle azalmasının doğrudan nedeni nedir?",
+                      "options": [
+                        "Patatesin nişastasının dışarıya difüze olması",
+                        "Patatesteki suyun ozmozla tuzlu suya geçmesi",
+                        "Patatesin hücre çeperinin erimesi",
+                        "Patatesin dışarıdan tuz alarak hafiflemesi"
+                      ],
+                      "answer": 1,
+                      "explanation": "Patates Ağırlık Değişimi: Hipertonik tuzlu su ortamında patates dışarıya su vererek ağırlık kaybeder.",
+                      "year": null
+                    },
+                    {
+                      "id": "q37",
+                      "text": "Bir öğretmen sınıfta 'Çayın demlenmesi, salatanın sulanması, kolonyanın yayılması ve diyaliz cihazı' örneklerini tahtaya yazmıştır. Bu örneklerin tamamının ortak vurgusu nedir?",
+                      "options": [
+                        "Hücrelerin canlılığını korumak için ATP harcaması",
+                        "Protein moleküllerinin büyük yapılar oluşturması",
+                        "Tüm olayların sadece bitki hücrelerinde gerçekleşmesi",
+                        "Suyun ve küçük moleküllerin pasif hareketi (difüzyon ve ozmoz)"
+                      ],
+                      "answer": 3,
+                      "explanation": "Ortak İlke: Verilen tüm örnekler suyun ve küçük moleküllerin pasif hareketine (difüzyon ve ozmoz) dayanır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q38",
+                      "text": "Hücre çeperine sahip bitki hücrelerinde turgor basıncının artması durumunda aşağıdakilerden hangisi gözlenir?",
+                      "options": [
+                        "Hücre zarı çepere doğru yaklaşır ve hücre dikleşir",
+                        "Hücre zarı çeperden uzaklaşarak büzülür",
+                        "Hücre derhal patlayarak hemolize uğrar",
+                        "Hücredeki su miktarı sıfıra iner"
+                      ],
+                      "answer": 0,
+                      "explanation": "Turgor Etkisi: Su alan bitki hücresinde turgor basıncı artar, zar çepere yaklaşır ve bitki dikleşir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q39",
+                      "text": "Bir deneyde yarı geçirgen zarın bir tarafında %5'lik şeker çözeltisi, diğer tarafında %5'lik şeker çözeltisi bulunmaktadır. Bu sistemde su moleküllerinin geçişi ile ilgili aşağıdakilerden hangisi söylenebilir?",
+                      "options": [
+                        "Sadece bir yöne doğru net su geçişi olur",
+                        "Her iki yöne su geçişi eşit hızda devam eder (dinamik denge)",
+                        "Zar su geçişini tamamen engeller",
+                        "Şeker molekülleri hızlıca çökerek zarı tıkar"
+                      ],
+                      "answer": 1,
+                      "explanation": "İzotonik Denge: Eş yoğunluklu ortamlarda iki yönlü su geçişi eşit hızda sürer.",
+                      "year": null
+                    },
+                    {
+                      "id": "q40",
+                      "text": "İzotonik bir çözeltiden alınarak hipertonik bir ortama bırakılan, ardından saf suya aktarılan bir hücrenin hacmindeki değişim sırasıyla nasıldır?",
+                      "options": [
+                        "Önce artar, sonra azalır",
+                        "Önce değişmez, sonra büzülür",
+                        "Önce azalır (büzülür), sonra artar (şişer)",
+                        "Sürekli sabit kalır"
+                      ],
+                      "answer": 2,
+                      "explanation": "Plazmoliz ve Deplazmoliz Sırası: Hipertonik ortamda su kaybedip büzülür (plazmoliz), saf suda su alıp şişer (deplazmoliz).",
                       "year": null
                     }
                   ]
