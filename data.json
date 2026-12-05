@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-05T08:44:53.847Z",
+  "updatedAt": "2026-12-05T09:05:58.541Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -10605,6 +10605,538 @@
                       ],
                       "answer": 2,
                       "explanation": "Plazmoliz ve Deplazmoliz Sırası: Hipertonik ortamda su kaybedip büzülür (plazmoliz), saf suda su alıp şişer (deplazmoliz).",
+                      "year": null
+                    }
+                  ]
+                },
+                {
+                  "id": "tho8qk8",
+                  "title": "Hücre, Doku, Organ ve Sistemlerin Organizasyonu",
+                  "objective": "Hücre, doku, organ ve sistemlerin organizasyonuyla ilgili tümevarımsal akıl yürütmeniz beklenmektedir.",
+                  "summary": {
+                    "type": "html",
+                    "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiV-6eK9cdaGbeFNeQqtkUapeWOBI36cQ_g2tuQbztn_qWcEwIqqYjGr6biKwCMLBeg40E5EZem0uUlMoX0sV_87Ym3u_XjIdzxGFUuHAbdZbhQNrIBc__odus0LxeSVlc9mUqrFsOuKz4HGx3nvyIqYMZTTkZt2hKKOxv6BGrvi1pf6g/s1600/02.webp\">"
+                  },
+                  "video": null,
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "text": "Canlıların tüm yaşamsal faaliyetlerini belirli bir uyum, düzen ve sistem içerisinde gerçekleştirmesi genel biyolojik ilkelerle açıklanmaktadır. Canlılıktaki bu düzenli işleyiş ve yapısal yapılanmaya ne ad verilir?",
+                      "options": [
+                        "Organizasyon",
+                        "Homeostazi",
+                        "Ekosistem",
+                        "Komünite"
+                      ],
+                      "answer": 0,
+                      "explanation": "Organizasyon: Canlıların yaşamsal faaliyetlerini belirli bir sistem ve düzen içinde gerçekleştirmesine organizasyon denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q2",
+                      "text": "Bir biyoloji öğretmeni ders esnasında tahtaya \"Tek hücreli organizmalar\" başlığını yazarak öğrencilerinden bu canlılardaki en yüksek yapısal organizasyon düzeyini belirtmelerini istemiştir. Tek hücreli canlılarda yapısal organizasyon en fazla hangi seviyeye kadar ulaşabilir?",
+                      "options": [
+                        "Organel",
+                        "Doku",
+                        "Hücre",
+                        "Organ"
+                      ],
+                      "answer": 2,
+                      "explanation": "Hücre Seviyesi: Tek hücreli canlılarda yapısal organizasyon en fazla hücre seviyesine kadar ulaşır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q3",
+                      "text": "Çok hücreli karmaşık bir canlıda gerçekleşen hiyerarşik yapılanma incelendiğinde, belirli bir görevi yapmak üzere hücrelerin üstünde yer alan organizasyon basamakları gözlemlenmektedir. Çok hücreli canlılarda görülen doku, organ ve sistem organizasyonunun temel amacı nedir?",
+                      "options": [
+                        "Canlının genetik dizilimini tamamen değiştirmek",
+                        "Belirli yaşamsal görevleri uzmanlaşarak yerine getirmek",
+                        "Atomların kütlesini ve sayısını artırmak",
+                        "Tek hücreli yaşama geri dönmek"
+                      ],
+                      "answer": 1,
+                      "explanation": "Uzmanlaşma ve İş Bölümü: Çok hücreli canlılarda belirli bir görevi yapmak üzere farklı yapıların (doku, organ, sistem) organizasyonu görülür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q4",
+                      "text": "Bir araştırmacı, kiraz ağacının yaprağından aldığı bir kesiti mikroskop altında incelediğinde besin üreten ve madde taşıyan farklı hücre gruplarının ve dokuların bir arada düzenlendiğini tespit etmiştir. Bu gözlem çok hücreli canlıların organizasyonu hakkında hangi ilkeyi destekler?",
+                      "options": [
+                        "Bütün canlılar organ düzeyinde organizasyona sahiptir.",
+                        "Hücreler organellerden tamamen bağımsız hareket eder.",
+                        "Yaprak, sadece tek tür atom içeren basit bir moleküldür.",
+                        "Dokular ve hücreler bir araya gelerek hayati fonksiyonları gerçekleştiren organ ve sistem parçalarını oluşturur."
+                      ],
+                      "answer": 3,
+                      "explanation": "Hücresel ve Doku Organizasyonu: Dokular ve dokuları oluşturan hücreler hayati fonksiyonların gerçekleşmesi için bir organizasyon sistemi içinde işler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q5",
+                      "text": "Canlılardaki biyolojik organizasyon hiyerarşisi basitten karmaşığa doğru sıralanmaktadır. Bu hiyerarşinin en temel ve en küçük yapı birimi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Atom",
+                        "Molekül",
+                        "Organel",
+                        "Hücre"
+                      ],
+                      "answer": 0,
+                      "explanation": "En Temel Birim: Canlılardaki organizasyon atom ve molekülden başlar; hücre organizasyonunun en temel birimi atomdur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q6",
+                      "text": "Kimyasal bağlarla birleşen atomlar molekülleri meydana getirirken, moleküllerin de bir araya gelmesiyle protein ve nükleik asit gibi karmaşık hücresel yapılar oluşur. Çok sayıda atom veya atom grubundan oluşan bu büyük moleküler yapılara ne ad verilir?",
+                      "options": [
+                        "Organel",
+                        "Popülasyon",
+                        "Doku",
+                        "Makromolekül"
+                      ],
+                      "answer": 3,
+                      "explanation": "Makromolekül: Atomlar birleşerek molekülleri, moleküller ise daha büyük ve karmaşık yapılar olan makromolekülleri meydana getirir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q7",
+                      "text": "Hücre yapısında bulunan büyük biyomoleküller organizasyon hiyerarşisinde önemli bir yere sahiptir. Aşağıdakilerden hangisi hücre yapısındaki makromoleküllere doğrudan örnek olarak gösterilemez?",
+                      "options": [
+                        "Proteinler",
+                        "Su molekülü",
+                        "Nükleik asitler",
+                        "Polisakkaritler"
+                      ],
+                      "answer": 1,
+                      "explanation": "Makromolekül Türleri: Proteinler, nükleik asitler ve polisakkaritler makromolekül iken basit su molekülü makromolekül grubuna girmez.",
+                      "year": null
+                    },
+                    {
+                      "id": "q8",
+                      "text": "Polisakkaritler makromolekül grubuna giren karmaşık karbonhidrat yapılarıdır. Hücre düzeyinde organizasyon basamaklarında yer alan polisakkarit örnekleri aşağıdakilerin hangisinde doğru verilmiştir?",
+                      "options": [
+                        "Amino asit ve Yağ asidi",
+                        "DNA ve RNA",
+                        "Nişasta ve Glikojen",
+                        "Glukoz ve Oksijen"
+                      ],
+                      "answer": 2,
+                      "explanation": "Polisakkarit Örnekleri: Polisakkaritler makromolekül grubuna girer ve nişasta ile glikojen bu gruba örnek verilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q9",
+                      "text": "Hücre içinde belirli ve özelleşmiş hayati işlevleri yerine getirmek üzere makromoleküllerin bir araya gelmesiyle oluşan hücresel alt birimlere ne ad verilir?",
+                      "options": [
+                        "Organel",
+                        "Doku",
+                        "Sistem",
+                        "Komünite"
+                      ],
+                      "answer": 0,
+                      "explanation": "Organel Tanımı: Makromoleküller, hücre içindeki belirli işlevleri yerine getiren organelleri oluşturur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q10",
+                      "text": "Bir hücrede hücresel solunum yoluyla besin maddelerinin yıkılması sonucu canlı için gerekli olan ATP enerjisinin üretildiği organel incelenmektedir. Hücre içinde enerji üretiminden sorumlu olan bu organel aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Lizozom",
+                        "Mitokondri",
+                        "Kloroplast",
+                        "Endoplazmik retikulum"
+                      ],
+                      "answer": 1,
+                      "explanation": "Mitokondri Görevi: Hücre düzeyindeki organizasyonda mitokondri hücresel enerji üretiminde görevlidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q11",
+                      "text": "Bitki hücrelerinde ışık enerjisini kullanarak organik besin sentezini (fotosentez) gerçekleştirmekle yükümlü olan hücresel organel aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Lizozom",
+                        "Mitokondri",
+                        "Ribozom",
+                        "Kloroplast"
+                      ],
+                      "answer": 3,
+                      "explanation": "Kloroplast Görevi: Hücresel organizasyon basamaklarında kloroplast fotosentez işlevini yürütür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q12",
+                      "text": "Hücre içi maddelerin sindirilmesi, yaşlanmış veya işlevini kaybetmiş hücresel yapıların parçalanması süreçlerinde görev alan hücresel organel aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kloroplast",
+                        "Endoplazmik retikulum",
+                        "Lizozom",
+                        "Mitokondri"
+                      ],
+                      "answer": 2,
+                      "explanation": "Lizozom Görevi: Hücre içindeki organellerden lizozom hücresel sindirimde görevlidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q13",
+                      "text": "Hücre içerisinde maddelerin taşınmasında ve protein sentezi süreçlerinde doğrudan görev alan organel aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Endoplazmik retikulum",
+                        "Lizozom",
+                        "Kloroplast",
+                        "Mitokondri"
+                      ],
+                      "answer": 0,
+                      "explanation": "Endoplazmik Retikulum: Endoplazmik retikulum madde taşınmasında ve protein sentezinde görev alır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q14",
+                      "text": "Hücre düzeyindeki organizasyon basamakları basitten karmaşığa doğru sıralandığında aşağıdakilerden hangisi doğru bir hiyerarşiyi ifade eder?",
+                      "options": [
+                        "Organel → Atom → Molekül → Makromolekül → Hücre",
+                        "Atom → Molekül → Makromolekül → Organel → Hücre",
+                        "Hücre → Organel → Makromolekül → Molekül → Atom",
+                        "Molekül → Atom → Organel → Makromolekül → Hücre"
+                      ],
+                      "answer": 1,
+                      "explanation": "Hücresel Hiyerarşi: Hücre düzeyindeki organizasyon sıralaması Atom → Molekül → Makromolekül → Organel → Hücre şeklindedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q15",
+                      "text": "Çok hücreli canlılarda organizma düzeyindeki organizasyon incelendiğinde, bu düzeyin ilk ve temel basamağını oluşturan yapı birimi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Doku",
+                        "Organ",
+                        "Sistem",
+                        "Hücre"
+                      ],
+                      "answer": 3,
+                      "explanation": "Organizma Düzeyi: Organizma düzeyinde organizasyonun ilk basamağı hücredir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q16",
+                      "text": "Belirli bir görevi yerine getirmek üzere bir araya gelmiş aynı veya farklı özellikteki hücrelerin birleşerek oluşturduğu yapısal topluluğa ne ad verilir?",
+                      "options": [
+                        "Organ",
+                        "Sistem",
+                        "Doku",
+                        "Popülasyon"
+                      ],
+                      "answer": 2,
+                      "explanation": "Doku Tanımı: Belirli bir görevi yerine getirmek üzere bir araya gelmiş hücresel yapıya doku denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q17",
+                      "text": "Benzer işlevlere ve görevlere sahip dokuların birlikte organize olmaları sonucunda meydana getirdikleri, özel bir fonksiyonu üstlenen yapı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Organ",
+                        "Sistem",
+                        "Organel",
+                        "Biyosfer"
+                      ],
+                      "answer": 0,
+                      "explanation": "Organ Tanımı: Benzer işlevlere sahip dokuların birlikte organize olmasıyla oluşan yapıya organ adı verilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q18",
+                      "text": "İnsan vücudunda yer alan mide organı incelendiğinde; mide duvarının kas, epitel ve sinir gibi birden fazla doku çeşidinin bir araya gelmesiyle oluştuğu tespit edilmiştir. Midenin bu yapısı organizasyon hiyerarşisinde hangi basamağa karşılık gelir?",
+                      "options": [
+                        "Doku",
+                        "Sistem",
+                        "Makromolekül",
+                        "Organ"
+                      ],
+                      "answer": 3,
+                      "explanation": "Mide Örneği: Mide birden fazla doku çeşidinin bir araya gelmesiyle oluşan bir organdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q19",
+                      "text": "Ortak bir fonksiyonu gerçekleştirmek amacıyla birbiriyle uyumlu çalışan organ gruplarının (örneğin kalp ve kan damarlarının) oluşturduğu organizasyon düzeyine ne ad verilir?",
+                      "options": [
+                        "Doku",
+                        "Sistem",
+                        "Hücre",
+                        "Komünite"
+                      ],
+                      "answer": 1,
+                      "explanation": "Sistem Tanımı: Ortak bir fonksiyon için birlikte çalışan organ gruplarıyla sistemler meydana gelir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q20",
+                      "text": "Canlı vücudundaki solunum, dolaşım, sindirim ve boşaltım gibi tüm sistemlerin uyum içerisinde bir araya gelmesiyle oluşan en karmaşık yapısal bütünlük aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Doku",
+                        "Organel",
+                        "Organizma",
+                        "Popülasyon"
+                      ],
+                      "answer": 2,
+                      "explanation": "Organizma Tanımı: Farklı sistemlerin bir araya gelmesiyle canlı bütünü olan organizma oluşur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q21",
+                      "text": "Organizmayı oluşturan doku, organ ve sistemlerin uyum içinde çalışması canlı vücudunda kararlı bir iç dengenin korunmasını sağlar. Vücudun bu iç dengesine ne ad verilir?",
+                      "options": [
+                        "Homeostazi",
+                        "Fotosentez",
+                        "Komünite",
+                        "Makromolekül"
+                      ],
+                      "answer": 0,
+                      "explanation": "Homeostazi: Doku, organ ve sistemlerin uyum içinde çalışması canlıda homeostaziyi (iç dengeyi) sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q22",
+                      "text": "Tıp fakültesi öğrencisi Ahmet, mikroskop altında kan numunesini incelediğinde alyuvar, akyuvar ve trombosit hücresel elemanlarını görmüştür. Ahmet'in incelediği bu hücresel bileşenler organizasyonun hangi basamağını temsil eder?",
+                      "options": [
+                        "Molekül",
+                        "Hücre",
+                        "Organ",
+                        "Sistem"
+                      ],
+                      "answer": 1,
+                      "explanation": "Kan Hücreleri: Kırmızı ve beyaz kan hücreleri organizasyonun hücresel düzeyini temsil eder.",
+                      "year": null
+                    },
+                    {
+                      "id": "q23",
+                      "text": "Kalbin farklı dokulardan oluşarak kanı pompalaması organizasyon hiyerarşisinde \"Organ\" basamağını; kalbin kan damarları ve kanla birlikte çalışarak maddeleri taşıması ise hangi basamağı ifade eder?",
+                      "options": [
+                        "Hücre",
+                        "Doku",
+                        "Molekül",
+                        "Sistem"
+                      ],
+                      "answer": 3,
+                      "explanation": "Dolaşım Sistemi: Kalp, kan ve damarların birlikte çalışarak taşıma işlevini yapması sistem düzeyini ifade eder.",
+                      "year": null
+                    },
+                    {
+                      "id": "q24",
+                      "text": "Organizma düzeyindeki organizasyon basamakları basitten karmaşığa (küçükten büyüğe) doğru sıralandığında aşağıdakilerden hangisi doğru dizilimi gösterir?",
+                      "options": [
+                        "Doku → Hücre → Organ → Sistem → Organizma",
+                        "Hücre → Organ → Doku → Sistem → Organizma",
+                        "Hücre → Doku → Organ → Sistem → Organizma",
+                        "Organ → Doku → Hücre → Organizma → Sistem"
+                      ],
+                      "answer": 2,
+                      "explanation": "Organizma Hiyerarşisi: Sıralama Hücre → Doku → Organ → Sistem → Organizma şeklindedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q25",
+                      "text": "Çok hücreli canlıların tamamında hiyerarşik organizasyon basamaklarının hepsinin bulunup bulunmadığı incelendiğinde ulaşılan biyolojik sonuç aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Bütün çok hücrelilerde tüm basamaklar (doku, organ, sistem) bulunmayabilir.",
+                        "Tüm çok hücreli canlılar gelişmiş ve karmaşık sistemlere sahiptir.",
+                        "Süngerlerde kompleks dolaşım ve boşaltım sistemleri yer alır.",
+                        "Çok hücreli canlılar sadece hücresel alt molekül seviyesindedir."
+                      ],
+                      "answer": 0,
+                      "explanation": "İstisnai Yapılar: Sünger ve sölenter gibi bazı basit çok hücrelilerde doku, organ veya sistem organizasyonu eksik olabilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q26",
+                      "text": "Süngerler basit yapılı, çok hücreli omurgasız canlılardır. Süngerlerin organizasyon düzeyi hakkında verilen aşağıdaki ifadelerden hangisi doğrudur?",
+                      "options": [
+                        "Gelişmiş dolaşım ve boşaltım sistemlerine sahiptirler.",
+                        "Gerçek organları bulunur fakat dokuları yoktur.",
+                        "Gerçek doku ve organ oluşumu görülmez, özelleşmiş hücre tipleri vardır.",
+                        "Sadece tek bir atom seviyesinde organizasyon gösterirler."
+                      ],
+                      "answer": 2,
+                      "explanation": "Sünger Organizasyonu: Süngerlerde gerçek doku, organ ve sistem organizasyonu yoktur; özelleşmiş farklı hücre tipleri bulunur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q27",
+                      "text": "Süngerler ile sölenter grubu canlılar karşılaştırıldığında organizasyon düzeylerindeki temel fark aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Süngerlerin gelişmiş sistemleri varken sölenterlerde sistem yoktur.",
+                        "Sölenterlerde gerçek dokular bulunurken süngerlerde gerçek doku oluşumu yoktur.",
+                        "Her iki grupta da gelişmiş akciğer organı bulunur.",
+                        "Sölenterler tek hücrelidir, süngerler ise organizma düzeyindedir."
+                      ],
+                      "answer": 1,
+                      "explanation": "Doku Varlığı: Sölenterler kas ve sinir gibi gerçek dokulara sahipken süngerlerde gerçek doku ve organ oluşumu görülmez.",
+                      "year": null
+                    },
+                    {
+                      "id": "q28",
+                      "text": "Sölenter grubuna ait canlılar (örneğin denizanası veya hidra) incelendiğinde yapısal organizasyonları hakkında aşağıdakilerden hangisi söylenebilir?",
+                      "options": [
+                        "Tam gelişmiş bir boşaltım sistemine sahiptirler.",
+                        "Dolaşım sistemleri insanlardaki ile aynı karmaşıklıktadır.",
+                        "Vücutlarında hiçbir doku veya hücresel farklılaşma yoktur.",
+                        "Sinir ağı ve kas hücreleri gibi basit dokulara sahiptirler fakat kompleks dolaşım/boşaltım sistemleri yoktur."
+                      ],
+                      "answer": 3,
+                      "explanation": "Sölenter Yapısı: Sölenterler sinir ağı ve kas hücreleri gibi basit dokulara sahiptir ancak gelişmiş sistemleri bulunmaz.",
+                      "year": null
+                    },
+                    {
+                      "id": "q29",
+                      "text": "Bir deniz biyoloğu, incelediği canlı türünde sinir ağı ve kas hücrelerinin yer aldığını fakat canlıda özel bir dolaşım ya da boşaltım sisteminin bulunmadığını saptamıştır. Bu canlı hangi gruba örnek verilebilir?",
+                      "options": [
+                        "Sölenterler",
+                        "Süngerler",
+                        "Memeliler",
+                        "Çiçekli bitkiler"
+                      ],
+                      "answer": 0,
+                      "explanation": "Sölenter Örneği: Sinir ağı ve kas hücreleri gibi basit dokuları olup kompleks sistemleri olmayan grup sölenterlerdir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q30",
+                      "text": "Ekolojik organizasyon basamakları bireysel organizmanın ötesine geçmektedir. Belirli bir coğrafi alanda yaşayan tek bir türe ait bireyler topluluğuna ne ad verilir?",
+                      "options": [
+                        "Ekosistem",
+                        "Komünite",
+                        "Popülasyon",
+                        "Biyosfer"
+                      ],
+                      "answer": 2,
+                      "explanation": "Popülasyon Tanımı: Tek bir türe ait bireyler topluluğu popülasyonu oluşturur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q31",
+                      "text": "Belirli bir alanda bir arada yaşayan ve birbirleriyle etkileşim halinde bulunan farklı popülasyonların oluşturduğu topluluğa ne ad verilir?",
+                      "options": [
+                        "Popülasyon",
+                        "Komünite",
+                        "Organel",
+                        "Makromolekül"
+                      ],
+                      "answer": 1,
+                      "explanation": "Komünite Tanımı: Farklı popülasyon topluluklarının bir araya gelmesiyle komünite oluşur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q32",
+                      "text": "Bir tatlı su göletinde bulunan balıklar, su bitkileri, böcekler ve mikroorganizmalar ile bunların yaşadığı su, güneş ışığı ve mineral gibi cansız çevrenin tümü hangi organizasyon düzeyini oluşturur?",
+                      "options": [
+                        "Popülasyon",
+                        "Dokusal Düzey",
+                        "Biyom",
+                        "Ekosistem"
+                      ],
+                      "answer": 3,
+                      "explanation": "Ekosistem Tanımı: Komünite ve yaşadıkları çevre içerisindeki canlı ve cansız bütün varlıklar ekosistemi temsil eder.",
+                      "year": null
+                    },
+                    {
+                      "id": "q33",
+                      "text": "Yeryüzünde (karalarda, denizlerde ve atmosferde) tüm canlı varlıkların yaşadığı ve etkileşimde bulunduğu en geniş ekolojik organizasyon katmanına ne ad verilir?",
+                      "options": [
+                        "Biyosfer",
+                        "Komünite",
+                        "Popülasyon",
+                        "Organel"
+                      ],
+                      "answer": 0,
+                      "explanation": "Biyosfer Tanımı: Dünyanın yeryüzü, deniz ve atmosferinde tüm canlı varlıkların yaşadığı alan biyosferdir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q34",
+                      "text": "Ekolojik organizasyon basamakları küçükten büyüğe (özelden genele) doğru sıralandığında aşağıdakilerden hangisi doğru dizilimi gösterir?",
+                      "options": [
+                        "Biyosfer → Ekosistem → Komünite → Popülasyon",
+                        "Popülasyon → Komünite → Ekosistem → Biyosfer",
+                        "Komünite → Popülasyon → Biyosfer → Ekosistem",
+                        "Ekosistem → Popülasyon → Komünite → Biyosfer"
+                      ],
+                      "answer": 1,
+                      "explanation": "Ekolojik Sıralama: Ekolojik organizasyon sıralaması Popülasyon → Komünite → Ekosistem → Biyosfer şeklindedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q35",
+                      "text": "Belirli bir ormanda yaşayan sadece \"Kızılçam (Pinus brutia)\" ağaçlarının oluşturduğu topluluk ile aynı ormandaki tüm ağaç, kuş, böcek ve mantar türlerinin oluşturduğu canlı topluluğu sırasıyla hangi kavramlarla ifade edilir?",
+                      "options": [
+                        "Ekosistem – Biyosfer",
+                        "Komünite – Popülasyon",
+                        "Popülasyon – Komünite",
+                        "Organ – Sistem"
+                      ],
+                      "answer": 2,
+                      "explanation": "Tür ve Topluluk Ayırımı: Tek türe ait grup popülasyon, birden fazla popülasyonun oluşturduğu canlılar grubu ise komünitedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q36",
+                      "text": "Atom seviyesinden başlayıp Biyosfere kadar uzanan bütüncül biyolojik organizasyon hiyerarşisinde, \"Organizma\" seviyesi hangi iki basamağın arasında yer alır?",
+                      "options": [
+                        "Hücre ile Doku",
+                        "Atom ile Molekül",
+                        "Ekosistem ile Biyosfer",
+                        "Sistem ile Popülasyon"
+                      ],
+                      "answer": 3,
+                      "explanation": "Bütüncül Hiyerarşi: Biyolojik organizasyon şemasında Organizma basamağı, Sistem ile Popülasyon arasında köprü görevi görür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q37",
+                      "text": "Dünya üzerindeki Biyosfer katmanı içerisinde aşağıda verilen ortamlardan hangisi yer almaktadır?",
+                      "options": [
+                        "Karasal ve sucul ortamlar, ormanlar, okyanuslar, çöller ve atmosfer",
+                        "Yalnızca hücre çekirdeğinin iç sıvısı",
+                        "Sadece laboratuvardaki steril deney tüpleri",
+                        "Yalnızca cansız mineral kristalleri"
+                      ],
+                      "answer": 0,
+                      "explanation": "Biyosfer Kapsamı: Biyosfer; karasal ve sucul ortamları, ormanları, okyanusları, çayırları, çöller ve atmosferi içerir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q38",
+                      "text": "Bir ekosistem içerisindeki tüm cansız unsurlar (su, güneş ışığı, fiziki çevre) çıkarılacak olsa, sistemdeki organizasyon seviyesi hangi basamağa geriler?",
+                      "options": [
+                        "Biyosfer seviyesinde kalır.",
+                        "Hiçbir değişim meydana gelmez.",
+                        "Cansız çevre kalktığı için sadece canlı türlerinin oluşturduğu komünite seviyesine iner.",
+                        "Tek hücreli seviyeye dönüşür."
+                      ],
+                      "answer": 2,
+                      "explanation": "Ekosistem ve Komünite Farkı: Ekosistemden cansız çevre çıkarıldığında geriye sadece canlıların oluşturduğu komünite kalır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q39",
+                      "text": "Kiraz ağacının yaprakları besin üretirken kökleri topraktan su ve mineral alır; bu organlar bitkinin yaşamını sürdürmesini sağlar. Bu durum organizasyonun hangi temel özelliğini gösterir?",
+                      "options": [
+                        "Her organın bağımsız bir canlı türü olduğunu",
+                        "Farklı organ ve sistemlerin canlılığın devamı için uyum içinde çalıştığını",
+                        "Bitkilerde doku bulunmadığını",
+                        "Bitkilerin sadece atom seviyesinde olduğunu"
+                      ],
+                      "answer": 1,
+                      "explanation": "Sistemlerin Uyumu: Farklı yapılar ve organlar canlılığın sürdürülmesi ve iç dengenin korunması için birlikte çalışır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q40",
+                      "text": "Biyolojik organizasyon basamakları düşünüldüğünde basitten karmaşığa (özelden genele) doğru en eksiksiz ve doğru akış şeması aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Hücre → Atom → Doku → Popülasyon → Biyosfer",
+                        "Ekosistem → Komünite → Popülasyon → Organizma → Hücre",
+                        "Organel → Hücre → Popülasyon → Organ → Sistem",
+                        "Atom → Molekül → Organel → Hücre → Doku → Organ → Sistem → Organizma → Popülasyon → Komünite → Ekosistem → Biyosfer"
+                      ],
+                      "answer": 3,
+                      "explanation": "Genel Organizasyon Şeması: Canlılarda ve doğada organizasyon atomdan başlar ve biyosfere kadar eksiksiz bir hiyerarşiyle uzanır.",
                       "year": null
                     }
                   ]
