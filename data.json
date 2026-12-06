@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-06T14:51:14.200Z",
+  "updatedAt": "2026-12-06T15:18:40.190Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -59,7 +59,7 @@
         "description": "İşletme, Girişimcilik, Mesleki Gelişim, Sağlık ve Trafik"
       }
     ],
-    "imgBase": "https://github.com/tekin3555/dersarasi-data/tree/main/img"
+    "imgBase": "https://tekin3555.github.io/dersarasi-data/img"
   },
   "courses": [
     {
@@ -9911,8 +9911,8 @@
                   "title": "Canlılık İçin Enerjinin Önemi",
                   "objective": "Canlıların yaşamına devam edebilmesi için enerjinin gerekliliğini sorgulamanız beklenmektedir.",
                   "summary": {
-                    "type": "html",
-                    "body": "<img src=\"https://tekin3555.github.io/ders-arasi-gorseller/img/Biyoloji%203/enerji.webp\"><img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi59nE7PhyphenhyphentWnXl6WsMzCEln0phUnLNwk6h0wrHlrDXeLe3Y5YBp5uphR2FFXfmI4PKtEp3wFeIz4e9Xg6U9QzE_rDIt2JZDFDY93W10I74IMnsIKpdgfkmJd5y1EDsapYyTxYP2E1UUi6C641kp2D4t5veUDYsyp8_V80KoWHSZx9eLQ/s1600/1.webp\">"
+                    "type": "text",
+                    "body": ""
                   },
                   "video": null,
                   "questions": [
@@ -10443,8 +10443,8 @@
                   "title": "Işık Enerjisi Kullanılarak Besin Sentezi (Fotosentez)",
                   "objective": "Fotosentez reaksiyonlarıyla ilgili bilimsel model oluşturmanız beklenmektedir.",
                   "summary": {
-                    "type": "html",
-                    "body": "<img src=\"https://tekin3555.github.io/ders-arasi-gorseller/img/Biyoloji%203/Fotosentez.webp\">"
+                    "type": "text",
+                    "body": ""
                   },
                   "video": null,
                   "questions": [
@@ -10976,7 +10976,7 @@
                   "objective": "Fotosentezde kullanılan ve üretilen maddelerle ilgili deney yapmanız beklenmektedir.",
                   "summary": {
                     "type": "html",
-                    "body": "<img src=\"https://tekin3555.github.io/ders-arasi-gorseller/img/Biyoloji%203/fotosentez_2.webp\">"
+                    "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/Biyoloji%203/fotosentez_2.webp\">"
                   },
                   "video": null,
                   "questions": [
@@ -11508,7 +11508,7 @@
                   "objective": "Kemosentez hakkında bilgi toplamanız beklenmektedir.",
                   "summary": {
                     "type": "html",
-                    "body": "<img src=\"https://tekin3555.github.io/ders-arasi-gorseller/img/Biyoloji%203/Enerjisi.webp\">"
+                    "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/Biyoloji%203/Enerjisi.webp\">"
                   },
                   "video": null,
                   "questions": [
@@ -12040,7 +12040,7 @@
                   "objective": "Canlılarda sindirim çeşitlerini ve yapılarını sınıflandırmanız beklenmektedir.",
                   "summary": {
                     "type": "html",
-                    "body": "<img src=\"https://tekin3555.github.io/ders-arasi-gorseller/img/Biyoloji%203/Besinlerden.webp\">"
+                    "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/Biyoloji%203/Besinlerden.webp\">"
                   },
                   "video": null,
                   "questions": [
