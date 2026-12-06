@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-06T19:49:45.416Z",
+  "updatedAt": "2026-12-06T20:14:09.224Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -19501,7 +19501,7 @@
                 {
                   "id": "t4cpbho",
                   "title": "Atık Yönetimi",
-                  "objective": "",
+                  "objective": "Günlük yaşantımızda tüketimin artması ve teknolojinin hızlı değişimiyle birlikte ortaya çıkan atıklar, doğamızı ve sağlığımızı doğrudan etkileyen önemli bir çevre konusu haline gelmiştir . Atık yönetimi; kaynakların verimli kullanılmasını, atık oluşumunun en aza indirilmesini ve oluşan atıkların çevreye zarar vermeden yeniden değerlendirilmesini hedefleyen bütüncül bir yaklaşımdır . Bu derste; evsel atıklardan elektronik eşyalara kadar çeşitli atık türlerinin kaynağında nasıl ayrıştırıldığını, toplandığını ve kompostlaştırma veya düzenli depolama gibi yöntemlerle nasıl bertaraf edildiğini genel hatlarıyla ele alacağız . Öğrenme sürecimiz boyunca, atıkların ayrıştırılıp geri dönüştürülmesinin çevre korumaya, ülke ekonomisine ve sürdürülebilir bir geleceğe nasıl katkı sağladığını keşfedeceksiniz.",
                   "summary": {
                     "type": "html",
                     "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/Biyoloji4_9.webp\">"
