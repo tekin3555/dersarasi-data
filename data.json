@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-06T15:44:35.272Z",
+  "updatedAt": "2026-12-06T16:23:24.517Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -9909,7 +9909,7 @@
                 {
                   "id": "tosch5u",
                   "title": "Canlılık İçin Enerjinin Önemi",
-                  "objective": "Canlıların yaşamına devam edebilmesi için enerjinin gerekliliğini sorgulamanız beklenmektedir.",
+                  "objective": "Bu kaynaklar, canlılık için enerjinin önemini ve ATP molekülünün yapısı ile döngüsünü ayrıntılı bir şekilde ele almaktadır. Metinlerde, güneş enerjisinin bitkiler tarafından fotosentez yoluyla kimyasal bağ enerjisine dönüştürüldüğü ve besin zinciri aracılığıyla diğer canlılara aktarıldığı açıklanmaktadır. Ayrıca organizmaların hayatta kalabilmek için ihtiyaç duyduğu ATP'nin sentezlenmesi, tüketilmesi ve yapısındaki bağlar incelenmektedir. Canlıların vücut sıcaklıklarını dengelemesi, üreme, büyüme ve doku onarımı gibi yaşamsal faaliyetlerini sürdürebilmesi için bu enerji dönüşümlerine duydukları gereklilik vurgulanmaktadır. Son olarak, hücre içinde depolanamayan ve anlık olarak üretilip tüketilen ATP'nin sürekli yenilenmesini sağlayan fosforilasyon ve defosforilasyon süreçleri özetlenmektedir.",
                   "summary": {
                     "type": "html",
                     "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/enerji.webp\">"
@@ -10441,7 +10441,7 @@
                 {
                   "id": "t2qlj3b",
                   "title": "Işık Enerjisi Kullanılarak Besin Sentezi (Fotosentez)",
-                  "objective": "Fotosentez reaksiyonlarıyla ilgili bilimsel model oluşturmanız beklenmektedir.",
+                  "objective": "Bu kaynaklar, canlıların güneş ışığını kullanarak inorganik maddelerden besin üretmesini sağlayan fotosentez sürecini ayrıntılı bir şekilde ele almaktadır. Metinlerde, fotosentezin gerçekleştiği kloroplast yapısı, klorofil gibi pigmentlerin ışığı soğurma özellikleri ve sürecin temel aşamaları olan ışığa bağlı evre ile ışıktan bağımsız evre (Calvin döngüsü) incelenmektedir. Ayrıca, suyun fotolizi ve ATP üretimi gibi mekanizmalar açıklanarak bu biyolojik olayın ekosistemdeki enerji akışı için taşıdığı hayati önem vurgulanmaktadır. Son olarak, ışık şiddeti, sıcaklık, karbon dioksit miktarı ve dalga boyu gibi fotosentez hızını etkileyen çevresel faktörler grafikler eşliğinde değerlendirilmektedir.",
                   "summary": {
                     "type": "html",
                     "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/Fotosentez.webp\">"
@@ -10973,7 +10973,7 @@
                 {
                   "id": "tvlosbm",
                   "title": "Fotosentezde Kullanılan ve Üretilen Maddeler",
-                  "objective": "Fotosentezde kullanılan ve üretilen maddelerle ilgili deney yapmanız beklenmektedir.",
+                  "objective": "Bu kaynaklar, bitkilerin yaşamlarını sürdürebilmek için gerçekleştirdiği fotosentez sürecini, bu olayda kullanılan maddeleri ve üretilen bileşikleri kapsamlı bir şekilde ele almaktadır. Metinlerde, su ve güneş ışığının bitki gelişimindeki kritik rolü vurgulanırken, tarihi süreçte Jan Baptist van Helmont, Joseph Priestley, Jan Ingenhousz, Robert Hill ve Melvin Calvin gibi bilim insanlarının bu alana yaptığı önemli katkılara yer verilmektedir. Ayrıca fotosentezin kimyasal denklemleri detaylıca açıklanmakta; karbondioksit ve suyun reaksiyonlardaki dönüşümleri ile oksijenin kaynağı bilimsel verilerle ortaya konulmaktadır.",
                   "summary": {
                     "type": "html",
                     "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/fotosentez_2.webp\">"
@@ -11505,7 +11505,7 @@
                 {
                   "id": "tjlxzvm",
                   "title": "Işık Enerjisi Kullanılmadan Besin Sentezi (Kemosentez)",
-                  "objective": "Kemosentez hakkında bilgi toplamanız beklenmektedir.",
+                  "objective": "Kemosentez, güneş ışığının bulunmadığı derin okyanus tabanlarındaki hidrotermal bacalar gibi zorlu çevrelerde gerçekleşen bir besin üretim sürecidir. Bu süreçte kemoototrof canlılar, klorofil bulundurmadıkları ve ışığa ihtiyaç duymadıkları için inorganik maddelerin oksidasyonu sonucunda açığa çıkan kimyasal enerjiyi kullanırlar. Amonyak, kükürt ve hidrojen sülfür gibi çeşitli maddelerin oksitlenmesiyle sağlanan enerji sayesinde ATP sentezlenir ve karbondioksit ile hidrojen birleştirilerek organik moleküller üretilir. Fotosentezden farklı olarak gece gündüz kesintisiz devam edebilen bu üretim mekanizması, güneş ışığının asla ulaşamadığı karanlık habitatlarda ekosistemlerin temel enerji akışını başlatır. Kaynaklarda ayrıca öğrencilerin bu konuyu güvenilir bilimsel veriler ve bilgi görselleri aracılığıyla araştırmasını sağlayan uygulama etkinliklerine de yer verilmiştir.",
                   "summary": {
                     "type": "html",
                     "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/Enerjisi.webp\">"
@@ -12037,7 +12037,7 @@
                 {
                   "id": "t5yna6d",
                   "title": "Sindirim",
-                  "objective": "Canlılarda sindirim çeşitlerini ve yapılarını sınıflandırmanız beklenmektedir.",
+                  "objective": "Bu metinler, canlıların enerji ihtiyaçlarını karşılamak için gerçekleştirdiği beslenme ve büyük moleküllü besinleri hücre zarlarından geçebilecek yapı taşlarına ayırdığı sindirim süreçlerini ele almaktadır. Sindirim sistemi; besinlerin fiziksel olarak ufalandığı mekanik sindirim ile enzim ve su yardımıyla hidroliz edilen kimyasal sindirim olmak üzere iki temel gruba ayrılmaktadır. Kimyasal sindirim ise gerçekleştiği konuma göre hücre içi ve hücre dışı sindirim şeklinde incelenmektedir. Ayrıca omurgalı hayvanların sindirim organları; tükettikleri besin türlerine ve beslenme tiplerine uyum sağlayarak diş yapıları, mide bölmeleri ve bağırsak uzunlukları bakımından çeşitlilik göstermektedir. Etçil, otçul ve hem etçil hem otçul canlılar arasında görülen bu yapısal farklılıklar, sindirim sisteminin organizmanın yaşam tarzına göre şekillendiğini açıkça ortaya koymaktadır.",
                   "summary": {
                     "type": "html",
                     "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/Besinlerden.webp\">"
@@ -12569,7 +12569,7 @@
                 {
                   "id": "tytb3mz",
                   "title": "İnsanda Sindirim",
-                  "objective": "İnsanda enerji eldesi için sindirim, emilim ve taşıma süreçlerinin gerekliliği ile ilgili bilimsel çıkarım yapmanız  beklenmektedir.",
+                  "objective": "Kaynaklar, insan vücudundaki enerji üretimi için kritik bir rol oynamayan besinlerin sindirim, emilim ve taşınma süreçlerini ayrıntılı bir şekilde incelemektedir. Ağızda başlayıp ince bağırsakta tamamlanan karbonhidrat, protein ve yağ sindirimi; enzimler, safra sıvısı ve pankreas salgıları yardımıyla gerçekleştirilir. Bağırsak yüzeyindeki villus ve mikrovillus adı verilen kıvrımlar, emilim yüzeyini genişleterek besinlerin kana ve lenf dolaşımına geçişini kolaylaştırır. Doğrudan kan dolaşımına katılan besinler ilk olarak karaciğer tarafından işlenirken, yağlar ve yağda çözünen vitaminler şilomikronlar oluşturularak lenf sistemi aracılığıyla taşınır. Son aşamada ise bu organik moleküller hücresel solunum süreciyle parçalanarak vücudun metabolik faaliyetleri için gerekli olan ATP enerjisini üretir.",
                   "summary": {
                     "type": "html",
                     "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/Sindirim.webp\">"
@@ -13097,6 +13097,571 @@
                       "year": null
                     }
                   ]
+                },
+                {
+                  "id": "tb38svx",
+                  "title": "Hücresel Solunum",
+                  "objective": "Hücresel solunum, canlıların yaşamlarını sürdürebilmek amacıyla organik besinleri hücre içinde parçalayarak enerji üretmesi sürecidir ve nefes alıp vermekten farklı bir mekanizmadır. Bu süreç, oksijenli ve oksijensiz olarak ikiye ayrılmakta olup, oksijenli solunum temel olarak glikoliz, piruvat oksidasyonu ile Krebs döngüsü ve elektron taşıma sistemi (ETS) olmak üzere üç evrede gerçekleşir. İlk basamak olan glikoliz evresinde glikoz sitoplazmada piruvata dönüştürülürken net bir miktar ATP ve NADH elde edilir. Ardından oluşan piruvatlar mitokondriye geçerek Asetil-CoA'ya çevrilir ve Krebs döngüsüne katılarak karbondioksit, ATP ile birlikte ETS'de kullanılacak NADH ve FADH2 koenzimlerini üretir. Son aşama olan ETS evresinde ise bu moleküllerin taşıdığı elektronlar oksijene aktarılırken bol miktarda ATP ve su sentezlenir. Tüm bu biyokimyasal reaksiyonlar enzimlerin kontrolünde yürütüldüğünden sıcaklık değişimlerinden doğrudan etkilenir ve organizmaların günlük aktiviteleri için gereken enerjiyi karşılar.",
+                  "summary": {
+                    "type": "html",
+                    "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/hucresel.webp\">"
+                  },
+                  "video": null,
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "text": "İnsan vücudunda gerçekleşen fizyolojik süreçlerden nefes alıp verme ile hücresel solunum sıklıkla birbiriyle karıştırılmaktadır. Buna göre, hücresel solunumu nefes alıp verme olayından ayıran temel özellik aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Organik besin moleküllerinin hücre içinde parçalanarak ATP elde edilmesi",
+                        "Solunum organlarında dış ortamla gaz değişimini sağlaması",
+                        "Yalnızca akciğer alveollerinde gerçekleşen fiziksel bir süreç olması",
+                        "Kan damarları ile dokular arasında oksijen taşınması"
+                      ],
+                      "answer": 0,
+                      "explanation": "Hücresel Solunum: Nefes alıp verme solunum organlarındaki gaz değişimini ifade ederken, hücresel solunum besinlerin hücre içinde parçalanıp ATP üretilmesidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q2",
+                      "text": "Hücresel solunum reaksiyonları, canlıların yaşamlarını sürdürebilmeleri için ihtiyaç duydukları enerjiyi sağlar. Bütün canlı hücrelerin hücresel solunum yapmasının temel amacı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Metabolik faaliyetlerde kullanılacak ATP molekülünü üretmek",
+                        "Hücre dışına atılmak üzere glikoz sentezlemek",
+                        "Hücre içinde karbondioksit miktarını artırmak",
+                        "Besin maddelerini hücre zarından pasif taşımayla geçirmek"
+                      ],
+                      "answer": 0,
+                      "explanation": "ATP Üretimi: Hücresel solunumun temel amacı, organizmanın yaşamını sürdürebilmesi için organik besinlerin parçalanarak ATP enerjisi elde edilmesidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q3",
+                      "text": "Oksijenli (aerobik) solunum sürecinde organik besin molekülleri enzimler ve ETS yardımıyla inorganik maddelere kadar parçalanır. Buna göre, oksijenli solunumda elektron taşıma sisteminin sonunda yer alan son elektron alıcısı molekül aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Karbondioksit",
+                        "Oksijen",
+                        "Nitrat",
+                        "Piruvat"
+                      ],
+                      "answer": 1,
+                      "explanation": "Son Elektron Alıcısı: Oksijenli solunumda elektron taşıma sisteminde enerjisi düşmüş elektronları tutan son elektron alıcısı oksijendir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q4",
+                      "text": "Hücresel solunum çeşitleri ürettikleri ATP miktarları bakımından farklılık gösterir. Oksijenli solunumun diğer hücresel solunum çeşitlerine göre daha yüksek miktarda ATP üretmesinin temel nedeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Tepkimelerin sadece sitoplazma sıvısında gerçekleşmesi",
+                        "Glikozun glikoliz evresinde hiç ATP harcanmadan parçalanması",
+                        "Tepkimelerde hiçbir enzimin görev almaması",
+                        "Piruvatın CO2 ve H2O gibi inorganik maddelere kadar tamamen parçalanması"
+                      ],
+                      "answer": 3,
+                      "explanation": "Inorganik Parçalanma: Oksijenli solunumda glikoliz sonucu oluşan piruvat CO2 ve H2O gibi inorganik maddelere kadar parçalandığı için daha fazla ATP üretilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q5",
+                      "text": "Oksijenli solunum yapabilen canlı türlerinde bu metabolik olayın gerçekleştiği hücresel yapılar farklılık gösterebilir. Buna göre, ökaryot hücrelerde oksijenli solunum sürecinin başlayıp tamamlandığı kısımlar sırasıyla aşağıdakilerin hangisinde doğru verilmiştir?",
+                      "options": [
+                        "Mitokondri – Çekirdek",
+                        "Hücre zarı – Sitoplazma",
+                        "Sitoplazma – Mitokondri",
+                        "Ribozom – Kloroplast"
+                      ],
+                      "answer": 2,
+                      "explanation": "Hücresel Konum: Ökaryot canlılarda oksijenli solunum sitoplazmada başlar ve mitokondride tamamlanır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q6",
+                      "text": "Oksijenli solunumun sadeleştirilmiş genel tepkime denklemi göz önüne alındığında, tepkimeye giren ve tepkime sonucunda açığa çıkan maddelerle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+                      "options": [
+                        "Tepkimeye giren temel organik madde karbondioksittir.",
+                        "Tepkime sonucunda yalnızca glikoz ve oksijen gazı açığa çıkar.",
+                        "Glikoz ve oksijen tepkimeye girer; karbondioksit, su ve ATP oluşur.",
+                        "Tepkime sırasında ortama hiçbir şekilde ısı enerjisi verilmez."
+                      ],
+                      "answer": 2,
+                      "explanation": "Solunum Denklemi: Oksijenli solunumun sadeleştirilmiş denklemi C6H12O6 + 6O2 -> 6CO2 + 6H2O + ATP + ısı şeklindedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q7",
+                      "text": "Bir glikoz molekülünün oksijenli solunumla parçalanması süreci belirli evreler halinde sırayla gerçekleşir. Buna göre, oksijenli solunumun evrelerinin gerçekleşme sırası aşağıdakilerin hangisinde doğru verilmiştir?",
+                      "options": [
+                        "Krebs döngüsü -> Glikoliz -> ETS evresi",
+                        "ETS evresi -> Glikoliz -> Krebs döngüsü",
+                        "Pirüvat oksidasyonu -> ETS evresi -> Glikoliz",
+                        "Glikoliz -> Krebs döngüsü -> ETS evresi"
+                      ],
+                      "answer": 3,
+                      "explanation": "Evre Sıralaması: Oksijenli solunum sırasıyla glikoliz, Krebs döngüsü ve ETS evresi olmak üzere üç temel aşamada gerçekleşir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q8",
+                      "text": "Ökaryot hücrelerin enerji santrali olarak bilinen mitokondri organeli çift katlı zar yapısına sahiptir. Mitokondrinin iç zarının kıvrımlar yapması ve matriks sıvısı içermesiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+                      "options": [
+                        "İç zar kıvrımları Krebs döngüsü enzimlerini sentezleyen tek yapıdır.",
+                        "Kıvrımlı iç zar (krista) yüzey alanını artırarak ATP üretimini destekler.",
+                        "Matriks sıvısında glikoliz evresi tepkimeleri tamamlanır.",
+                        "Mitokondrinin dış zarı ATP sentaz enzimlerini üzerlerinde taşır."
+                      ],
+                      "answer": 1,
+                      "explanation": "Mitokondri Yapısı: Mitokondrinin iç zar kıvrımları (krista) yüzey alanını artırarak ATP üretimini destekler; matriks ise Krebs döngüsüne ev sahipliği yapar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q9",
+                      "text": "Hücresel solunumda enerji elde etmek için glikoz kullanıldığında ilk tepkime glikoliz ile başlar. Glikoliz tepkimelerinin hücre içinde gerçekleştiği yer aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Hücre sitoplazması",
+                        "Mitokondri kristası",
+                        "Mitokondri matriksi",
+                        "Çekirdek sıvısı"
+                      ],
+                      "answer": 0,
+                      "explanation": "Glikoliz Lokasyonu: Glikoliz, glikozun çeşitli enzimler kontrolünde hücrenin sitoplazmasında 2 molekül piruvata parçalandığı evredir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q10",
+                      "text": "Glikoliz evresi hem oksijenli hem oksijensiz solunumda hem de fermantasyon süreçlerinde ortak olarak gerçekleşir. Bu durumun canlılar açısından temel biyolojik anlamı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Canlıların tümünün mitokondri organeline sahip olduğunu gösterir.",
+                        "Glikolizin yalnızca oksijen varlığında gerçekleşebildiğini kanıtlar.",
+                        "Glikolizde hiçbir şekilde ATP harcanmadığını ortaya koyar.",
+                        "Glikoliz enzimlerinin tüm canlılarda benzer olduğunu ve ortak biyokimyasal temeli gösterir."
+                      ],
+                      "answer": 3,
+                      "explanation": "Ortak Biyokimyasal Temel: Glikolizin farklı metabolik yollarda ortak olması, görev alan enzimlerin benzerliğini ve canlılıktaki ortak biyokimyasal temeli gösterir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q11",
+                      "text": "Glikoliz reaksiyonları başlarken 6 karbonlu glikoz molekülünün tepkimeye girmesi sağlanır. Glikolizin başlangıç aşamasında 2 ATP harcanmasının temel sebebi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Karbondioksit çıkışını engellemek",
+                        "Oksijen molekülünü bağlamak",
+                        "Glikoz molekülünü aktifleştirmek",
+                        "FADH2 molekülünü yükseltgemek"
+                      ],
+                      "answer": 2,
+                      "explanation": "Glikozun Aktifleştirilmesi: Glikoliz tepkimeleri sırasında başlangıçta glikoz molekülünün aktifleştirilmesi için 2 ATP harcanır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q12",
+                      "text": "Glikoliz evresinde 6 karbonlu bir glikoz molekülü enzimler aracılığıyla kademeli olarak parçalanır. Glikoliz tepkimeleri sonucunda oluşan 3 karbonlu son ürün aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Asetil-CoA",
+                        "Sitrik asit",
+                        "Piruvat (Pirüvik asit)",
+                        "Oksaloasetik asit"
+                      ],
+                      "answer": 2,
+                      "explanation": "Piruvat Oluşumu: Glikoliz sürecinde 6 karbonlu glikoz molekülü 3 karbonlu 2 adet piruvat molekülüne dönüşür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q13",
+                      "text": "Bir molekül glikozun glikoliz evresinde parçalanması sırasında toplam üretilen ATP miktarı ile net kazanılan ATP miktarı aşağıdakilerin hangisinde doğru verilmiştir?",
+                      "options": [
+                        "Toplam 2 ATP / Net 0 ATP",
+                        "Toplam 6 ATP / Net 4 ATP",
+                        "Toplam 4 ATP / Net 2 ATP",
+                        "Toplam 4 ATP / Net 4 ATP"
+                      ],
+                      "answer": 2,
+                      "explanation": "Glikoliz ATP Kazancı: Glikolizde 4 ATP sentezlenir; başlangıçta 2 ATP harcandığı için net ATP kazancı 2'dir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q14",
+                      "text": "Hücresel solunuma katılan bir glikoz molekülünden glikoliz evresinde ATP sentezlenmesi gerçekleşir. Glikoliz evresinde ATP üretimini sağlayan fosforilasyon yöntemi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Oksidatif fosforilasyon",
+                        "Substrat düzeyinde fosforilasyon",
+                        "Fotofosforilasyon",
+                        "KemosSentetik fosforilasyon"
+                      ],
+                      "answer": 1,
+                      "explanation": "Substrat Düzeyinde Fosforilasyon: Glikoliz evresinde ATP sentezi substrat düzeyinde fosforilasyon ile gerçekleşir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q15",
+                      "text": "Solunum metabolizmasında görev yapan NAD+ (nikotinamid adenin dinükleotit) elektron taşıyıcı bir koenzimdir. Glikoliz sırasında NAD+ molekülünün NADH haline gelmesiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+                      "options": [
+                        "NAD+ oksijen vererek NADH olarak yükseltgenir.",
+                        "NAD+ bir çift hidrojen aldığında NADH olarak indirgenir.",
+                        "NAD+ doğrudan ATP molekülüne dönüşür.",
+                        "NAD+ yalnızca mitokondri matriksinde indirgenebilir."
+                      ],
+                      "answer": 1,
+                      "explanation": "NAD+ İndirgenmesi: Glikoliz sırasında yükseltgenmiş haldeki NAD+ koenzimi bir çift hidrojen aldığında NADH olarak indirgenir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q16",
+                      "text": "Ökaryot bir hücrede glikoliz tepkimeleri sırasında NAD+ molekülü indirgenerek NADH oluşturur. Glikolizde oluşan bu NADH molekülleri ve taşıdıkları elektronlar hücresel solunumun devamında nereye aktarılır?",
+                      "options": [
+                        "Hücre çekirdeğindeki DNA polimeraz kompleksine",
+                        "Ribozom organelinin büyük alt birimine",
+                        "Lizozom içindeki sindirim enzimlerine",
+                        "Mitokondri kristasındaki Elektron Taşıma Sistemine (ETS)"
+                      ],
+                      "answer": 3,
+                      "explanation": "NADH Aktarımı: Glikoliz sırasında oluşan NADH formundaki elektron ve protonlar mitokondrinin kristasına aktarılarak ETS'de kullanılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q17",
+                      "text": "Glikoliz sonucu oluşan 3 karbonlu piruvat molekülleri, ökaryot hücrede enerji üretim sürecinin bir sonraki aşamasına geçmek üzere sitoplazmadan hangi organele taşınır?",
+                      "options": [
+                        "Endoplazmik retikulum",
+                        "Golgi cisimciği",
+                        "Peroksizom",
+                        "Mitokondri"
+                      ],
+                      "answer": 3,
+                      "explanation": "Piruvatın Taşınması: Ökaryot hücrede glikoliz sonucu oluşan piruvat molekülleri sitoplazmadan mitokondriye taşınır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q18",
+                      "text": "Piruvat molekülü mitokondriye girdiğinde doğrudan Krebs döngüsüne katılamaz. Piruvatın Krebs döngüsünü başlatabilmesi için dönüştüğü 2 karbonlu bileşik aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Oksaloasetat",
+                        "Laktik asit",
+                        "Asetil-CoA (Asetil koenzim A)",
+                        "Glikoz-6-fosfat"
+                      ],
+                      "answer": 2,
+                      "explanation": "Asetil-CoA Dönüşümü: Piruvat, bir molekül CO2 çıkışı ve NADH oluşumu ile Krebs döngüsünü başlatacak olan 2 karbonlu Asetil-CoA'ya dönüşür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q19",
+                      "text": "Glikoliz ile Krebs döngüsü arasındaki bağlantıyı kuran pirüvat oksidasyonu sürecinde gerçekleşen kimyasal değişimlerle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+                      "options": [
+                        "Oksijen gazı doğrudan piruvata eklenerek glikoz oluşturulur.",
+                        "3 karbonlu piruvattan 1 molekül CO2 çıkışı gerçekleşir.",
+                        "Bu evrede FADH2 molekülü sentezlenir.",
+                        "Piruvat 6 karbonlu sitrik aside doğrudan dönüşür."
+                      ],
+                      "answer": 1,
+                      "explanation": "Pirüvat Oksidasyonu: Piruvatın Asetil-CoA'ya dönüşümü sırasında karbondioksit (CO2) çıkışı ve NADH oluşumu gerçekleşir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q20",
+                      "text": "Pirüvat oksidasyonu sırasında NAD+ koenziminin durumu ve tepkime çıktıları düşünüldüğünde, bir molekül glikoz için bu evrede açığa çıkan ürünler aşağıdakilerin hangisinde doğru verilmiştir?",
+                      "options": [
+                        "4 CO2 ve 2 FADH2",
+                        "6 ATP ve 2 O2",
+                        "2 CO2 ve 2 NADH",
+                        "2 Laktik asit ve 2 ATP"
+                      ],
+                      "answer": 2,
+                      "explanation": "Hazırlık Evresi Ürünleri: Bir glikozdan oluşan 2 piruvatın Asetil-CoA'ya dönüşümünde toplam 2 CO2 çıkışı ve 2 NADH oluşumu gerçekleşir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q21",
+                      "text": "Hücresel solunum metabolizmasında pirüvat oksidasyonunun üstlendiği temel işlev aşağıdakilerden hangisidir?",
+                      "options": [
+                        "ETS evresinde oluşan ATP'leri hücre dışına taşımak",
+                        "Suyun ayrışmasını sağlayarak oksijen gazı üretmek",
+                        "Glikoliz tepkimeleri ile Krebs döngüsü arasındaki bağlantıyı kurmak",
+                        "Glikoz molekülünü hücre zarından içeri geçirmek"
+                      ],
+                      "answer": 2,
+                      "explanation": "Bağlantı Rolü: Piruvatın Asetil-CoA'ya dönüşmesi olayı (pirüvat oksidasyonu), glikoliz ile Krebs döngüsü arasındaki bağlantıyı kurar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q22",
+                      "text": "Ökaryotik canlılarda oksijenli solunumun ikinci temel aşaması olan Krebs (Sitrik Asit) döngüsü reaksiyonları mitokondrinin hangi kısmında gerçekleşir?",
+                      "options": [
+                        "Krista zarı üzerinde",
+                        "İki zar arasındaki boşlukta",
+                        "Dış zar yüzeyinde",
+                        "Matriks sıvısında"
+                      ],
+                      "answer": 3,
+                      "explanation": "Krebs Lokasyonu: Krebs döngüsü (sitrik asit döngüsü) tepkimeleri mitokondrinin matriks sıvısında gerçekleşir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q23",
+                      "text": "Krebs döngüsünün başlangıcında 2 karbonlu Asetil-CoA molekülü, döngünün son aşamasında oluşan kaç karbonlu bileşikle birleşerek 6 karbonlu sitrik asidi oluşturur?",
+                      "options": [
+                        "3 karbonlu bileşik",
+                        "5 karbonlu bileşik",
+                        "6 karbonlu bileşik",
+                        "4 karbonlu bileşik"
+                      ],
+                      "answer": 3,
+                      "explanation": "Döngünün Başlaması: Asetil-CoA (2C), Krebs döngüsünün son aşamasında oluşan 4 karbonlu bileşikle tepkimeye girerek 6 karbonlu molekülü oluşturur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q24",
+                      "text": "Krebs döngüsü sırasında 6 karbonlu molekül sırasıyla 5 ve 4 karbonlu bileşiklere dönüştürülür. Karbon sayılarındaki her bir azalma sırasında açığa çıkan inorganik molekül aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Oksijen (O2)",
+                        "Su (H2O)",
+                        "Karbondioksit (CO2)",
+                        "Amonyak (NH3)"
+                      ],
+                      "answer": 2,
+                      "explanation": "CO2 Çıkışı: Krebs döngüsünde karbon sayılarındaki her bir azalma sırasında ortama bir molekül CO2 çıkışı gerçekleşir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q25",
+                      "text": "Bir molekül glikozun hücre içinde tam olarak parçalanması sürecinde, oluşan piruvat miktarı dikkate alındığında Krebs döngüsü kaç defa gerçekleşir?",
+                      "options": [
+                        "1 defa",
+                        "2 defa",
+                        "3 defa",
+                        "4 defa"
+                      ],
+                      "answer": 1,
+                      "explanation": "Döngü Sayısı: Bir glikoz molekülünün parçalanması sırasında oluşan 2 Asetil-CoA nedeniyle Krebs döngüsü iki defa gerçekleşir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q26",
+                      "text": "Bir glikoz molekülünün oksijenli solunumla yıkımı sırasında Krebs döngüsü tepkimelerinde doğrudan sentezlenen net ATP miktarı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "4 ATP",
+                        "2 ATP",
+                        "10 ATP",
+                        "32 ATP"
+                      ],
+                      "answer": 1,
+                      "explanation": "Krebs ATP Üretimi: Bir glikoz molekülünün parçalanması sırasında gerçekleşen Krebs döngüsü ile doğrudan 2 ATP sentezlenir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q27",
+                      "text": "Oksijenli solunuma özgü koenzimlerden biri olan FAD (flavin adenin dinükleotit) molekülünün Krebs döngüsündeki davranışı ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+                      "options": [
+                        "FAD doğrudan ATP molekülüne dönüşerek enerji verir.",
+                        "FAD glikoliz evresinde glikozu parçalamak için harcanır.",
+                        "FAD oksijenle birleşerek su molekülünü oluşturur.",
+                        "FAD, 2 elektron ve 2 proton alarak FADH2'ye indirgenir."
+                      ],
+                      "answer": 3,
+                      "explanation": "FAD Koenzimi: FAD, enerji dönüşüm reaksiyonları sırasında 2 elektron ve 2 proton alarak FADH2'ye indirgenir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q28",
+                      "text": "Bir molekül glikozun oksijenli solunumunda iki kez dönen Krebs döngüsü sonucunda açığa çıkan toplam NADH ve FADH2 sayıları aşağıdakilerin hangisinde doğru verilmiştir?",
+                      "options": [
+                        "2 NADH ve 2 FADH2",
+                        "4 NADH ve 4 FADH2",
+                        "10 NADH ve 6 FADH2",
+                        "6 NADH ve 2 FADH2"
+                      ],
+                      "answer": 3,
+                      "explanation": "Krebs Ürünleri: Bir glikoz molekülünün Krebs döngüsü tepkimelerinden toplam 4 CO2, 6 NADH ve 2 FADH2 oluşur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q29",
+                      "text": "Hücresel solunumun en önemli aşamalarından biri olan sitrik asit döngüsünün dairesel bir metabolik yol olduğunu 1937 yılında açıklayan bilim insanı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Hans Krebs",
+                        "Robert Hooke",
+                        "Louis Pasteur",
+                        "Gregor Mendel"
+                      ],
+                      "answer": 0,
+                      "explanation": "Hans Krebs: Krebs döngüsü tepkimeleri Alman bilim insanı Hans Krebs tarafından 1937 yılında açıklanmıştır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q30",
+                      "text": "Krebs döngüsü sırasında indirgenerek oluşan NADH ve FADH2 koenzim moleküllerinin hücresel solunumdaki temel görevi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Taşımış oldukları elektronları ETS'ye aktararak ATP sentezinde görev almak",
+                        "Mitokondri dış zarından sitoplazmaya glikoz taşımak",
+                        "Karbondioksit moleküllerini tutup hücre dışına atmak",
+                        "Hücre bölünmesi için gerekli DNA replikasyonunu başlatmak"
+                      ],
+                      "answer": 0,
+                      "explanation": "Elektron Taşıma Görevi: Krebs döngüsünde oluşan NADH ve FADH2 molekülleri yüksek enerjili elektronları ETS'ye taşıyarak ATP sentezinde görev alır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q31",
+                      "text": "Bir glikoz molekülünün oksijenli solunumla parçalanması sırasında canlı için gerekli olan ATP'lerin büyük bir kısmı hücresel solunumun hangi evresinde üretilir?",
+                      "options": [
+                        "Glikoliz evresi",
+                        "Pirüvat oksidasyonu",
+                        "Fermentasyon evresi",
+                        "Elektron Taşıma Sistemi (ETS) evresi"
+                      ],
+                      "answer": 3,
+                      "explanation": "En Fazla ATP Evresi: Bir glikozun oksijenli solunumla parçalanması sırasında kazanılan ATP'lerin büyük bir kısmı ETS evresinde üretilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q32",
+                      "text": "Ökaryotik hücrelerde Elektron Taşıma Sistemini (ETS) oluşturan taşıyıcı moleküller mitokondrinin hangi yapısında konumlanmıştır?",
+                      "options": [
+                        "Dış zarında",
+                        "Matriks sıvısının içinde serbest halde",
+                        "Krista adı verilen kıvrımlı iç zarında",
+                        "Zarlar arası boşlukta"
+                      ],
+                      "answer": 2,
+                      "explanation": "ETS Konumu Ökaryot: ETS evresi ökaryot hücrelerde mitokondrinin krista adı verilen kıvrımlı iç zarlarında gerçekleşir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q33",
+                      "text": "Oksijenli solunum yapan prokaryot canlılarda (örneğin aerobik bakterilerde) ETS elemanları ve ATP sentaz nerede bulunur?",
+                      "options": [
+                        "Hücre zarının iç yüzeyinde",
+                        "Mitokondri kristasında",
+                        "Çekirdek zarı üzerinde",
+                        "Kloroplast stromasında"
+                      ],
+                      "answer": 0,
+                      "explanation": "ETS Konumu Prokaryot: Prokaryotlarda oksijenli solunum ve ETS evresi hücre zarının iç yüzeyinde gerçekleşir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q34",
+                      "text": "Elektron Taşıma Zincirini oluşturan ve zar üzerinde konumlanan elektron taşıyıcı moleküllerin büyük çoğunluğunun kimyasal yapısı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Protein",
+                        "Yağ (Lipit)",
+                        "Karbonhidrat",
+                        "Nükleik asit"
+                      ],
+                      "answer": 0,
+                      "explanation": "ETS Taşıyıcı Yapısı: Elektron taşıma zincirini oluşturan elektron taşıyıcı moleküllerin çoğu protein yapılıdır ve zar üzerinde konumlanmıştır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q35",
+                      "text": "ETS evresinde NADH ve FADH2 ile getirilen elektronların zincirdeki elemanlar boyunca aktarımı sırasında gerçekleşen temel kimyasal tepkime türü aşağıdakilerden hangisidir?",
+                      "options": [
+                        "İndirgeme ve yükseltgenme (Redoks) tepkimeleri",
+                        "Hidroliz tepkimeleri",
+                        "Dehidrasyon sentezi tepkimeleri",
+                        "Fotosentez tepkimeleri"
+                      ],
+                      "answer": 0,
+                      "explanation": "Redoks Tepkimeleri: ETS'de elektronlar indirgeme ve yükseltgenme tepkimeleri ile zincir boyunca oksijene kadar taşınır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q36",
+                      "text": "Oksijenli solunumun ETS evresinde enerjisi düşmüş elektronları sistemin son molekülünden alan ve elektron akışının devam etmesini sağlayan madde aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Karbondioksit",
+                        "Oksijen",
+                        "Glikoz",
+                        "Piruvat"
+                      ],
+                      "answer": 1,
+                      "explanation": "Oksijenin Rolü: Oksijen, enerji seviyesi düşmüş elektronları ETS'nin son molekülünden alarak elektron akışının ve ATP sentezinin devam etmesini sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q37",
+                      "text": "ETS evresinde elektron kazanmış oksijen molekülünün bir çift proton (2H+) ile birleşmesi sonucunda hangi inorganik bileşik oluşur?",
+                      "options": [
+                        "Karbondioksit (CO2)",
+                        "Su (H2O)",
+                        "Sülfürik asit (H2SO4)",
+                        "Metan (CH4)"
+                      ],
+                      "answer": 1,
+                      "explanation": "Metabolik Su Oluşumu: Elektron kazanmış oksijen, bir çift proton (2H+) ile birleşerek suyu (H2O) oluşturur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q38",
+                      "text": "Oksijenli solunum reaksiyonları sırasında besin maddelerinden açığa çıkan enerjinin tamamı ATP'ye aktarılamaz. Enerjinin geri kalan kısmı hücrede hangi forma dönüşerek ortama yayılır?",
+                      "options": [
+                        "Işık enerjisi",
+                        "Isı enerjisi",
+                        "Kimyasal bağ enerjisi",
+                        "Nükleer enerji"
+                      ],
+                      "answer": 1,
+                      "explanation": "Isı Enerjisi: Oksijenli solunumda ATP sentezlenirken açığa çıkan enerjinin geri kalan kısmı ısı enerjisi olarak ortama yayılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q39",
+                      "text": "Oksijenli solunum reaksiyonlarının ortam sıcaklığı değişimlerinden etkilenmesinin temel nedeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Tepkimelerin tümüyle enzim kontrolünde gerçekleşmesi",
+                        "Oksijen gazının sıcakta katılaşması",
+                        "Glikozun sadece düşük sıcaklıkta erimesi",
+                        "Mitokondri zarının sıcaklık artışıyla yok olması"
+                      ],
+                      "answer": 0,
+                      "explanation": "Enzimatik Kontrol: Oksijenli solunum reaksiyonları enzim kontrolünde gerçekleştiği için sıcaklık değişimlerinden etkilenir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q40",
+                      "text": "Oksijenli solunumun önceki evrelerinde oluşan NADH ve FADH2 ile taşınan protonların (H+) biriktiği mitokondri bölgesi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Matriks çözeltisi",
+                        "Çekirdekçik",
+                        "Ribozom kanalı",
+                        "Hücre duvarı"
+                      ],
+                      "answer": 0,
+                      "explanation": "Protonların Konumu: NADH ve FADH2 ile taşınan protonlar mitokondrinin matriks çözeltisinde kalırken elektronlar ETS'ye aktarılır.",
+                      "year": null
+                    }
+                  ]
+                },
+                {
+                  "id": "td4p2qm",
+                  "title": "Besinlerin Solunuma Katılma Yolları",
+                  "objective": "Bu kaynak, canlıların uzun süreli açlık durumlarında dahi hayatta kalabilmesini sağlayan enerji üretim mekanizmalarını ele almaktadır. Metinde, karbonhidratlar, yağlar ve proteinler gibi temel besin gruplarının hücresel solunum süreçlerine hangi aşamalardan dahil olduğu ayrıntılı bir şekilde açıklanmaktadır. Her besin molekülünün kimyasal yapısına ve karbon iskeletine bağlı olarak glikoliz, piruvat, Asetil-CoA veya Krebs döngüsü basamaklarına farklı noktalardan katıldığı vurgulanmaktadır. Ayrıca, bu besinlerin parçalanması sonucunda ATP, su ve karbondioksit gibi ortak ürünlerin yanı sıra proteinler için azotlu atıkların açığa çıktığı belirtilmektedir. Kaynak boyunca yer alan etkinlikler ve sorularla, öğrencilerin farklı besinlerin enerji eldesi yollarındaki benzerlik ve farkları kavraması amaçlanmaktadır.",
+                  "summary": {
+                    "type": "text",
+                    "body": ""
+                  },
+                  "video": null,
+                  "questions": []
+                },
+                {
+                  "id": "ta7xg7i",
+                  "title": "Fermantasyon",
+                  "objective": "Bu kaynaklar, hücrelerin oksijensiz ortamda enerji üretmesini sağlayan fermantasyon sürecini detaylı bir şekilde ele almaktadır. Metinlerde fermantasyonun temel tanımı yapılarak, bu işlemin glikoliz aşamasıyla başladığı ve canlı türüne göre etil alkol fermantasyonu ile laktik asit fermantasyonu olmak üzere iki ana türe ayrıldığı açıklanmaktadır. Ayrıca şalgam suyu, yoğurt, peynir ve ekmek gibi çeşitli fermente gıdaların üretim yöntemleri üzerinde durulmaktadır. Bunun yanı sıra, bu besinlerin probiyotik özellikleri sayesinde bağırsak sağlığı ve bağışıklık sistemi üzerindeki olumlu etkileri vurgulanmaktadır. Son olarak, insanlarda çizgili kasların yoğun egzersiz sırasında nasıl enerji ürettiği ve fermantasyonun sağlık açısından önemi bilimsel bir çerçevede aktarılmaktadır.",
+                  "summary": {
+                    "type": "text",
+                    "body": ""
+                  },
+                  "video": null,
+                  "questions": []
+                },
+                {
+                  "id": "tpwnfj0",
+                  "title": "Enerji-Metabolizma İlişkisi",
+                  "objective": "",
+                  "summary": {
+                    "type": "text",
+                    "body": ""
+                  },
+                  "video": null,
+                  "questions": []
                 }
               ]
             }
