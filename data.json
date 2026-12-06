@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-05T18:20:01.297Z",
+  "updatedAt": "2026-12-06T11:18:35.593Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -9903,9 +9903,553 @@
           "units": [
             {
               "id": "u0rfnyo",
-              "title": "",
+              "title": "Enerji",
               "single": false,
-              "topics": []
+              "topics": [
+                {
+                  "id": "tosch5u",
+                  "title": "Canlılık İçin Enerjinin Önemi",
+                  "objective": "Canlıların yaşamına devam edebilmesi için enerjinin gerekliliğini sorgulamanız beklenmektedir.",
+                  "summary": {
+                    "type": "html",
+                    "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi59nE7PhyphenhyphentWnXl6WsMzCEln0phUnLNwk6h0wrHlrDXeLe3Y5YBp5uphR2FFXfmI4PKtEp3wFeIz4e9Xg6U9QzE_rDIt2JZDFDY93W10I74IMnsIKpdgfkmJd5y1EDsapYyTxYP2E1UUi6C641kp2D4t5veUDYsyp8_V80KoWHSZx9eLQ/s1600/1.webp\">"
+                  },
+                  "video": null,
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "text": "Kış mevsiminde besin bulmanın zorlaştığı olumsuz çevre koşullarında bazı canlılar kış uykusuna yatarak yaşamlarını sürdürür.<br><br>Ders kaynağında verilen bilgilere göre, kış uykusuna yatan bir canlı süreç boyunca ihtiyaç duyduğu enerjiyi aşağıdakilerden hangisi sayesinde karşılar?",
+                      "options": [
+                        "Komşu hücrelerden aktarılan hazır ATP'den",
+                        "Dış ortamdan anlık aldığı Güneş ışığından",
+                        "Vücudunda önceden depoladığı besinlerden",
+                        "Deri solunumuyla havadan emilen doğrudan ısıdan"
+                      ],
+                      "answer": 2,
+                      "explanation": "Kış Uykusunda Enerji: Kış uykusuna yatan canlılar, bu süreçte harcayacakları enerjiyi daha önceden vücutlarında depoladıkları besinlerden karşılar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q2",
+                      "text": "Soğuk havalarda sürüngen türleri de kış uykusuna benzer metabolik süreçlerden geçer.<br><br>Ders kaynağına göre timsah ve yılan gibi sürüngenlerin soğuk havalardaki davranışı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Vücut işlevlerini yavaşlatarak tamamen hareketsiz kalırlar veya yavaş hareket ederler.",
+                        "Hücrelerindeki ATP miktarını iki katına çıkarırlar.",
+                        "Tamamen fotosentez yaparak kendi besinlerini üretmeye başlarlar.",
+                        "Vücut sıcaklıklarını artırmak için sürekli hızlı koşma sergilerler."
+                      ],
+                      "answer": 0,
+                      "explanation": "Sürüngenlerde Soğuk Hava Uyumları: Timsah ve yılan gibi sürüngenler soğuk havalarda vücut işlevlerini yavaşlatarak hareketsiz kalır veya yavaş hareket eder.",
+                      "year": null
+                    },
+                    {
+                      "id": "q3",
+                      "text": "Canlıların yaşamsal faaliyetlerini sürdürebilmesi için enerjiye ihtiyacı vardır.<br><br>Metinde cansız araç gereçlerin (elektrikli otomobil, cep telefonu vb.) çalışması ile canlıların enerji kullanımı arasında kurulan benzerlik aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Cansız araçlar da canlılar gibi ATP molekülü tüketir.",
+                        "Cansız araçlar enerjilerini sadece fotosentez yoluyla elde eder.",
+                        "Elektrikli araçların enerjiyi hiç depolamadan sonsuz kullanabilmesi",
+                        "Her iki yapının da hareket ve işlev için dışarıdan sağlanan enerji kaynaklarına gereksinim duyması"
+                      ],
+                      "answer": 3,
+                      "explanation": "Enerji Gereksinimi Benzerliği: Canlıların besinlere ihtiyaç duyması gibi araçlar da çalışmak ve harekete geçmek için fosil yakıt veya batarya gibi enerji kaynaklarına gereksinim duyar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q4",
+                      "text": "Ders kaynağında olumsuz mevsim şartlarında hayatta kalma stratejisi olarak kış uykusu örneklenmiştir.<br><br>Aşağıdaki canlı türlerinden hangisi ders kaynağında kış uykusuna yatan hayvanlar arasında açıkça sayılmamıştır?",
+                      "options": [
+                        "Ayı ve yarasa",
+                        "Serçe ve güvercin",
+                        "Kirpi ve sincap",
+                        "Dağ sıçanı ve fındık faresi"
+                      ],
+                      "answer": 1,
+                      "explanation": "Kış Uykusuna Yatan Canlılar: Metinde ayı, yarasa, sincap, kirpi, yer sincabı, dağ sıçanı ve fındık faresi kış uykusuna yatan hayvanlar olarak örneklenmiştir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q5",
+                      "text": "Bir biyoloji öğrencisi, elektrikli bir aracın bataryasının şarj edilmesiyle kış uykusuna yatacak bir ayının vücuduna besin depolamasını karşılaştırmaktadır.<br><br>Bu iki durum arasındaki temel ortak mantık aşağıdakilerden hangisidir?",
+                      "options": [
+                        "İleride kullanılacak enerjinin önceden bir yapıda depolanması",
+                        "Enerjinin hücre zarından diğer hücrelere transfer edilmesi",
+                        "İşlem sırasında doğrudan inorganik fosfat tüketilmesi",
+                        "Her iki süreçte de dışarıya doğrudan ışık enerjisi yayılması"
+                      ],
+                      "answer": 0,
+                      "explanation": "Enerji Depolama İlkesi: Bataryanın şarj edilmesi sürüş için enerjiyi depoladığı gibi, besin depolanması da kış boyunca harcanacak enerjiyi depolar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q6",
+                      "text": "Sürüngenlerin soğuk havalarda metabolizmalarını yavaşlatması ile memelilerin kış uykusuna yatması incelenmektedir.<br><br>Bu iki uyum sürecinin canlılık açısından temel ortak amacı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Vücutta depolanan ATP'yi çevreye ısı olarak hızla yaymak",
+                        "Fotosentez hızını maksimum düzeye çıkararak besin üretmek",
+                        "Olumsuz çevre koşullarında enerjiyi tasarruflu kullanarak hayatta kalmayı başarmak",
+                        "Hücreler arası ATP alışverişini başlatmak"
+                      ],
+                      "answer": 2,
+                      "explanation": "Hayatta Kalma Stratejisi: Olumsuz çevre koşullarında besin ve enerji kullanımını sınırlayarak veya depolayarak canlılığın devamını sağlamak temel amaçtır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q7",
+                      "text": "Canlıların ortak özelliklerinden biri de beslenmedir.<br><br>Ders kaynağına göre canlı organizmaların beslenme zorunluluğunun temel nedeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Hücre dışına ATP salgılamak",
+                        "Yaşamsal faaliyetlerin devamı için gerekli olan enerjiyi sağlamak",
+                        "Vücutta bulunan suyu tamamen uzaklaştırmak",
+                        "RNA moleküllerindeki fosfat bağlarını koparmak"
+                      ],
+                      "answer": 1,
+                      "explanation": "Beslenmenin Amacı: Canlılarda yaşamsal faaliyetlerin devam edebilmesi için enerjiye ihtiyaç duyulur ve bu enerji besinlerden karşılanır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q8",
+                      "text": "Ders kaynağında elektrikle çalışan teknolojik araç gereçlerin enerji alma şekli örneklendirilmiştir.<br><br>Aşağıdakilerden hangisi kaynakta bataryası şarj edilerek çalıştırılan cihazlara verilen örneklerden biri değildir?",
+                      "options": [
+                        "Mobil telefon",
+                        "Dizüstü bilgisayar",
+                        "Elektrik süpürgesi",
+                        "Odun sobası"
+                      ],
+                      "answer": 3,
+                      "explanation": "Teknolojik Örnekler: Metinde mobil telefon, dizüstü bilgisayar ve elektrik süpürgesi şarj edilerek çalıştırılan araç gereçler olarak sayılmıştır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q9",
+                      "text": "Fiziksel ve biyolojik süreçlerde enerji kavramı temel bir yere sahiptir.<br><br>Ders kaynağında yapılan tanıma göre enerji aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Hücre zarından serbestçe geçen inorganik bir tuz türü",
+                        "İş yapabilme yeteneği ya da bir değişikliğe neden olma kapasitesi",
+                        "Sadece fotosentez sırasında ortadan kaybolan bir kütle",
+                        "Yalnızca sıcak havalarda ortaya çıkan kimyasal bir organel"
+                      ],
+                      "answer": 1,
+                      "explanation": "Enerji Tanımı: Enerji, iş yapabilme yeteneği ya da bir değişikliğe neden olma kapasitesi olarak tanımlanır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q10",
+                      "text": "Doğada enerji çeşitli formlarda bulunur ve canlılar enerjiyi bir formdan diğerine dönüştürebilir.<br><br>Aşağıdakilerden hangisi metinde doğada bulunduğu belirtilen enerji formlarından biri değildir?",
+                      "options": [
+                        "Yaşam enerjisi ruhsal gücü (biyo-aura)",
+                        "Isı, ışık ve elektrik enerjisi",
+                        "Ses, hareket ve potansiyel enerji",
+                        "Kimyasal ve nükleer enerji"
+                      ],
+                      "answer": 0,
+                      "explanation": "Enerji Formları: Doğada enerji ısı, ışık, elektrik, ses, hareket, potansiyel, kimyasal ve nükleer enerji gibi formlarda bulunur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q11",
+                      "text": "Enerjinin korunu ilkelerine göre doğadaki enerji var veya yok edilmez.<br><br>Ders kaynağına göre enerjinin doğadaki bu temel davranışı aşağıdakilerden hangisinde doğru ifade edilmiştir?",
+                      "options": [
+                        "Enerji tamamen yok olup sıfırdan yaratılır.",
+                        "Enerji yalnızca nükleer formda sabit kalır, dönüştürülemez.",
+                        "Enerji dönüşümleri sırasında toplam enerji daima azalır ve yok olur.",
+                        "Enerji yok olmaz; bir formdan başka bir forma aktarılabilir veya dönüştürülebilir."
+                      ],
+                      "answer": 3,
+                      "explanation": "Enerji Korunumu ve Dönüşümü: Enerji yok olmaz, bir formdan başka bir forma aktarılabilir veya dönüştürülebilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q12",
+                      "text": "Dünyadaki yaşam için temel enerji akışında ilk kaynak Güneş'tir.<br><br>Fotosentez yapan yeşil bitkiler Güneş'ten aldıkları ışık enerjisini hangi enerji formuna dönüştürür?",
+                      "options": [
+                        "Doğrudan ses enerjisine",
+                        "Nükleer bağ enerjisine",
+                        "Besinlerin yapısındaki kimyasal bağ enerjisine",
+                        "Doğrudan elektrik enerjisine"
+                      ],
+                      "answer": 2,
+                      "explanation": "Fotosentezde Enerji Dönüşümü: Yeşil bitkilerde fotosentez ile ışık enerjisi, organik besinlerin yapısındaki kimyasal bağ enerjisine dönüştürülür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q13",
+                      "text": "Bir otobur canlı ot yer, ardından bir etobur canlı bu otoburla beslenir.<br><br>Bu beslenme ilişkisinde organik besinlerdeki kimyasal enerjinin canlılar arasında aktarılmasını sağlayan mekanizma aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Besin zinciri",
+                        "Hücre dışı osmoz",
+                        "Doğrudan elektrik akımı",
+                        "Çekirdek bölünmesi"
+                      ],
+                      "answer": 0,
+                      "explanation": "Besin Zinciri ile Enerji Aktarımı: Tüketici canlılarda besinlerde depolanan kimyasal enerji, besin zinciri aracılığıyla birbirine aktarılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q14",
+                      "text": "Bitkide başlayan enerji akışı sırasıyla fotosentez, hücresel solunum ve biyolojik iş basamaklarından geçer.<br><br>Ders kaynağındaki 'Canlılarda enerji dönüşümü' şemasına göre bu süreç boyunca her basamakta çevreye verilen ortak enerji formu aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Işık enerjisi",
+                        "Ses enerjisi",
+                        "Nükleer enerji",
+                        "Isı enerjisi"
+                      ],
+                      "answer": 3,
+                      "explanation": "Isı Açığa Çıkması: Fotosentez, hücresel solunum ve biyolojik iş süreçlerinde dönüşümler gerçekleşirken çevreye ısı enerjisi yayılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q15",
+                      "text": "Canlılar organik besinlerde depolanan kimyasal enerjiyi doğrudan kullanamazlar.<br><br>Metne göre besinlerdeki bu enerji tüm canlılarda ortak olarak hangi moleküle dönüştürülerek hücresel işlerde kullanılır?",
+                      "options": [
+                        "Glikoz ekolü",
+                        "ATP (adenozin trifosfat)",
+                        "Nişasta deposu",
+                        "DNA sarmalı"
+                      ],
+                      "answer": 1,
+                      "explanation": "Ortak Enerji Molekülü: Organik besinlerde depolanan kimyasal enerji, ATP molekülüne dönüştürülerek yaşamsal faaliyetlerde kullanılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q16",
+                      "text": "Ders kaynağında canlılarda ATP enerjisi sayesinde gerçekleştirilen çeşitli yaşamsal faaliyetler listelenmiştir.<br><br>Aşağıdakilerden hangisi metinde ATP kullanılarak gerçekleştirildiği belirtilen yaşamsal faaliyetlerden biri değildir?",
+                      "options": [
+                        "Hareket etme ve kas kasılması",
+                        "Üreme ve büyüme",
+                        "Güneş ışığını doğrudan sentezleyip uzaya yayma",
+                        "Yıpranan doku ve organların onarılması ile aktif taşıma"
+                      ],
+                      "answer": 2,
+                      "explanation": "ATP'nin Kullanım Alanları: ATP enerjisi ile hareket, üreme, büyüme, doku onarımı, vücut ısısının korunması, sinirsel iletim, kas kasılması ve aktif taşıma yapılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q17",
+                      "text": "ATP hücresel metabolizmanın temel enerji taşıyıcısıdır.<br><br>ATP molekülünün hücreler arası taşınması ile ilgili ders kaynağında verilen kesin kural aşağıdakilerden hangisidir?",
+                      "options": [
+                        "ATP kan yoluyla bir organdan diğerine kolayca iletilir.",
+                        "ATP komşu hücrelere pürüzsüzce difüze olarak depolanır.",
+                        "ATP sadece sindirim kanalında hücre dışına salgılanır.",
+                        "ATP hücre zarından geçemez, bu nedenle bir hücreden diğerine aktarılamaz."
+                      ],
+                      "answer": 3,
+                      "explanation": "ATP'nin Hücre Zarından Geçememesi: ATP hücre zarından geçemez, bu nedenle bir hücreden diğerine aktarılamaz; her hücre ihtiyaç duyduğu ATP'yi kendi içinde sentezler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q18",
+                      "text": "Hücrede enerji gereksinimi sürekli devam etmektedir.<br><br>Ders kaynağına göre ATP molekülünün hücredeki üretimi ve depolanma durumu nasıldır?",
+                      "options": [
+                        "Uzun süreli kullanılmak üzere kovanlarda veya koftilerde depolanır.",
+                        "Depolanamaz; ihtiyaç duyuldukça anlık olarak üretilir ve tüketilir.",
+                        "Yalnızca canlı gençken bir kez üretilir ve ömür boyu saklanır.",
+                        "Gece depolanıp sadece gündüzleri harcanır."
+                      ],
+                      "answer": 1,
+                      "explanation": "ATP Depolanamaz: ATP hücrede depolanamaz, anlık olarak üretilir ve tüketilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q19",
+                      "text": "Bir kas hücresi kasılırken yoğun miktarda ATP harcamaktadır.<br><br>Bu hücrenin komşu hücreden ATP transfer edemeyip kendi ATP'sini kendisinin sentezlemesi ATP'nin hangi özelliğinden kaynaklanır?",
+                      "options": [
+                        "ATP'nin hücre zarından geçememesi ve hücresel düzeyde depolanamamasından",
+                        "ATP'nin inorganik bir yapıda olmasından",
+                        "ATP'nin suda hiç çözünmemesinden",
+                        "ATP'nin sadece bitki hücrelerinde bulunmasından"
+                      ],
+                      "answer": 0,
+                      "explanation": "Hücre İçi Sentez Zorunluluğu: ATP hücre zarından geçemediği ve depolanamadığı için her hücre ihtiyaç duyduğu ATP'yi hücre içinde anlık üretmek zorundadır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q20",
+                      "text": "ATP molekülünün yapısında bulunan enerjinin hücresel düzeydeki kullanımı ile ilgili bir çalışma yapılmaktadır.<br><br>Ders kaynağına göre ATP'deki kimyasal bağ enerjisi hücre içinde hangi enerji formlarına dönüştürülebilir?",
+                      "options": [
+                        "Yalnızca potansiyel kütleye",
+                        "Sadece nükleer ışımaya",
+                        "Elektrik, ısı ve hareket enerjisine",
+                        "Yalnız ve sadece yerçekimi kuvvetine"
+                      ],
+                      "answer": 2,
+                      "explanation": "Enerji Form Dönüşümleri: ATP'de bulunan enerji hücrede elektrik, ısı, hareket gibi farklı enerji formlarına dönüştürülebilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q21",
+                      "text": "Laboratuvarda bir hayvan hücresinin metabolik faaliyetleri incelenmektedir.<br><br>Bu hücrede sinirsel ileti gerçekleşirken ve kas kasılması meydana gelirken harcanan ortak molekül aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Adenozin trifosfat (ATP)",
+                        "Glikoz monomeri",
+                        "Nükleer radyoaktif atom",
+                        "Inorganik mineraller"
+                      ],
+                      "answer": 0,
+                      "explanation": "Yaşamsal Faaliyetlerde ATP: Sinirsel iletim, kas kasılması ve aktif taşıma gibi faaliyetlerde doğrudan ATP enerjisi kullanılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q22",
+                      "text": "Bir araştırmacı, hücre dışına ATP verilerek komşu dokuların beslenip beslenemeyeceğini deneylemektedir. Ancak deney başarısız olur ve hücrelerin dışarıdan verilen ATP'yi alamadığı görülür.<br><br>Bu durumun temel biyolojik nedeni metindeki hangi bilgiyle doğrulanır?",
+                      "options": [
+                        "ATP'nin protein yapılı bir enzim olmamasıyla",
+                        "ATP'nin suyla temas ettiğinde yok olmasıyla",
+                        "ATP'nin büyük ve yüklü yapısı nedeniyle hücre zarından geçememesiyle",
+                        "ATP'nin yalnızca Güneş ışığında kararlı kalmasıyla"
+                      ],
+                      "answer": 2,
+                      "explanation": "Hücre Zarından Geçememe: ATP molekülü hücre zarından geçemez, bu nedenle dışarıdan hazır alınıp hücre içine aktarılamaz.",
+                      "year": null
+                    },
+                    {
+                      "id": "q23",
+                      "text": "Ders kaynağında ATP molekülünün genel yapısı tanımlanmıştır.<br><br>Buna göre ATP molekülü yapısal olarak aşağıdaki organik molekül gruplarından hangisine dahildir?",
+                      "options": [
+                        "Yağ (Lipit)",
+                        "Polisakkarit (Karbonhidrat)",
+                        "Polipeptit (Protein)",
+                        "Nükleotit"
+                      ],
+                      "answer": 3,
+                      "explanation": "Nükleotit Yapı: ATP molekülü nükleotit yapıda bir moleküldür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q24",
+                      "text": "Tüm canlı türleri incelendiğinde metabolik enerji kullanımı araştırılmaktadır.<br><br>Metinde ATP ile ilgili 'tüm canlılar' için vurgulanan ortak nitelik aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Sadece hayvanlara özgü bir hormon olması",
+                        "Tüm canlılarda yaşamsal faaliyetler için kullanılan ortak enerji molekülü olması",
+                        "Sadece fotosentezde tüketilen geçici bir ara madde olması",
+                        "Hücre dışı sindirimde ortamı ısıtan bir enzim olması"
+                      ],
+                      "answer": 1,
+                      "explanation": "Ortak Enerji Molekülü: ATP tüm canlılarda yaşamsal faaliyetlerin gerçekleştirilmesi için kullanılan ortak enerji molekülüdür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q25",
+                      "text": "ATP molekülü üç temel bileşenin birleşmesiyle meydana gelir.<br><br>Ders kaynağına göre ATP molekülünün yapısında yer alan bu üç bileşen aşağıdakilerin hangisinde tam olarak verilmiştir?",
+                      "options": [
+                        "Guanin organik bazı, deoksiriboz şekeri ve iki adet fosfat grubu",
+                        "Urasil organik bazı, glikoz şekeri ve bir adet fosfat grubu",
+                        "Adenin organik bazı, riboz şekeri ve üç adet fosfat grubu",
+                        "Timin organik bazı, fruktoz şekeri ve üç adet fosfat grubu"
+                      ],
+                      "answer": 2,
+                      "explanation": "ATP'nin Yapı Bileşenleri: Nükleotit yapıda olan ATP molekülü; azotlu organik baz olan adenin, bir riboz şekeri ve üç tane fosfat grubundan oluşur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q26",
+                      "text": "ATP molekülünü oluşturan bileşenler arasında belirli kimyasal bağlar kurulur.<br><br>Adenin bazı ile riboz şekeri arasında kurulan kimyasal bağın adı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Glikozit bağı",
+                        "Peptit bağı",
+                        "Ester bağı",
+                        "Yüksek enerjili fosfat bağı"
+                      ],
+                      "answer": 0,
+                      "explanation": "Glikozit Bağı: Adenin bazı ve riboz şekeri arasında glikozit bağı bulunur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q27",
+                      "text": "ATP molekülünün yapısındaki bağlar incelenmektedir.<br><br>Riboz şekeri ile ilk fosfat grubu arasında kurulan kimyasal bağ aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Glikozit bağı",
+                        "Ester bağı",
+                        "Peptit bağı",
+                        "Zayıf hidrojen bağı"
+                      ],
+                      "answer": 1,
+                      "explanation": "Ester Bağı: Riboz şekeri ve fosfat grubu arasında ester bağı bulunur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q28",
+                      "text": "ATP molekülünün hidrolizi sırasında metabolik enerji açığa çıkar.<br><br>Ders kaynağına göre ATP hidroliz edildiğinde enerjinin açığa çıkmasını sağlayan kopan bağlar hangileridir?",
+                      "options": [
+                        "Adenin ile riboz arasındaki glikozit bağı",
+                        "Riboz ile fosfat arasındaki ester bağı",
+                        "Adenin bazının kendi içindeki karbon bağları",
+                        "Fosfat grupları arasındaki fosfat bağları"
+                      ],
+                      "answer": 3,
+                      "explanation": "Fosfat Bağları ve Enerji: ATP molekülünün fosfat grupları arasındaki bağlar hidroliz edildiğinde kopar ve serbest enerji açığa çıkar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q29",
+                      "text": "ATP molekülü ile RNA molekülündeki adenin nükleotiti karşılaştırılmaktadır.<br><br>Metinde verilen bilgilere göre ATP'nin RNA'daki adenin nükleotidinden temel yapısal farkı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Riboz yerine deoksiriboz şekeri taşıması",
+                        "Yapısında bir yerine üç tane fosfat grubu bulundurması",
+                        "Adenin bazı yerine urasil bazı içermesi",
+                        "Glikozit bağı içermemesi"
+                      ],
+                      "answer": 1,
+                      "explanation": "RNA Nükleotidi ile Farkı: ATP, yapı olarak RNA'daki adenin nükleotidine benzer; farkı yapısında bir yerine üç tane fosfat grubu bulunmasıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q30",
+                      "text": "ATP molekülünün kademeli oluşum basamaklarında intermediate (ara) moleküller tanımlanır.<br><br>Adenin organik bazına riboz şekerinin bağlanmasıyla oluşan yapının adı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Adenozin monofosfat (AMP)",
+                        "Adenozin difosfat (ADP)",
+                        "Adenozin trifosfat (ATP)",
+                        "Adenozin"
+                      ],
+                      "answer": 3,
+                      "explanation": "Adenozin Oluşumu: Adenin bazına riboz şekeri bağlanmasıyla adenozin molekülü oluşur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q31",
+                      "text": "Adenozin molekülüne fosfat gruplarının eklenmesiyle farklı moleküller elde edilir.<br><br>Adenozin molekülüne sırasıyla bir ve iki fosfat bağlanmasıyla oluşan moleküler yapılar aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+                      "options": [
+                        "Bir fosfat: AMP (Adenozin monofosfat) - İki fosfat: ADP (Adenozin difosfat)",
+                        "Bir fosfat: ADP - İki fosfat: ATP",
+                        "Bir fosfat: ATP - İki fosfat: AMP",
+                        "Bir fosfat: Riboz - İki fosfat: Adenin"
+                      ],
+                      "answer": 0,
+                      "explanation": "AMP ve ADP İsimlendirmesi: Adenozine 1 fosfat bağlanmasıyla AMP, AMP'ye 1 fosfat (adenozine 2 fosfat) bağlanmasıyla ADP oluşur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q32",
+                      "text": "Bir biyokimyager ATP molekülünü tamamen hidroliz ederek yapı birimlerine ayırıyor.<br><br>Buna göre ortamda aşağıdaki moleküllerden hangisinin oluşması beklemeyen bir durumdur?",
+                      "options": [
+                        "Adenin organik bazı",
+                        "Riboz şekeri",
+                        "Deoksiriboz şekeri",
+                        "İnorganik fosfat (Pi)"
+                      ],
+                      "answer": 2,
+                      "explanation": "Bileşen Analizi: ATP'nin yapısında 5 karbonlu şeker olarak riboz bulunur; deoksiriboz ise DNA'da bulunur, ATP'de yer almaz.",
+                      "year": null
+                    },
+                    {
+                      "id": "q33",
+                      "text": "Hücredeki metabolik tepkimeler enerji değişimlerine göre iki ana gruba ayrılır.<br><br>Ders kaynağına göre gerçekleşirken dışarıya enerji veren (enerji açığa çıkaran) tepkimelere ne ad verilir?",
+                      "options": [
+                        "Endergonik tepkimeler",
+                        "Hidratasyon tepkimeleri",
+                        "İzochorik tepkimeler",
+                        "Ekzergonik tepkimeler"
+                      ],
+                      "answer": 3,
+                      "explanation": "Ekzergonik Tepkime: Enerjinin açığa çıktığı tepkimelere ekzergonik (enerji veren) tepkimeler adı verilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q34",
+                      "text": "Hücrede gerçekleşmesi için dışarıdan enerjiye ihtiyaç duyulan tepkimeler mevcultur.<br><br>Ders kaynağına göre gerçekleşmesi için enerjiye ihtiyaç duyulan (enerji alan) tepkimelere ne ad verilir?",
+                      "options": [
+                        "Endergonik tepkimeler",
+                        "Ekzergonik tepkimeler",
+                        "Hidroliz tepkimeleri",
+                        "Katabolik tepkimeler"
+                      ],
+                      "answer": 0,
+                      "explanation": "Endergonik Tepkime: Gerçekleşmesi için enerjiye ihtiyaç duyulan tepkimelere endergonik (enerji alan) tepkimeler adı verilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q35",
+                      "text": "Hücredeki yapım ve yıkım süreçleri ekzergonik ve endergonik tepkimelerle ilişkilendirilir.<br><br>Ders kaynağına göre hücredeki genel tepkime türleri ile ilgili aşağıdaki eşleştirmelerden hangisi doğrudur?",
+                      "options": [
+                        "Yıkım tepkimeleri -> Endergonik - Yapım tepkimeleri -> Ekzergonik",
+                        "Yıkım tepkimeleri -> Fotosentez - Yapım tepkimeleri -> Solunum",
+                        "Yıkım tepkimeleri -> Ekzergonik - Yapım tepkimeleri -> Endergonik",
+                        "Tüm metabolik tepkimeler -> Nükleer"
+                      ],
+                      "answer": 2,
+                      "explanation": "Yıkım ve Yapım Tepkimeleri: Hücrede gerçekleşen çoğu yıkım tepkimeleri ekzergonik, yapım tepkimeleri ise endergonik tepkimelere örnektir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q36",
+                      "text": "ADP molekülüne enerji ve inorganik fosfat (Pi) eklenerek ATP sentezlenmesi olayına ne ad verilir?<br><br>Ayrıca bu tepkime sırasında hangi molekül açığa çıkar?",
+                      "options": [
+                        "Defosforilasyon – Karbondioksit açığa çıkar",
+                        "Fosforilasyon – Su (H2O) açığa çıkar",
+                        "Karboksilasyon – Oksijen açığa çıkar",
+                        "Hidroliz – Glikoz açığa çıkar"
+                      ],
+                      "answer": 1,
+                      "explanation": "Fosforilasyon ve Denklem: ADP molekülüne enerji ve inorganik fosfat (Pi) eklenmesiyle ATP sentezlenmesine fosforilasyon denir ve bu sırada su açığa çıkar (ADP + Pi + Enerji -> ATP + H2O).",
+                      "year": null
+                    },
+                    {
+                      "id": "q37",
+                      "text": "ATP molekülünün su kullanılarak hidroliz edilmesiyle yapısından bir fosfat grubunun koparılması ve enerji açığa çıkarılması olayına ne ad verilir?",
+                      "options": [
+                        "Fosforilasyon",
+                        "Defosforilasyon",
+                        "Fotosentez",
+                        "Kemosentez"
+                      ],
+                      "answer": 1,
+                      "explanation": "Defosforilasyon: ATP'nin su ile hidroliz edilerek yapısından bir fosfat molekülünün koparılması sonucu enerji açığa çıkarılmasına defosforilasyon denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q38",
+                      "text": "Bir biyoloji dersinde öğretmen tahtaya şu denklemi yazıyor:<br>ADP + Pi + Enerji -> ATP + H2O<br><br>Bu tepkimeyle ilgili öğrencilerin yaptığı aşağıdaki yorumlardan hangisi kesinlikle doğrudur?",
+                      "options": [
+                        "Bu tepkime bir defosforilasyon örneğidir ve su harcanır.",
+                        "Bu tepkime sonucunda hücredeki ATP miktarı azalır.",
+                        "Bu olay hücre zarının dışında gerçekleşen bir yıkımdır.",
+                        "Bu tepkime bir fosforilasyon (ATP sentezi) olayıdır ve su açığa çıkar."
+                      ],
+                      "answer": 3,
+                      "explanation": "Fosforilasyon Yorumlama: Denklem ADP'ye fosfat eklenerek ATP sentezlenmesini (fosforilasyon) göstermekte olup ürünler tarafında su yer almaktadır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q39",
+                      "text": "Hücrede ekzergonik tepkimelerden elde edilen enerji endergonik tepkimelerde kullanılır.<br><br>Aşağıdaki metabolik olaylardan hangisinde hücresel solunumla (ekzergonik) üretilen ATP'nin defosforilasyonu (endergonik kullanım) gerçekleşmez?",
+                      "options": [
+                        "Hücre dışındaki oksijenin hücre içine basit difüzyonla girmesi",
+                        "Sinir hücrelerinde uyarının iletilmesi",
+                        "Kas hücrelerinin kasılması",
+                        "Maddelerin hücresel zardan aktif taşıma ile taşınması"
+                      ],
+                      "answer": 0,
+                      "explanation": "ATP Gerektirmeyen Olaylar: Basit difüzyon pasif bir taşıma olup ATP harcanmaz. Kas kasılması, sinirsel iletim ve aktif taşıma ise ATP enerjisi kullanan endergonik süreçlerdir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q40",
+                      "text": "ATP molekülünün hücrede metabolik faaliyetlerde kullanılmak üzere sürekli yıkılıp (defosforilasyon) yeniden sentezlenmesi (fosforilasyon) sürecine genel olarak ne ad verilir?",
+                      "options": [
+                        "Fotosentez zinciri",
+                        "Glikoliz yolu",
+                        "ATP döngüsü",
+                        "Besin piramidi"
+                      ],
+                      "answer": 2,
+                      "explanation": "ATP Döngüsü: ATP molekülünün hücrede metabolik faaliyetlerde kullanılmak üzere yıkılıp yeniden sentezlenmesi ATP döngüsü olarak ifade edilir.",
+                      "year": null
+                    }
+                  ]
+                },
+                {
+                  "id": "t2qlj3b",
+                  "title": "Işık Enerjisi Kullanılarak Besin Sentezi (Fotosentez)",
+                  "objective": "Fotosentez reaksiyonlarıyla ilgili bilimsel model oluşturmanız beklenmektedir.",
+                  "summary": {
+                    "type": "document",
+                    "body": "<blockquote class=\"instagram-media\" data-instgrm-permalink=\"https://www.instagram.com/p/Dgmt104Bv5f/?utm_source=ig_embed&amp;utm_campaign=loading\" data-instgrm-version=\"14\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:16px;\"> <a href=\"https://www.instagram.com/p/Dgmt104Bv5f/?utm_source=ig_embed&amp;utm_campaign=loading\" style=\" background:#FFFFFF; line-height:0; padding:0 0; text-align:center; text-decoration:none; width:100%;\" target=\"_blank\"> <div style=\" display: flex; flex-direction: row; align-items: center;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex; flex-direction: column; flex-grow: 1; justify-content: center;\"> <div style=\" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display:block; height:50px; margin:0 auto 12px; width:50px;\"><svg width=\"50px\" height=\"50px\" viewBox=\"0 0 60 60\" version=\"1.1\" xmlns=\"https://www.w3.org/2000/svg\" xmlns:xlink=\"https://www.w3.org/1999/xlink\"><g stroke=\"none\" stroke-width=\"1\" fill=\"none\" fill-rule=\"evenodd\"><g transform=\"translate(-511.000000, -20.000000)\" fill=\"#000000\"><g><path d=\"M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631\"></path></g></g></g></svg></div><div style=\"padding-top: 8px;\"> <div style=\" color:#3897f0; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:550; line-height:18px;\">Bu gönderiyi Instagram&#39;da gör</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; flex-direction: row; margin-bottom: 14px; align-items: center;\"><div> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(0px) translateY(7px);\"></div> <div style=\"background-color: #F4F4F4; height: 12.5px; transform: rotate(-45deg) translateX(3px) translateY(1px); width: 12.5px; flex-grow: 0; margin-right: 14px; margin-left: 2px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(9px) translateY(-18px);\"></div></div><div style=\"margin-left: 8px;\"> <div style=\" background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 20px; width: 20px;\"></div> <div style=\" width: 0; height: 0; border-top: 2px solid transparent; border-left: 6px solid #f4f4f4; border-bottom: 2px solid transparent; transform: translateX(16px) translateY(-4px) rotate(30deg)\"></div></div><div style=\"margin-left: auto;\"> <div style=\" width: 0px; border-top: 8px solid #F4F4F4; border-right: 8px solid transparent; transform: translateY(16px);\"></div> <div style=\" background-color: #F4F4F4; flex-grow: 0; height: 12px; width: 16px; transform: translateY(-4px);\"></div> <div style=\" width: 0; height: 0; border-top: 8px solid #F4F4F4; border-left: 8px solid transparent; transform: translateY(-4px) translateX(8px);\"></div></div></div> <div style=\"display: flex; flex-direction: column; flex-grow: 1; justify-content: center; margin-bottom: 24px;\"> <div style=\" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 144px;\"></div></div></a><p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\"><a href=\"https://www.instagram.com/p/Dgmt104Bv5f/?utm_source=ig_embed&amp;utm_campaign=loading\" style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none;\" target=\"_blank\">Ders Arası (@dersarasi_podcast)&#39;in paylaştığı bir gönderi</a></p></div></blockquote>\n<script async src=\"//www.instagram.com/embed.js\"></script>"
+                  },
+                  "video": null,
+                  "questions": []
+                }
+              ]
             }
           ]
         },
