@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-06T15:18:40.190Z",
+  "updatedAt": "2026-12-06T15:36:40.978Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -14,7 +14,7 @@
     "examMin": 0,
     "goal": 150,
     "footer": "© 2026 Ders Arası",
-    "dataUrl": "https://gist.githubusercontent.com/tekin3555/ef85af29c35f2c7baf44352d3650a1f9/raw/data.json",
+    "dataUrl": "https://tekin3555.github.io/dersarasi-data/data.json",
     "groups": [
       {
         "id": "g1",
@@ -10976,7 +10976,7 @@
                   "objective": "Fotosentezde kullanılan ve üretilen maddelerle ilgili deney yapmanız beklenmektedir.",
                   "summary": {
                     "type": "html",
-                    "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/Biyoloji%203/fotosentez_2.webp\">"
+                    "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/fotosentez_2.webp\">"
                   },
                   "video": null,
                   "questions": [
@@ -11508,7 +11508,7 @@
                   "objective": "Kemosentez hakkında bilgi toplamanız beklenmektedir.",
                   "summary": {
                     "type": "html",
-                    "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/Biyoloji%203/Enerjisi.webp\">"
+                    "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/Enerjisi.webp\">"
                   },
                   "video": null,
                   "questions": [
@@ -12040,7 +12040,7 @@
                   "objective": "Canlılarda sindirim çeşitlerini ve yapılarını sınıflandırmanız beklenmektedir.",
                   "summary": {
                     "type": "html",
-                    "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/Biyoloji%203/Besinlerden.webp\">"
+                    "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/Besinlerden.webp\">"
                   },
                   "video": null,
                   "questions": [
