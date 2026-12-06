@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-06T16:23:24.517Z",
+  "updatedAt": "2026-12-06T16:56:06.878Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -9909,7 +9909,7 @@
                 {
                   "id": "tosch5u",
                   "title": "Canlılık İçin Enerjinin Önemi",
-                  "objective": "Bu kaynaklar, canlılık için enerjinin önemini ve ATP molekülünün yapısı ile döngüsünü ayrıntılı bir şekilde ele almaktadır. Metinlerde, güneş enerjisinin bitkiler tarafından fotosentez yoluyla kimyasal bağ enerjisine dönüştürüldüğü ve besin zinciri aracılığıyla diğer canlılara aktarıldığı açıklanmaktadır. Ayrıca organizmaların hayatta kalabilmek için ihtiyaç duyduğu ATP'nin sentezlenmesi, tüketilmesi ve yapısındaki bağlar incelenmektedir. Canlıların vücut sıcaklıklarını dengelemesi, üreme, büyüme ve doku onarımı gibi yaşamsal faaliyetlerini sürdürebilmesi için bu enerji dönüşümlerine duydukları gereklilik vurgulanmaktadır. Son olarak, hücre içinde depolanamayan ve anlık olarak üretilip tüketilen ATP'nin sürekli yenilenmesini sağlayan fosforilasyon ve defosforilasyon süreçleri özetlenmektedir.",
+                  "objective": "Canlıların hareket etmek, büyümek ve vücut sıcaklıklarını korumak gibi tüm yaşamsal faaliyetlerini sürdürebilmesi besinlerden elde edilen enerjiye bağlıdır . Güneşten başlayıp fotosentezle besinlere aktarılan bu enerji, hücrelerimizin doğrudan kullanabildiği temel enerji taşıyıcısı olan ATP molekülüne dönüştürülür . Hücrelerde depolanamayan ve bir hücreden diğerine aktarılamayan ATP, yaşamın devamlılığı için sürekli olarak üretilip tüketildiği dinamik bir ATP döngüsü içinde yer alır . Bu derste; ATP'nin yapısını, hücredeki enerji dönüşümlerindeki kritik rolünü ve bu döngüyü oluşturan temel süreçleri keşfedeceksiniz.",
                   "summary": {
                     "type": "html",
                     "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/enerji.webp\">"
@@ -10441,7 +10441,7 @@
                 {
                   "id": "t2qlj3b",
                   "title": "Işık Enerjisi Kullanılarak Besin Sentezi (Fotosentez)",
-                  "objective": "Bu kaynaklar, canlıların güneş ışığını kullanarak inorganik maddelerden besin üretmesini sağlayan fotosentez sürecini ayrıntılı bir şekilde ele almaktadır. Metinlerde, fotosentezin gerçekleştiği kloroplast yapısı, klorofil gibi pigmentlerin ışığı soğurma özellikleri ve sürecin temel aşamaları olan ışığa bağlı evre ile ışıktan bağımsız evre (Calvin döngüsü) incelenmektedir. Ayrıca, suyun fotolizi ve ATP üretimi gibi mekanizmalar açıklanarak bu biyolojik olayın ekosistemdeki enerji akışı için taşıdığı hayati önem vurgulanmaktadır. Son olarak, ışık şiddeti, sıcaklık, karbon dioksit miktarı ve dalga boyu gibi fotosentez hızını etkileyen çevresel faktörler grafikler eşliğinde değerlendirilmektedir.",
+                  "objective": "Yeryüzündeki canlılığın devamı ve ekosistemlerdeki besin akışı için en temel enerji kaynağı olan güneş, yaşamsal süreçlerimizin arkasındaki ana güçtür . Bu derste ele alacağımız fotosentez, bitkiler ve bazı mikroorganizmaların güneş ışığını kullanarak inorganik maddelerden kendi organik besinlerini üretmesini sağlayan eşsiz bir biyolojik mekanizmadır . Konu boyunca ışık enerjisinin kimyasal enerjiye dönüştüğü ışığa bağlı evreyi, karbondioksitin organik moleküllere dönüştürüldüğü Calvin döngüsünü ve bu sürecin hızını belirleyen çevresel faktörleri genel hatlarıyla keşfedeceksiniz . Bu dersin sonunda, günlük yaşamımızda tükettiğimiz besinlerin ve aldığımız oksijenin bitkiler tarafından nasıl sentezlendiğini kavrayarak doğadaki enerji dönüşümünün mantığını anlamış olacaksınız.",
                   "summary": {
                     "type": "html",
                     "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/Fotosentez.webp\">"
@@ -10973,7 +10973,7 @@
                 {
                   "id": "tvlosbm",
                   "title": "Fotosentezde Kullanılan ve Üretilen Maddeler",
-                  "objective": "Bu kaynaklar, bitkilerin yaşamlarını sürdürebilmek için gerçekleştirdiği fotosentez sürecini, bu olayda kullanılan maddeleri ve üretilen bileşikleri kapsamlı bir şekilde ele almaktadır. Metinlerde, su ve güneş ışığının bitki gelişimindeki kritik rolü vurgulanırken, tarihi süreçte Jan Baptist van Helmont, Joseph Priestley, Jan Ingenhousz, Robert Hill ve Melvin Calvin gibi bilim insanlarının bu alana yaptığı önemli katkılara yer verilmektedir. Ayrıca fotosentezin kimyasal denklemleri detaylıca açıklanmakta; karbondioksit ve suyun reaksiyonlardaki dönüşümleri ile oksijenin kaynağı bilimsel verilerle ortaya konulmaktadır.",
+                  "objective": "Asırlardır çevremizde gördüğümüz bitkilerin yaşamlarını sürdürebilmek ve büyüyebilmek için güneş ışığı ile suya ihtiyaç duyması, yeryüzündeki canlılığın devamlılığında hayati bir yere sahiptir . Fotosentez olarak adlandırılan bu harika süreçte bitkiler; kloroplast organellerinde güneş ışığını yakalayarak karbondioksit ve su gibi maddelerden kendi organik besinlerini üretir ve ortama oksijen salarlar . Dersimiz boyunca, fotosentezde kullanılan ve açığa çıkan maddeleri; Jan Baptist van Helmont, Joseph Priestley, Jan Ingenhousz, Robert Hill ve Melvin Calvin gibi bilim insanlarının imza attığı tarihi deneyler ışığında adım adım inceleyeceğiz . Bu derste, bitkilerdeki kütle artışından oksijenin kaynağına kadar fotosentezin temel denklemini ve tepkime evrelerini keşfederek doğadaki bu eşsiz enerji dönüşümünü öğreneceksiniz.",
                   "summary": {
                     "type": "html",
                     "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/fotosentez_2.webp\">"
@@ -11505,7 +11505,7 @@
                 {
                   "id": "tjlxzvm",
                   "title": "Işık Enerjisi Kullanılmadan Besin Sentezi (Kemosentez)",
-                  "objective": "Kemosentez, güneş ışığının bulunmadığı derin okyanus tabanlarındaki hidrotermal bacalar gibi zorlu çevrelerde gerçekleşen bir besin üretim sürecidir. Bu süreçte kemoototrof canlılar, klorofil bulundurmadıkları ve ışığa ihtiyaç duymadıkları için inorganik maddelerin oksidasyonu sonucunda açığa çıkan kimyasal enerjiyi kullanırlar. Amonyak, kükürt ve hidrojen sülfür gibi çeşitli maddelerin oksitlenmesiyle sağlanan enerji sayesinde ATP sentezlenir ve karbondioksit ile hidrojen birleştirilerek organik moleküller üretilir. Fotosentezden farklı olarak gece gündüz kesintisiz devam edebilen bu üretim mekanizması, güneş ışığının asla ulaşamadığı karanlık habitatlarda ekosistemlerin temel enerji akışını başlatır. Kaynaklarda ayrıca öğrencilerin bu konuyu güvenilir bilimsel veriler ve bilgi görselleri aracılığıyla araştırmasını sağlayan uygulama etkinliklerine de yer verilmiştir.",
+                  "objective": "Okyanusların güneş ışığı ulaşmayan derinliklerinden ekstrem çevre koşullarına kadar yaşamın varlığını sürdürebilmesi, doğadaki besin üretiminin yalnızca ışığa bağımlı olmadığını göstermektedir . Kemosentez; klorofil pigmenti bulundurmayan bazı prokaryot canlıların, inorganik maddeleri oksitleyerek elde ettikleri kimyasal enerji sayesinde su ve karbondioksitten kendi organik besinlerini ürettikleri hayati bir süreçtir . Dersimiz boyunca, kemoototrof olarak adlandırılan bu üretici organizmaların genel özelliklerini, ışık olmadan gerçekleşen besin sentezleme mantığını ve bu üretimin ekosistemdeki yerini genel hatlarıyla keşfedeceğiz . Bu derste, gece gündüz kesintisiz gerçekleşen kemosentezin temel esaslarını ve karanlık ortamlarda yaşamın nasıl sağlandığını öğreneceksiniz.",
                   "summary": {
                     "type": "html",
                     "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/Enerjisi.webp\">"
@@ -12037,7 +12037,7 @@
                 {
                   "id": "t5yna6d",
                   "title": "Sindirim",
-                  "objective": "Bu metinler, canlıların enerji ihtiyaçlarını karşılamak için gerçekleştirdiği beslenme ve büyük moleküllü besinleri hücre zarlarından geçebilecek yapı taşlarına ayırdığı sindirim süreçlerini ele almaktadır. Sindirim sistemi; besinlerin fiziksel olarak ufalandığı mekanik sindirim ile enzim ve su yardımıyla hidroliz edilen kimyasal sindirim olmak üzere iki temel gruba ayrılmaktadır. Kimyasal sindirim ise gerçekleştiği konuma göre hücre içi ve hücre dışı sindirim şeklinde incelenmektedir. Ayrıca omurgalı hayvanların sindirim organları; tükettikleri besin türlerine ve beslenme tiplerine uyum sağlayarak diş yapıları, mide bölmeleri ve bağırsak uzunlukları bakımından çeşitlilik göstermektedir. Etçil, otçul ve hem etçil hem otçul canlılar arasında görülen bu yapısal farklılıklar, sindirim sisteminin organizmanın yaşam tarzına göre şekillendiğini açıkça ortaya koymaktadır.",
+                  "objective": "Canlıların yaşamlarını ve enerjilerini sürdürebilmeleri için dış ortamdan aldıkları besinleri vücutlarında işleyip kullanabilmeleri büyük bir önem taşır . Sindirim; karmaşık ve büyük moleküllü besin maddelerinin parçalanarak hücre zarlarından geçebilecek küçük yapı taşlarına dönüştürülmesi sürecidir . Bu süreçte besinler mekanik ve kimyasal yollarla ayrıştırılarak hücre içi veya hücre dışı sindirimle işlenirken, canlıların beslenme tiplerine bağlı olarak diş, mide ve bağırsak gibi sindirim organlarında çeşitli adaptasyonlar gelişir . Bu derste, canlılar alemindeki farklı sindirim çeşitlerini, beslenme biçimlerine göre şekillenen sindirim yapılarının özelliklerini ve besinlerin işlenme süreçlerini öğreneceksiniz.",
                   "summary": {
                     "type": "html",
                     "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/Besinlerden.webp\">"
@@ -12569,7 +12569,7 @@
                 {
                   "id": "tytb3mz",
                   "title": "İnsanda Sindirim",
-                  "objective": "Kaynaklar, insan vücudundaki enerji üretimi için kritik bir rol oynamayan besinlerin sindirim, emilim ve taşınma süreçlerini ayrıntılı bir şekilde incelemektedir. Ağızda başlayıp ince bağırsakta tamamlanan karbonhidrat, protein ve yağ sindirimi; enzimler, safra sıvısı ve pankreas salgıları yardımıyla gerçekleştirilir. Bağırsak yüzeyindeki villus ve mikrovillus adı verilen kıvrımlar, emilim yüzeyini genişleterek besinlerin kana ve lenf dolaşımına geçişini kolaylaştırır. Doğrudan kan dolaşımına katılan besinler ilk olarak karaciğer tarafından işlenirken, yağlar ve yağda çözünen vitaminler şilomikronlar oluşturularak lenf sistemi aracılığıyla taşınır. Son aşamada ise bu organik moleküller hücresel solunum süreciyle parçalanarak vücudun metabolik faaliyetleri için gerekli olan ATP enerjisini üretir.",
+                  "objective": "İnsan vücudunun sağlıklı bir şekilde çalışabilmesi ve günlük canlılık faaliyetlerini sürdürebilmesi, besinlerden elde edilen enerjiye bağlıdır . Vücuda alınan karmaşık yapılı besin maddeleri; sindirim, emilim ve taşıma süreçleriyle aşamalı olarak işlenerek hücrelerin enerji üretiminde kullanabileceği küçük yapı birimlerine dönüştürülür . Bu derste, besinlerin mekanik ve kimyasal olarak parçalanmasını sağlayan sindirim kanalı ve yardımcı organları, bağırsaklardan gerçekleşen emilim mekanizmalarını ve besinlerin dolaşım sistemiyle taşınmasını inceleyeceğiz . Böylece vücudumuzda besinlerden enerji eldesinin nasıl gerçekleştiğini ve bu sistemlerin birbiriyle uyum içinde nasıl çalıştığını öğreneceksiniz.",
                   "summary": {
                     "type": "html",
                     "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/Sindirim.webp\">"
@@ -13101,7 +13101,7 @@
                 {
                   "id": "tb38svx",
                   "title": "Hücresel Solunum",
-                  "objective": "Hücresel solunum, canlıların yaşamlarını sürdürebilmek amacıyla organik besinleri hücre içinde parçalayarak enerji üretmesi sürecidir ve nefes alıp vermekten farklı bir mekanizmadır. Bu süreç, oksijenli ve oksijensiz olarak ikiye ayrılmakta olup, oksijenli solunum temel olarak glikoliz, piruvat oksidasyonu ile Krebs döngüsü ve elektron taşıma sistemi (ETS) olmak üzere üç evrede gerçekleşir. İlk basamak olan glikoliz evresinde glikoz sitoplazmada piruvata dönüştürülürken net bir miktar ATP ve NADH elde edilir. Ardından oluşan piruvatlar mitokondriye geçerek Asetil-CoA'ya çevrilir ve Krebs döngüsüne katılarak karbondioksit, ATP ile birlikte ETS'de kullanılacak NADH ve FADH2 koenzimlerini üretir. Son aşama olan ETS evresinde ise bu moleküllerin taşıdığı elektronlar oksijene aktarılırken bol miktarda ATP ve su sentezlenir. Tüm bu biyokimyasal reaksiyonlar enzimlerin kontrolünde yürütüldüğünden sıcaklık değişimlerinden doğrudan etkilenir ve organizmaların günlük aktiviteleri için gereken enerjiyi karşılar.",
+                  "objective": "Canlıların koşma, yürüme, düşünme ve hatta uyuma gibi tüm hayatsal faaliyetlerini sürdürebilmesi için sürekli bir enerjiye ihtiyacı vardır ve her hücre ihtiyaç duyduğu bu enerjiyi kendisi üretir . Hücresel solunum, organizmaların yaşamını devam ettirebilmesi amacıyla organik besin moleküllerinin hücre içinde parçalanarak yaşam için gerekli olan ATP enerjisinin elde edilmesini sağlayan temel metabolik süreçtir . Bu ders boyunca inceleyeceğimiz oksijenli solunum; sitoplazmada başlayıp mitokondride tamamlanan süreçleriyle sırasıyla glikoliz, Krebs döngüsü ve elektron taşıma sistemi (ETS) olmak üzere üç temel evrede gerçekleşir . Bu dersin sonunda; hücresel solunumun temel ilkesini, oksijenli solunumun evrelerini ve canlılığın devamı için ihtiyaç duyulan enerjinin hücrelerimizde nasıl sentezlendiğini öğrenmiş olacaksınız.",
                   "summary": {
                     "type": "html",
                     "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/hucresel.webp\">"
@@ -13633,7 +13633,7 @@
                 {
                   "id": "td4p2qm",
                   "title": "Besinlerin Solunuma Katılma Yolları",
-                  "objective": "Bu kaynak, canlıların uzun süreli açlık durumlarında dahi hayatta kalabilmesini sağlayan enerji üretim mekanizmalarını ele almaktadır. Metinde, karbonhidratlar, yağlar ve proteinler gibi temel besin gruplarının hücresel solunum süreçlerine hangi aşamalardan dahil olduğu ayrıntılı bir şekilde açıklanmaktadır. Her besin molekülünün kimyasal yapısına ve karbon iskeletine bağlı olarak glikoliz, piruvat, Asetil-CoA veya Krebs döngüsü basamaklarına farklı noktalardan katıldığı vurgulanmaktadır. Ayrıca, bu besinlerin parçalanması sonucunda ATP, su ve karbondioksit gibi ortak ürünlerin yanı sıra proteinler için azotlu atıkların açığa çıktığı belirtilmektedir. Kaynak boyunca yer alan etkinlikler ve sorularla, öğrencilerin farklı besinlerin enerji eldesi yollarındaki benzerlik ve farkları kavraması amaçlanmaktadır.",
+                  "objective": "Canlılar, hayatta kalmak ve metabolik faaliyetlerini sürdürebilmek için ihtiyaç duydukları enerjiyi tüketilen karbohidrat, yağ ve protein gibi temel besin gruplarından karşılar . Hücrelerde bu besinlerin yapı taşları oksijenli solunum süreçlerinde parçalanarak yaşam için gerekli olan ATP üretilir . Ancak moleküllerin kimyasal yapılarındaki farklılıklar nedeniyle her bir besin türevi solunum tepkimelerine glikoliz, piruvat, Asetil-CoA veya Krebs döngüsü gibi farklı basamaklardan katılır . Bu derste, farklı besin gruplarının hücresel solunuma katılma yollarını ve bu süreçlerdeki benzerlik ile farklılıkları öğreneceksiniz",
                   "summary": {
                     "type": "text",
                     "body": ""
@@ -13644,7 +13644,7 @@
                 {
                   "id": "ta7xg7i",
                   "title": "Fermantasyon",
-                  "objective": "Bu kaynaklar, hücrelerin oksijensiz ortamda enerji üretmesini sağlayan fermantasyon sürecini detaylı bir şekilde ele almaktadır. Metinlerde fermantasyonun temel tanımı yapılarak, bu işlemin glikoliz aşamasıyla başladığı ve canlı türüne göre etil alkol fermantasyonu ile laktik asit fermantasyonu olmak üzere iki ana türe ayrıldığı açıklanmaktadır. Ayrıca şalgam suyu, yoğurt, peynir ve ekmek gibi çeşitli fermente gıdaların üretim yöntemleri üzerinde durulmaktadır. Bunun yanı sıra, bu besinlerin probiyotik özellikleri sayesinde bağırsak sağlığı ve bağışıklık sistemi üzerindeki olumlu etkileri vurgulanmaktadır. Son olarak, insanlarda çizgili kasların yoğun egzersiz sırasında nasıl enerji ürettiği ve fermantasyonun sağlık açısından önemi bilimsel bir çerçevede aktarılmaktadır.",
+                  "objective": "Günlük hareketlerimizden uzaydaki zorlu yolculuklara kadar tüm yaşamsal faaliyetlerimizi sürdürebilmek için kesintisiz bir enerjiye ihtiyaç duyarız . Vücudumuza aldığımız besinlerdeki kimyasal enerjinin hücrelerde işlenmesi ve yaşamın devamı için gerçekleşen tüm kimyasal tepkimeler metabolizmamızı oluşturur . Ders boyunca canlıların enerji elde etme yollarını, hücrelerimizdeki yapım ve yıkım süreçleri olan anabolizma ve katabolizmayı, ayrıca ATP molekülünün yaşamsal işlevlerini genel hatlarıyla ele alacağız . Bu dersin sonunda, farklı besin gruplarının sağladığı enerji çeşitlerini ve sağlıklı bir yaşam için vücudumuzdaki enerji dengesini nasıl kurman gerektiğini öğreneceksin.",
                   "summary": {
                     "type": "text",
                     "body": ""
