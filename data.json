@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-06T14:15:06.595Z",
+  "updatedAt": "2026-12-06T14:51:14.200Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -59,7 +59,7 @@
         "description": "İşletme, Girişimcilik, Mesleki Gelişim, Sağlık ve Trafik"
       }
     ],
-    "imgBase": "https://tekin3555.github.io/ders-arasi-gorseller/img/"
+    "imgBase": "https://github.com/tekin3555/dersarasi-data/tree/main/img"
   },
   "courses": [
     {
@@ -12565,6 +12565,17 @@
                       "year": null
                     }
                   ]
+                },
+                {
+                  "id": "tytb3mz",
+                  "title": "İnsanda Sindirim",
+                  "objective": "İnsanda enerji eldesi için sindirim, emilim ve taşıma süreçlerinin gerekliliği ile ilgili bilimsel çıkarım yapmanız  beklenmektedir.",
+                  "summary": {
+                    "type": "text",
+                    "body": ""
+                  },
+                  "video": null,
+                  "questions": []
                 }
               ]
             }
