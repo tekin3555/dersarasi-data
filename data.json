@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-06T16:56:06.878Z",
+  "updatedAt": "2026-12-06T18:31:40.930Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -13635,16 +13635,1617 @@
                   "title": "Besinlerin Solunuma Katılma Yolları",
                   "objective": "Canlılar, hayatta kalmak ve metabolik faaliyetlerini sürdürebilmek için ihtiyaç duydukları enerjiyi tüketilen karbohidrat, yağ ve protein gibi temel besin gruplarından karşılar . Hücrelerde bu besinlerin yapı taşları oksijenli solunum süreçlerinde parçalanarak yaşam için gerekli olan ATP üretilir . Ancak moleküllerin kimyasal yapılarındaki farklılıklar nedeniyle her bir besin türevi solunum tepkimelerine glikoliz, piruvat, Asetil-CoA veya Krebs döngüsü gibi farklı basamaklardan katılır . Bu derste, farklı besin gruplarının hücresel solunuma katılma yollarını ve bu süreçlerdeki benzerlik ile farklılıkları öğreneceksiniz",
                   "summary": {
-                    "type": "text",
-                    "body": ""
+                    "type": "html",
+                    "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/Biyoloji3_8.webp\">"
                   },
                   "video": null,
-                  "questions": []
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "text": "Hücresel solunumda kullanılan temel besin maddeleriyle ilgili olarak; canlıların hayatta kalmak ve metabolik faaliyetlerini sürdürmek için enerji elde ettiği üç temel organik besin grubu aşağıdakilerin hangisinde tam olarak verilmiştir?",
+                      "options": [
+                        "Karbohidratlar, Yağlar, Proteinler",
+                        "Vitaminler, Mineraller, Su",
+                        "Glikoz, Nükleik asitler, ATP",
+                        "Karbohidratlar, Enzimler, Mineraller"
+                      ],
+                      "answer": 0,
+                      "explanation": "Temel besin grupları; canlıların enerji elde etmek amacıyla hücresel solunumda kullandığı karbohidratlar, yağlar ve proteinlerdir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q2",
+                      "text": "Alaska'dan Yeni Zelanda'ya kadar hiç mola vermeden yaklaşık 12.000 kilometre uçabilen Kıyı Çamur Çulluğu gibi göçmen kuşların uzun süreli uçuşlarında ihtiyaç duydukları yüksek enerjiyi sağlama yeteneklerinin temel biyolojik sebebi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Vücutlarında depolanan besin maddelerini hücresel solunumla yıkmaları",
+                        "Dış ortamdan sürekli su ve mineral almaları",
+                        "Havada uçarken doğrudan ATP emilimi yapabilmeleri",
+                        "Solunum tepkimelerinde yalnızca protein parçalamaları"
+                      ],
+                      "answer": 0,
+                      "explanation": "Besin depolama ve solunum; canlıların uzun süre beslenemeden yüksek enerji gerektiren uzun yolculukları hücresel solunumla depoladıkları besinleri yıkarak başarmasını sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q3",
+                      "text": "İmparator penguenlerin çok soğuk ve fırtınalı Antarktika koşullarında yaklaşık dört ay boyunca hiç beslenmeden kuluçkaya yatabilmeleri ve yumurta nöbeti tutabilmeleri aşağıdakilerden hangisiyle açıklanır?",
+                      "options": [
+                        "Kuluçka süresince metabolizmalarının tamamen durmasıyla",
+                        "Vücutlarındaki depolanmış organik besinleri solunum tepkimelerinde ATP'ye dönüştürmeleriyle",
+                        "Çevredeki buzları sindirerek protein sentezlemeleriyle",
+                        "Yumurtalardan doğrudan besin transferi yapmalarıyla"
+                      ],
+                      "answer": 1,
+                      "explanation": "Hücresel enerji üretimi; uzun süreli açlık dönemlerinde depolanan organik besinlerin oksijenli solunumla parçalanarak ATP üretilmesini sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q4",
+                      "text": "Anne balinaların yavrularını beslerken kendilerinin binlerce kilometre boyunca hiç beslenmeden soğuk sularda yüzebilmesi, canlıların enerji metabolizması hakkında aşağıdakilerden hangisini kanıtlar?",
+                      "options": [
+                        "Tüm canlıların yalnızca su tüketerek enerji üretebildiğini",
+                        "Balinaların solunum tepkimelerinde sadece glikoz kullandığını",
+                        "Hücresel solunumun yalnızca besin alındığı anlarda gerçekleştiğini",
+                        "Depo edilen besin gruplarının hücresel solunumda enerji kaynağı olarak kullanılabildiğini"
+                      ],
+                      "answer": 3,
+                      "explanation": "Depo besin kullanımı; uzun süreli açlık durumlarında canlıların bünyelerindeki besin yapı taşlarını solunum tepkimelerine sokarak enerji ürettiklerini gösterir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q5",
+                      "text": "Sabah kahvaltısında portakal suyu içen bir birey, portakal suyunun içeriğinde bulunan şekerleri (karbohidratları) hücresel solunumda kullanmak üzere hücresine almıştır. Karbohidratların ana yapı taşı olan glikoz, hücresel solunuma hangi evreden dahil olur?",
+                      "options": [
+                        "Asetil-CoA oluşum evresinden",
+                        "Krebs döngüsünden",
+                        "Glikoliz evresinden",
+                        "Elektron Taşıma Sistemi (ETS) basamağından"
+                      ],
+                      "answer": 2,
+                      "explanation": "Glikoliz evresi; karbohidratların yapı taşı olan glikozun hücresel solunum tepkimelerine katıldığı ilk basamaktır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q6",
+                      "text": "Glikoz molekülünün hücresel solunum tepkimelerine girerek izlediği yıkım sırası aşağıdakilerin hangisinde doğru verilmiştir?",
+                      "options": [
+                        "Krebs Döngüsü -> Glikoliz -> Asetil-CoA -> Piruvat -> ETS",
+                        "Asetil-CoA -> Glikoliz -> Piruvat -> ETS -> Krebs Döngüsü",
+                        "Glikoliz -> Piruvat -> Asetil-CoA -> Krebs Döngüsü -> ETS",
+                        "Piruvat -> Glikoliz -> Krebs Döngüsü -> Asetil-CoA -> ETS"
+                      ],
+                      "answer": 2,
+                      "explanation": "Glikoz yıkım sırası; glikozun önce glikolizle piruvata parçalanması, ardından Asetil-CoA'ya dönüşüp Krebs ve ETS evrelerinden geçmesi şeklindedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q7",
+                      "text": "Farklı besin gruplarının (karbohidrat, yağ, protein) hücresel solunum tepkimelerine farklı basamaklardan katılmasının temel sebebi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Besinlerin hücreye giriş yöntemlerinin farklı olması",
+                        "İçerdikleri vitamin ve mineral miktarlarının değişkenliği",
+                        "Hücre organellerinin besin seçiciliği",
+                        "Yapılarındaki organik bileşiklerin karbon iskeletleri ve kimyasal yapılarındaki farklılıklar"
+                      ],
+                      "answer": 3,
+                      "explanation": "Karbon iskelet farkı; besin monomerlerinin karbon sayıları ve kimyasal yapılarındaki farklılıklar nedeniyle solunumun farklı evrelerinden tepkimeye girmesine yol açar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q8",
+                      "text": "Glikozun hücresel solunumda parçalanması sürecinde, glikoliz evresinin sonunda oluşan 3 karbonlu (3C) ara ürün aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Asetil-CoA",
+                        "Piruvat",
+                        "Amonyak (NH3)",
+                        "Yağ asidi"
+                      ],
+                      "answer": 1,
+                      "explanation": "Piruvat oluşumu; glikozun glikoliz evresinde parçalanması sonucu meydana gelen 3 karbonlu bir bileşiktir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q9",
+                      "text": "Glikoliz evresini tamamlayan piruvat molekülü, Krebs döngüsüne girmeden hemen önce kaç karbonlu hangi ara bileşiğe dönüştürülür?",
+                      "options": [
+                        "2 Karbonlu Asetil-CoA",
+                        "3 Karbonlu Gliserol",
+                        "4 Karbonlu Amino asit",
+                        "6 Karbonlu Glikoz"
+                      ],
+                      "answer": 0,
+                      "explanation": "Asetil-CoA dönüşümü; piruvatın Krebs döngüsüne katılmadan önce dönüştüğü 2 karbonlu (2C) ara moleküldür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q10",
+                      "text": "Bir öğrenci besin gruplarının içeriklerini incelerken portakal suyu, yumurta ve tereyağının sırasıyla hangi temel organik besin gruplarını ağırlıklı olarak içerdiğini tespit etmiştir?",
+                      "options": [
+                        "Protein - Yağ - Karbohidrat",
+                        "Yağ - Karbohidrat - Protein",
+                        "Karbohidrat - Yağ - Protein",
+                        "Karbohidrat - Protein - Yağ"
+                      ],
+                      "answer": 3,
+                      "explanation": "Besin içerikleri; portakal suyunda karbohidrat, yumurtada protein ve tereyağında yağ baskındır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q11",
+                      "text": "Yağların hücresel solunumda kullanılabilmesi için öncelikle sindirilerek yapı taşlarına ayrılması gerekir. Yağların sindirimi sonucunda açığa çıkan monomerler aşağıdakilerin hangisinde birlikte verilmiştir?",
+                      "options": [
+                        "Glikoz ve Amino asit",
+                        "Piruvat ve Asetil-CoA",
+                        "Gliserol ve Yağ asitleri",
+                        "Amonyak ve Gliserol"
+                      ],
+                      "answer": 2,
+                      "explanation": "Yağ monomerleri; yağların sindirilmesiyle elde edilen gliserol ve yağ asitleridir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q12",
+                      "text": "Yağların sindirim ürünü olan 3 karbonlu (3C) gliserol molekülü, hücresel solunum tepkimelerine hangi basamaktan dahil olur?",
+                      "options": [
+                        "Doğrudan Krebs döngüsünden",
+                        "Yalnızca ETS evresinden",
+                        "Glikolizin ara basamaklarından",
+                        "Asetil-CoA evresinden"
+                      ],
+                      "answer": 2,
+                      "explanation": "Gliserolün solunuma katılımı; 3 karbonlu bir yapıya sahip olduğu için glikolizin ara basamaklarından solunuma girmesi şeklinde gerçekleşir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q13",
+                      "text": "Yağların yapısında bulunan yağ asitleri, hücresel solunuma dahil edilmeden önce hangi ara bileşiğe dönüştürülerek solunum tepkimelerine katılır?",
+                      "options": [
+                        "Glikoz",
+                        "Piruvat",
+                        "Asetil-CoA",
+                        "Amonyak"
+                      ],
+                      "answer": 2,
+                      "explanation": "Yağ asitlerinin katılımı; yağ asitlerinin 2 karbonlu Asetil-CoA bileşiğine dönüştürülüp Krebs döngüsüne girmesiyle gerçekleşir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q14",
+                      "text": "Hücresel solunum tepkimelerinde 3 karbonlu gliserol ile yağ asitlerinin solunuma katıldığı noktalar kıyaslandığında aşağıdakilerden hangisi söylenebilir?",
+                      "options": [
+                        "Her ikisi de aynı basamaktan, yani Krebs döngüsünden katılır.",
+                        "Gliserol glikolizden katılırken, yağ asitleri Asetil-CoA'ya dönüşerek katılır.",
+                        "Gliserol Asetil-CoA'dan girerken, yağ asitleri glikolizden girer.",
+                        "Gliserol ve yağ asitleri yalnızca ETS evresinden katılır."
+                      ],
+                      "answer": 1,
+                      "explanation": "Yağ monomerlerinin farkı; gliserolün glikolizin ara basamaklarından, yağ asitlerinin ise Asetil-CoA üzerinden solunuma katılmasıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q15",
+                      "text": "Besinlerin oksijenli solunuma katılma yolları incelendiğinde; yağ asitleri Asetil-CoA bileşiğine dönüştükten hemen sonra solunumun hangi evresine girerek yıkılmaya devam eder?",
+                      "options": [
+                        "Glikoliz evresi",
+                        "Krebs döngüsü",
+                        "Piruvat evresi",
+                        "Deaminasyon evresi"
+                      ],
+                      "answer": 1,
+                      "explanation": "Krebs döngüsü katılımı; Asetil-CoA'ya dönüşen yağ asitlerinin solunumda izlediği bir sonraki evredir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q16",
+                      "text": "Karbohidratların ve yağların solunumda parçalanması süreçleri karşılaştırıldığında, hem glikoz hem de yağ asitlerinin ortak olarak geçtiği ara basamak aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Glikoliz evresi",
+                        "Yalnızca glikolizin ara basamakları",
+                        "Deaminasyon basamağı",
+                        "Asetil-CoA ve Krebs döngüsü"
+                      ],
+                      "answer": 3,
+                      "explanation": "Ortak solunum basamakları; glikozun parçalanma sürecinde oluşan piruvatın Asetil-CoA'ya dönüşmesi sebebiyle hem glikozun hem de yağ asitlerinin Asetil-CoA ve Krebs döngüsünden geçmesidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q17",
+                      "text": "Glikoz 6 karbonlu, gliserol 3 karbonlu ve Asetil-CoA 2 karbonlu bileşiklerdir. Bir besin monomerinin hücresel solunuma hangi evreden katılacağını belirleyen en önemli faktör nedir?",
+                      "options": [
+                        "Hücredeki su miktarı",
+                        "İçerdiği azot atomu sayısı",
+                        "Hücre zarından geçiş hızı",
+                        "Organik bileşiğin karbon sayısı ve kimyasal yapısı"
+                      ],
+                      "answer": 3,
+                      "explanation": "Karbon sayısı etkisi; besinlerin moleküler karbon sayılarına göre solunumun uygun basamaklarına dahil olmasını belirler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q18",
+                      "text": "Solunuma katılan besin monomerlerinden hangisinin yıkımı sırasında glikoliz tepkimeleri tamamen atlanarak doğrudan Asetil-CoA basamağından giriş yapılır?",
+                      "options": [
+                        "Glikoz",
+                        "Gliserol",
+                        "Yağ asitleri",
+                        "3 karbonlu amino asitler"
+                      ],
+                      "answer": 2,
+                      "explanation": "Yağ asidi solunum yolu; glikoliz safhasına uğramadan doğrudan 2C Asetil-CoA üzerinden solunuma dahil olur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q19",
+                      "text": "Aşağıdaki besin yapı taşlarından hangisi hücresel solunumun glikoliz evresinde yer alan tepkimelere katılarak enerji üretimine dahil olabilir?",
+                      "options": [
+                        "Yalnızca 4 karbonlu amino asitler",
+                        "Gliserol",
+                        "Yağ asitleri",
+                        "2 karbonlu amino asitler"
+                      ],
+                      "answer": 1,
+                      "explanation": "Glikolize katılan monomerler; karbohidrat yapı taşı glikoz ve yağların 3C yapılı gliserol bileşiğidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q20",
+                      "text": "Besin maddelerinin oksijenli solunuma giriş noktaları düşünüldüğünde, Asetil-CoA (2C) evresinden solunuma katılan besin türevi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Glikoz",
+                        "Gliserol",
+                        "Yağ asitleri",
+                        "4 karbonlu amino asitler"
+                      ],
+                      "answer": 2,
+                      "explanation": "Asetil-CoA girişi; yağ asitlerinin 2 karbonlu parçalara bölünerek solunuma dahil olduğu noktadır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q21",
+                      "text": "Proteinlerin hücresel solunumda enerji verici olarak kullanılabilmesi için öncelikle yapılarında bulunan azotlu grubun uzaklaştırılması gerekir. Bu kimyasal sürece ve açığa çıkan azotlu atık maddeye ne ad verilir?",
+                      "options": [
+                        "Oksidasyon - Karbondioksit",
+                        "Esterleşme - Su",
+                        "Deaminasyon - Amonyak (NH3)",
+                        "Glikoliz - Piruvat"
+                      ],
+                      "answer": 2,
+                      "explanation": "Deaminasyon ve Amonyak; amino asitlerin amino grubunun (\\\\(NH_3\\\\)) uzaklaştırılması işlemidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q22",
+                      "text": "Proteinlerin monomeri olan amino asitler solunum tepkimelerine katılmadan önce deaminasyon ile yapılarındaki amino grubu uzaklaştırılır. Bunun temel nedeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Hücredeki su miktarını artırmak",
+                        "Glikoliz evresini zorunlu kılmak",
+                        "Hücre zarının geçirgenliğini azaltmak",
+                        "Amino asitleri hidrokarbon iskeletine dönüştürerek solunum basamaklarına uygun hale getirmek"
+                      ],
+                      "answer": 3,
+                      "explanation": "Deaminasyonun amacı; amino asitlerin yapısındaki azotu uzaklaştırarak geriye kalan karbon iskeletinin solunum tepkimelerine katılmasını sağlamaktır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q23",
+                      "text": "Amino asitlerin hücresel solunuma katılımı diğer besin gruplarından farklı olarak karbon sayılarına göre değişiklik gösterir. Buna göre, 3 karbonlu (3C) amino asitler solunuma hangi basamaktan katılır?",
+                      "options": [
+                        "Asetil-CoA",
+                        "Krebs döngüsü",
+                        "ETS",
+                        "Piruvat"
+                      ],
+                      "answer": 3,
+                      "explanation": "3C Amino asit katılımı; 3 karbonlu yapıya sahip amino asitlerin piruvat basamağından solunuma dahil olmasıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q24",
+                      "text": "Amino asitlerin karbon sayılarına göre hücresel solunuma giriş noktaları incelendiğinde, 2 karbonlu (2C) amino asitler hangi moleküle dönüşerek solunuma katılır?",
+                      "options": [
+                        "Glikoz",
+                        "Piruvat",
+                        "Asetil-CoA",
+                        "Gliserol"
+                      ],
+                      "answer": 2,
+                      "explanation": "2C Amino asit katılımı; 2 karbonlu amino asitlerin Asetil-CoA basamağından hücresel solunuma girmesidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q25",
+                      "text": "Protein yıkımı sonucu oluşan 4 ve daha fazla karbonlu (4C+) amino asitlerin hücresel solunuma katıldığı evre aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Glikoliz evresi",
+                        "Krebs döngüsü",
+                        "Piruvat basamağı",
+                        "Asetil-CoA basamağı"
+                      ],
+                      "answer": 1,
+                      "explanation": "4C+ Amino asit katılımı; 4 veya daha fazla karbon taşıyan amino asitlerin doğrudan Krebs döngüsünden solunuma katılmasıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q26",
+                      "text": "Hücrede karbohidrat, yağ ve proteinlerin oksijenli solunumla yıkılması sonucunda bazı ortak ürünler oluşurken, proteinlere özgü farklı bir atık madde meydana gelir. Sadece protein yıkımında ortaya çıkan bu ek atık madde hangisidir?",
+                      "options": [
+                        "Karbondioksit (CO2)",
+                        "Amonyak (NH3)",
+                        "Su (H2O)",
+                        "Isı"
+                      ],
+                      "answer": 1,
+                      "explanation": "Azotlu atık farkı; yapısında azot (N) bulunan tek enerji verici grup proteinler olduğu için yıkımlarında amonyak (\\\\(NH_3\\\\)) oluşur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q27",
+                      "text": "Bir hücrede solunum tepkimeleri sırasında ortama Karbondioksit (CO2), Su (H2O), ATP ve Isı ile birlikte Amonyak (NH3) veriliyorsa, bu hücrede hangi besin grubu solunumda enerji kaynağı olarak kullanılmaktadır?",
+                      "options": [
+                        "Yağlar",
+                        "Karbohidratlar",
+                        "Nişasta",
+                        "Proteinler"
+                      ],
+                      "answer": 3,
+                      "explanation": "Protein solunumu ürünü; ortama \\\\(NH_3\\\\) salınması kullanılan besinin protein (amino asit) olduğunu gösterir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q28",
+                      "text": "Amino asitlerin hücresel solunuma katılım noktaları ile karbon sayıları eşleştirmelerinden hangisi DOĞRUDUR?",
+                      "options": [
+                        "2 Karbonlu -> Piruvat",
+                        "3 Karbonlu -> Asetil-CoA",
+                        "3 Karbonlu -> Krebs Döngüsü",
+                        "4 ve daha fazla Karbonlu -> Krebs Döngüsü"
+                      ],
+                      "answer": 3,
+                      "explanation": "Amino asit katılım eşleşmesi; 4C ve daha fazla karbonlu amino asitlerin Krebs döngüsünden solunuma girmesidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q29",
+                      "text": "Hücresel solunum tepkimelerine piruvat basamağından katılan monomerler aşağıdakilerin hangisinde birlikte verilmiştir?",
+                      "options": [
+                        "Glikozdan oluşan piruvat ve 3 karbonlu amino asitler",
+                        "Yağ asitleri ve 2 karbonlu amino asitler",
+                        "Gliserol ve 4 karbonlu amino asitler",
+                        "Yalnızca yağ asitleri"
+                      ],
+                      "answer": 0,
+                      "explanation": "Piruvattan katılanlar; glikoz yıkımı sonucu oluşan piruvat ile 3 karbonlu amino asitlerdir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q30",
+                      "text": "Proteinlerin solunumda kullanımı sırasında gerçekleşen deaminasyon reaksiyonu sonucu açığa çıkan amonyak (NH3) ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+                      "options": [
+                        "Amino asitlerin yapısındaki azotlu grubun uzaklaştırılmasıyla oluşur.",
+                        "Karbohidrat yıkımında da bol miktarda açığa çıkar.",
+                        "Solunumun Krebs evresinde ATP sentezlemek için kullanılır.",
+                        "Gliserol molekülünün parçalanmasıyla üretilir."
+                      ],
+                      "answer": 0,
+                      "explanation": "Amonyak kaynağı; amino asitlerin deaminasyon tepkimesiyle yapısındaki amino grubunun çıkarılması sonucu oluşur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q31",
+                      "text": "Karbohidrat, yağ ve proteinlerin hücresel solunum tepkimelerinde enerji kaynağı olarak kullanılması sonucunda açığa çıkan ORTAK ürünler aşağıdakilerin hangisinde tam olarak verilmiştir?",
+                      "options": [
+                        "Yalnızca ATP ve Isı",
+                        "Amonyak, Karbondioksit ve ATP",
+                        "Gliserol, Piruvat ve Su",
+                        "Karbondioksit, Su, ATP ve Isı"
+                      ],
+                      "answer": 3,
+                      "explanation": "Ortak solunum ürünleri; tüm besin gruplarının oksijenli solunumla parçalanması sonucu oluşan \\\\(CO_2\\\\), \\\\(H_2O\\\\), ATP ve ısıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q32",
+                      "text": "Oksijenli solunum tepkimelerinde karbohidrat, yağ ve protein monomerlerinin tümünün en son ulaştığı ve hidrojenlerin oksijenle birleşerek su oluşturduğu ortak evre aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Glikoliz",
+                        "Krebs Döngüsü",
+                        "Elektron Taşıma Sistemi (ETS)",
+                        "Deaminasyon"
+                      ],
+                      "answer": 2,
+                      "explanation": "Ortak ETS evresi; tüm besin monomerlerinden elde edilen elektronların aktarıldığı ve ATP ile \\\\(H_2O\\\\)'nun açığa çıktığı son evredir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q33",
+                      "text": "Aşağıdaki besin monomerlerinden hangisi hücresel solunuma girerken Asetil-CoA (2C) basamağını kullanabilir?",
+                      "options": [
+                        "Yağ asitleri ve 2 karbonlu amino asitler",
+                        "Gliserol ve glikoz",
+                        "4 karbonlu amino asitler ve gliserol",
+                        "Yalnızca 3 karbonlu amino asitler"
+                      ],
+                      "answer": 0,
+                      "explanation": "Asetil-CoA ortak monomerleri; hem yağ asitleri hem de 2 karbonlu amino asitler solunuma Asetil-CoA basamağından dahil olur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q34",
+                      "text": "Besinlerin solunuma katılım noktaları değerlendirildiğinde; hem karbohidratların hem proteinlerin hem de yağların yıkım ürünlerinin doğrudan katılabildiği ortak döngüsel evre hangisidir?",
+                      "options": [
+                        "Krebs döngüsü",
+                        "Glikoliz evresi",
+                        "Deaminasyon evresi",
+                        "Piruvat evresi"
+                      ],
+                      "answer": 0,
+                      "explanation": "Krebs döngüsü ortaklığı; farklı besin monomerlerinin (Asetil-CoA veya 4C+ amino asitler şeklinde) katılabildiği ortak döngüsel evredir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q35",
+                      "text": "Tüm besin gruplarının oksijenli solunumla yıkılması sürecinde aşağıdakilerden hangisi KESİNLİKLE gerçekleşmek zorunda olan ortak bir durumdur?",
+                      "options": [
+                        "Hücresel kullanım için ATP ve ısı üretilmesi",
+                        "Amonyak (NH3) açığa çıkması",
+                        "Glikoliz evresinden tepkimeye başlanması",
+                        "Deaminasyon tepkimesinin gerçekleşmesi"
+                      ],
+                      "answer": 0,
+                      "explanation": "Ortak amaç ve sonuç; hangi besin kullanılırsa kullanılsın solunumun temel amacının ATP ve ısı üretmek olmasıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q36",
+                      "text": "Bir biyoloji öğretmeni tahtaya 'Tüm besin monomerleri hücresel solunuma glikoliz evresinden katılır' ifadesini yazmıştır. Bu ifadenin YANLIŞ olduğunu kanıtlamak isteyen bir öğrenci hangi örneği vermelidir?",
+                      "options": [
+                        "Glikozun glikolizle piruvata dönüşmesini",
+                        "Yağ asitlerinin Asetil-CoA'dan solunuma dahil olmasını",
+                        "Glikoz parçalanırken ATP harcanmasını",
+                        "Gliserolün glikolizin ara basamağından girmesini"
+                      ],
+                      "answer": 1,
+                      "explanation": "Glikoliz dışı katılım; yağ asitlerinin glikoliz evresine uğramadan Asetil-CoA üzerinden solunuma katılması bu ifadenin yanlışlığını kanıtlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q37",
+                      "text": "Glikolizin ara basamaklarından solunuma katılan 3 karbonlu gliserol ile ilgili olarak aşağıdakilerden hangisi YANLIŞTIR?",
+                      "options": [
+                        "Yağların sindirimi sonucu oluşur.",
+                        "Parçalanması sonucunda amonyak (NH3) açığa çıkar.",
+                        "Karbon sayısı 3 olduğu için glikoliz evresine dahil olur.",
+                        "Yıkımı sonucunda CO2, H2O ve ATP üretilir."
+                      ],
+                      "answer": 1,
+                      "explanation": "Gliserol özellikleri; yapısında azot bulunmadığı için parçalandığında amonyak (\\\\(NH_3\\\\)) oluşmaz.",
+                      "year": null
+                    },
+                    {
+                      "id": "q38",
+                      "text": "Amino asitlerin 4 ve daha fazla karbonlu olan türevleri ile ilgili aşağıdakilerden hangisi doğrudur?",
+                      "options": [
+                        "Solunuma piruvat basamağından katılırlar.",
+                        "Solunuma doğrudan Krebs döngüsünden katılırlar.",
+                        "Yapılarında amino grubu bulundurmazlar.",
+                        "Glikoliz evresini tamamlayarak Asetil-CoA olurlar."
+                      ],
+                      "answer": 1,
+                      "explanation": "4C+ amino asit yolu; bu amino asitlerin karbon sayılarına uygun olarak doğrudan Krebs döngüsüne girmesidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q39",
+                      "text": "Karbohidrat, yağ ve proteinlerin enerji elde etme süreçleriyle ilgili olarak yapılan aşağıdaki karşılaştırmalardan hangisi DOĞRUDUR?",
+                      "options": [
+                        "Protein parçalanmasında amonyak oluşurken, karbohidrat ve yağ parçalanmasında oluşmaz.",
+                        "Yağ asitleri glikoliz evresinden girerken, gliserol Krebs döngüsünden girer.",
+                        "Bütün amino asit çeşitleri solunuma aynı basamaktan katılır.",
+                        "Glikoz ve yağ asitlerinin solunuma katıldığı ilk evre aynıdır."
+                      ],
+                      "answer": 0,
+                      "explanation": "Besin karşılaştırması; yapısında azot olan proteinlerin yıkımda amonyak oluşurken karbohidrat ve yağlarda oluşmaması doğru kıyaslamadır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q40",
+                      "text": "Farklı besin gruplarının solunuma katılma yolları haritası incelendiğinde; 3C Piruvat, 2C Asetil-CoA ve Krebs Döngüsü basamaklarının HER ÜÇÜNDEN de katılım gösterebilen besin monomer grubu aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Amino asitler (Proteinler)",
+                        "Şekerler (Karbohidratlar)",
+                        "Yağ asitleri (Yağlar)",
+                        "Gliserol (Yağlar)"
+                      ],
+                      "answer": 0,
+                      "explanation": "Amino asitlerin esnek katılımı; karbon sayılarına bağlı olarak 3C piruvattan, 2C Asetil-CoA'dan veya Krebs döngüsünden girebilen monomer grubunun amino asitler olmasıdır.",
+                      "year": null
+                    }
+                  ]
                 },
                 {
                   "id": "ta7xg7i",
                   "title": "Fermantasyon",
                   "objective": "Günlük hareketlerimizden uzaydaki zorlu yolculuklara kadar tüm yaşamsal faaliyetlerimizi sürdürebilmek için kesintisiz bir enerjiye ihtiyaç duyarız . Vücudumuza aldığımız besinlerdeki kimyasal enerjinin hücrelerde işlenmesi ve yaşamın devamı için gerçekleşen tüm kimyasal tepkimeler metabolizmamızı oluşturur . Ders boyunca canlıların enerji elde etme yollarını, hücrelerimizdeki yapım ve yıkım süreçleri olan anabolizma ve katabolizmayı, ayrıca ATP molekülünün yaşamsal işlevlerini genel hatlarıyla ele alacağız . Bu dersin sonunda, farklı besin gruplarının sağladığı enerji çeşitlerini ve sağlıklı bir yaşam için vücudumuzdaki enerji dengesini nasıl kurman gerektiğini öğreneceksin.",
+                  "summary": {
+                    "type": "html",
+                    "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/Biyoloji3_9.webp\">"
+                  },
+                  "video": null,
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "text": "Hücrelerde enerjinin elde edilme yollarından biri olan fermantasyon; glikoliz sonucu oluşan piruvatın etil alkol veya laktik asit gibi ürünlere dönüştürüldüğü metabolik bir süreçtir. Buna göre fermantasyon tepkimelerinin gerçekleştiği hücresel kısım ve bu süreçte görev almayan yapı aşağıdakilerin hangisinde doğru verilmiştir?",
+                      "options": [
+                        "Sitoplazma – ETS (Elektron Taşıma Sistemi)",
+                        "Mitokondri matris – Glikoliz enzimleri",
+                        "Kloroplast stroma – NAD+ koenzimi",
+                        "Çekirdek sıvısı – ATP sentaz"
+                      ],
+                      "answer": 0,
+                      "explanation": "Fermantasyon, hücresel solunumdan farklı olarak ETS ve oksijen kullanılmadan tamamen hücrenin sitoplazma sıvısında gerçekleşir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q2",
+                      "text": "Canlı hücrelerde gerçekleşen fermantasyon reaksiyonlarında glikoliz evresinden sonra organik son ürünler elde edilmektedir. Fermantasyon tepkimelerinde glikoz parçalanırken hücresel organel ve zar sistemlerinin rolü ile ilgili aşağıdakilerden hangisi doğrudur?",
+                      "options": [
+                        "Tepkimeler mitokondri kristasında tamamlanır.",
+                        "Oksijen tüketimi yüksek oranda gerçekleşir.",
+                        "Tepkimelerin tamamı sitoplazmada organellerden bağımsız yürütülür.",
+                        "Elektron taşıma sistemi (ETS) hidrojenleri zarlar arası bölgeye pompalar."
+                      ],
+                      "answer": 2,
+                      "explanation": "Hücresel lokasyon: Fermantasyon reaksiyonlarının hem glikoliz hem de son ürün evreleri prokaryot ve ökaryotlarda sitoplazma içerisinde gerçekleşir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q3",
+                      "text": "Bir araştırmacı, fermantasyon yapan mikroorganizmaları incelediğinde glikoliz sonrasında ATP sentezi yapılmadığını tespit etmiştir. Buna rağmen hücrenin glikolizden sonraki son ürün evresini gerçekleştirmesinin temel biyolojik amacı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Hücre dışına oksijen gazı salgılamak",
+                        "NADH moleküllerini yükseltgeyerek NAD+ koenzimini yeniden oluşturmak",
+                        "Glikozu doğrudan mitokondriye taşımak",
+                        "Hücre içi pH değerini aniden yükseltmek"
+                      ],
+                      "answer": 1,
+                      "explanation": "NAD+ rejenerasyonu: Glikolizden sonra ek ATP üretilmemesine rağmen son ürün evresinin gerçekleşme nedeni, NADH'deki hidrojenleri aktararak NAD+ koenzimini serbest bırakmak ve glikolizin devamlılığını sağlamaktır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q4",
+                      "text": "Glikoliz reaksiyonları sonucunda oluşan 3 karbonlu piruvat molekülü, hücresel ortamın ve enzimatik yapının özelliklerine göre farklı ürünlere dönüştürülür. Aşağıdaki moleküllerden hangisi fermantasyon tepkimeleri sonucunda oluşabilecek ürünlerden biri değildir?",
+                      "options": [
+                        "Etil alkol",
+                        "Laktik asit",
+                        "Karbondioksit",
+                        "Sitrik asit"
+                      ],
+                      "answer": 3,
+                      "explanation": "Fermantasyon ürünleri: Fermantasyon sonucunda canlı türüne bağlı olarak etil alkol, laktik asit ve CO2 oluşabilir; sitrik asit ise oksijenli solunumun Krebs döngüsüne aittir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q5",
+                      "text": "Fermantasyon sürecinde organik besin maddelerinin yıkımı tamamen gerçekleşmediği için hücresel enerji verimi oksijenli solunuma göre oldukça düşüktür. Glikoz molekülünün fermantasyonunda ATP sentezinin gerçekleştiği tek evre aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Glikoliz evresi",
+                        "Son ürün evresi",
+                        "Asetaldehit indirgenme evresi",
+                        "ETS evresi"
+                      ],
+                      "answer": 0,
+                      "explanation": "ATP sentez evresi: Fermantasyon boyunca net ATP kazanımı sadece glikoliz evresi içinde substrat düzeyinde fosforilasyon ile sağlanır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q6",
+                      "text": "Etil alkol fermantasyonu gerçekleştiren bir maya hücresinde glikoliz sonucu oluşan piruvat, son ürün evresine aktarılır. Bu evrede gerçekleşen ilk kimyasal değişim aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Piruvata bir molekül ATP katılması",
+                        "NADH'nin doğrudan piruvata hidrojen aktarması",
+                        "Piruvattan su molekülünün çıkarılması",
+                        "Piruvattan karbondioksit çıkışıyla 2 karbonlu asetaldehit oluşması"
+                      ],
+                      "answer": 3,
+                      "explanation": "Asetaldehit oluşumu: Etil alkol fermantasyonunun son ürün evresinde 3C'lu piruvattan bir molekül CO2 ayrılır ve 2C'lu asetaldehit bileşiği meydana gelir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q7",
+                      "text": "Etil alkol fermantasyonu sırasında piruvattan CO2 ayrılmasıyla oluşan 2 karbonlu asetaldehit molekülü, NADH molekülünden hidrojen alarak etil alkole dönüşür. Bu tepkimede asetaldehitin uğradığı kimyasal değişim türü aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Oksitlenme (Yükseltgenme)",
+                        "İndirgenme (Redüksiyon)",
+                        "Hidroliz",
+                        "Fosforilasyon"
+                      ],
+                      "answer": 1,
+                      "explanation": "İndirgenme: Asetaldehit molekülü NADH'den hidrojen alarak (elektron alarak) etil alkole indirgenir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q8",
+                      "text": "Bir fırıncı hamurun mayalanması için ılık su, un ve maya mantarlarını karıştırarak üzerini kapatmıştır. Bir süre sonra hamurun hacminin arttığı ve kabardığı gözlenmiştir. Hamurun kabarmasını sağlayan temel madde aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Oksijen gazı",
+                        "Laktik asit kristalleri",
+                        "Karbondioksit (CO2) gazı",
+                        "Glikojen tanecikleri"
+                      ],
+                      "answer": 2,
+                      "explanation": "Hamurun kabarması: Maya mantarlarının gerçekleştirdiği etil alkol fermantasyonu sırasında açığa çıkan karbondioksit (CO2) gazı hamur içinde kabarcıklar oluşturarak kabarmayı sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q9",
+                      "text": "Etil alkol fermantasyonunun genel denklemi göz önüne alındığında, 1 molekül glikozun tepkimeye girmesiyle net kaç molekül ATP ve kaç molekül CO2 açığa çıkar?",
+                      "options": [
+                        "2 ATP – 2 CO2",
+                        "4 ATP – 4 CO2",
+                        "32 ATP – 6 CO2",
+                        "2 ATP – 0 CO2"
+                      ],
+                      "answer": 0,
+                      "explanation": "Denklem oranları: 1 molekül glikozun etil alkol fermantasyonu ile yıkımı sonucu net 2 ATP ve 2 CO2 molekülü oluşur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q10",
+                      "text": "Aşağıdaki canlı türlerinden hangisi doğal yaşam döngüsünde etil alkol fermantasyonu gerçekleştirme yeteneğine sahiptir?",
+                      "options": [
+                        "Memelilerin olgun alyuvar hücreleri",
+                        "İnsan çizgili kas hücreleri",
+                        "Laktik asit bakterileri",
+                        "Ekmek mayası (Saccharomyces cerevisiae) ve bazı bitki tohumları"
+                      ],
+                      "answer": 3,
+                      "explanation": "Etil alkol canlıları: Maya mantarları (ekmek mayası), bazı bakteriler ve çimlenen bazı bitki tohumları etil alkol fermantasyonu yapar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q11",
+                      "text": "Laktik asit fermantasyonu, glikoliz sonucu oluşan piruvatın doğrudan laktik aside dönüştürüldüğü bir süreçtir. Laktik asit fermantasyonunu etil alkol fermantasyonundan ayıran en belirgin fark aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Glikoliz evresinin gerçekleşmesi",
+                        "Son ürün evresinde karbondioksit (CO2) çıkışının olmaması",
+                        "Substrat düzeyinde fosforilasyon ile ATP üretilmesi",
+                        "NADH molekülünün yükseltgenmesi"
+                      ],
+                      "answer": 1,
+                      "explanation": "CO2 farkı: Etil alkol fermantasyonunda CO2 gazı açığa çıkarken, laktik asit fermantasyonunda karbondioksit çıkışı gerçekleşmez.",
+                      "year": null
+                    },
+                    {
+                      "id": "q12",
+                      "text": "Çizgili kas hücrelerinde gerçekleşen laktik asit fermantasyonunda piruvat molekülü doğrudan NADH'deki hidrojenleri alarak laktik aside dönüşür. Bu dönüşüm sırasında ara ürün olarak asetaldehit oluşmamasının nedeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Glikozun 6 karbonlu kalması",
+                        "Hücrede hiç enzim bulunmaması",
+                        "Piruvattan karbondioksit (CO2) ayrılmaması",
+                        "Kas hücrelerinin mitokondrisinin olmaması"
+                      ],
+                      "answer": 2,
+                      "explanation": "Ara ürün durumu: Laktik asit fermantasyonunda piruvattan CO2 ayrılması gerçekleşmediği için 3 karbonlu yapısını koruyarak doğrudan laktik aside dönüşür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q13",
+                      "text": "Yoğun egzersiz yapan bir sporcunun çizgili kas hücrelerinde oksijen yetersizliği meydana geldiğinde ATP ihtiyacını karşılamak için hangi süreç devreye girer?",
+                      "options": [
+                        "Laktik asit fermantasyonu",
+                        "Etil alkol fermantasyonu",
+                        "Kemosentez",
+                        "Fotosentez"
+                      ],
+                      "answer": 0,
+                      "explanation": "Kas fermantasyonu: Yoğun kas aktivitesinde kandan alınan oksijen yetersiz kaldığında çizgili kas hücreleri ek ATP sağlamak için laktik asit fermantasyonu yapar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q14",
+                      "text": "İnsan vücudunda yer alan olgun alyuvar hücreleri olgunlaşma sürecinde çekirdeklerini ve mitokondri gibi organellerini kaybeder. Bu durumun doğal bir sonucu olarak olgun alyuvar hücreleri hücresel ATP ihtiyacını hangi yolla karşılar?",
+                      "options": [
+                        "Oksijenli solunum",
+                        "Laktik asit fermantasyonu",
+                        "Etil alkol fermantasyonu",
+                        "Oksijensiz solunum (ETS ile)"
+                      ],
+                      "answer": 1,
+                      "explanation": "Alyuvar metabolizması: Mitokondrisi bulunmayan memeli olgun alyuvar hücreleri enerjilerini sadece laktik asit fermantasyonu ile elde ederler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q15",
+                      "text": "Endüstriyel gıda üretiminde mikroorganizmaların gerçekleştirdiği laktik asit fermantasyonundan geniş ölçüde yararlanılmaktadır. Aşağıdaki gıda ürünlerinden hangisinin üretiminde laktik asit fermantasyonu rol almaz?",
+                      "options": [
+                        "Yoğurt",
+                        "Peynir",
+                        "Turşu",
+                        "Kabarmış somun ekmek"
+                      ],
+                      "answer": 3,
+                      "explanation": "Gıda üretim alanı: Yoğurt, peynir ve turşu laktik asit fermantasyonuyla üretilirken, kabarmış somun ekmek etil alkol fermantasyonu (maya) ile üretilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q16",
+                      "text": "Şalgam suyu, Adana yöresiyle özdeşleşmiş coğrafi işaretli fermente bir içecektir. Şalgam suyunun geleneksel yapımında bulgur unu, ekşi maya, tuz, su, şalgam ve pancarın yanı sıra rengini ve lezzetini veren temel sebze aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kırmızı biber",
+                        "Domates",
+                        "Siyah havuç",
+                        "Kırmızı lahana"
+                      ],
+                      "answer": 2,
+                      "explanation": "Şalgam bileşenleri: Şalgam suyuna karakteristik mor-kırmızı rengini veren ana ham maddelerden biri siyah havuç bileşenidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q17",
+                      "text": "Mikroorganizmaların kontrollü olarak büyütülmesi ve enzimatik süreçlerle ham maddelerin işlenmesi sonucu elde edilen gıdalara fermente besinler denir. Aşağıdakilerden hangisi fermente süt ürünleri grubunda yer almaz?",
+                      "options": [
+                        "Tarhana",
+                        "Kefir",
+                        "Kımız",
+                        "Kurut (kurutulmuş yoğurt)"
+                      ],
+                      "answer": 0,
+                      "explanation": "Fermente ürün sınıfı: Kefir, kımız ve kurut süt ürünleriyken; tarhana tahıl ve sebze türevli fermente bir gıdadır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q18",
+                      "text": "Fermente gıdaların insan sağlığı üzerindeki en belirgin olumlu etkilerinden biri, sindirim sisteminde yararlı mikroorganizma popülasyonunu desteklemeleridir. Sağlıklı bağırsak mikroorganizma topluluğuna verilen genel isim aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Glikoliz kompleksi",
+                        "Asetaldehit havuzu",
+                        "Enzim kofaktörü",
+                        "Bağırsak mikrobiyotası"
+                      ],
+                      "answer": 3,
+                      "explanation": "Bağırsak mikrobiyotası: Bağırsakta yaşayan bakteri, maya ve diğer mikroorganizmaların oluşturduğu popülasyona bağırsak mikrobiyotası adı verilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q19",
+                      "text": "Probiyotik özellik taşıyan fermente besinlerin tüketilmesi, sindirim sistemi hastalıklarının semptomlarını hafifletmede yardımcı olur. Aşağıdaki rahatsızlıklardan hangisi fermente besinlerin olumlu etki gösterdiği bağırsak hastalıklarından biri değildir?",
+                      "options": [
+                        "Ülseratif kolit (bağırsak iltihabı)",
+                        "Tip-1 Diyabet",
+                        "Crohn (kronik bağırsak iltihabı)",
+                        "İrritabl bağırsak sendromu"
+                      ],
+                      "answer": 1,
+                      "explanation": "Sindirim hastalıkları: Fermente gıdalar ülseratif kolit, Crohn ve irritabl bağırsak sendromu gibi sindirim rahatsızlıklarına iyi gelir; Tip-1 diyabet ise otoimmün bir pankreas rahatsızlığıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q20",
+                      "text": "Spor yapmadan önce yapılan hafif ısınma hareketleri, kasların egzersize hazırlanmasını sağlar. Egzersiz öncesinde yapılan ısınma hareketlerinin laktik asit metabolizması açısından sağladığı temel fayda aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kaslardaki tüm glikozu anında tüketmek",
+                        "Kas hücrelerinde mitokondri oluşumunu engellemek",
+                        "Kaslara doku düzeyinde kan ve oksijen akışını artırarak laktik asit birikimini dengelemek ve kasın daha verimli çalışmasını sağlamak",
+                        "Kaslarda etil alkol üretimini başlatmak"
+                      ],
+                      "answer": 2,
+                      "explanation": "Isınma hareketleri: Isınma hareketleri kandan kaslara giden oksijen miktarını artırarak az miktarda üretilen laktik asit ile kasların çok daha verimli çalışmasına katkı sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q21",
+                      "text": "Fermantasyon süreciyle ilgili kontrollü bir deney tasarlayan öğrenciler, bir cam şişeye ılık su, şeker ve maya ekleyip şişenin ağzına balon takmışlardır. Bir süre sonra balonun şiştiği ve şişe tabanında kabarcıklar çıktığı gözlenmiştir. Şişedeki balonun şişmesini sağlayan olay ve gaz aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Laktik asit fermantasyonu – Oksijen gazı",
+                        "Etil alkol fermantasyonu – Karbondioksit (CO2) gazı",
+                        "Fotosentez – Su buharı",
+                        "Oksijenli solunum – Azot gazı"
+                      ],
+                      "answer": 1,
+                      "explanation": "Deney analizi: Maya mantarlarının glikozu parçalamasıyla gerçekleşen etil alkol fermantasyonu açığa karbondioksit (CO2) gazı çıkararak balonu şişirir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q22",
+                      "text": "Fermantasyon ve oksijenli solunum süreçleri karşılaştırıldığında, her iki hücresel metabolizma yolunda da ORTAK olarak gerçekleşen evre aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Glikoliz evresi",
+                        "Krebs döngüsü",
+                        "Elektron Taşıma Sistemi (ETS)",
+                        "Asetil-CoA oluşumu"
+                      ],
+                      "answer": 0,
+                      "explanation": "Ortak evre: Hem oksijenli solunumda hem de laktik asit ve etil alkol fermantasyonunda glikoliz evresi ortak olarak gerçekleşir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q23",
+                      "text": "Glikoliz evresinde 1 molekül glikozun (6C) 2 molekül piruvata (3C) yıkımı sırasında gerçekleşen olaylarla ilgili aşağıdakilerden hangisi yanlıştır?",
+                      "options": [
+                        "Glikozun aktifleştirilmesi için 2 ATP harcanır.",
+                        "Toplam 4 ATP üretilir (Net 2 ATP kazancı).",
+                        "2 NAD+ molekülü hidrojen alarak 2 NADH'ye indirgenir.",
+                        "Reaksiyon sırasında ortamdan karbondioksit (CO2) gazı ayrılır."
+                      ],
+                      "answer": 3,
+                      "explanation": "Glikoliz özellikleri: Glikoliz evresinde asla CO2 çıkışı gerçekleşmez; CO2 çıkışı etil alkol fermantasyonunun son ürün evresinde görülür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q24",
+                      "text": "Bir araştırmacı etil alkol fermantasyonu ile laktik asit fermantasyonunu karşılaştıran bir tablo hazırlamaktadır. Her iki fermantasyon çeşidi için de GEÇERLİ OLAN ortak özellik aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Son ürün olarak 2 karbonlu asetaldehit oluşması",
+                        "Reaksiyon sonucunda karbondioksit gazının açığa çıkması",
+                        "Elektron Taşıma Sisteminin (ETS) görev almaması",
+                        "Sadece omurgalı hayvanların kaslarında gerçekleşmesi"
+                      ],
+                      "answer": 2,
+                      "explanation": "ETS kullanımı: Hiçbir fermantasyon reaksiyonunda (etil alkol veya laktik asit) ETS (Elektron Taşıma Sistemi) görev almaz.",
+                      "year": null
+                    },
+                    {
+                      "id": "q25",
+                      "text": "Hücrelerde fermantasyon reaksiyonları yürütülürken glikoliz evresinde üretilen NADH moleküllerindeki hidrojenler son ürün evresinde organik bileşiklere aktarılır. Bu aktarımın hücre açısından hayati önemi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Serbest NAD+ koenzimlerini yenileyerek glikoliz tepkimelerinin kesintisiz devamını sağlamak",
+                        "Mitokondri zarında proton gradyanı oluşturmak",
+                        "Hücre dışına glikoz pompalamak",
+                        "Oksijen moleküllerini suya indirgemek"
+                      ],
+                      "answer": 0,
+                      "explanation": "NADH hidrojen aktarımı: Serbest NAD+ miktarının tükenmesini önlemek ve glikolizin devamlılığını sağlamak için NADH'deki hidrojenler son ürün evresinde aktarılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q26",
+                      "text": "Et ürünlerinden olan sucuk ve pastırma ile sebze fermente ürünü olan turşunun yapımında temel dönüştürücü etken aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Yüksek sıcaklıkta pişirme",
+                        "Mikroorganizmaların gerçekleştirdiği enzimatik fermantasyon reaksiyonları",
+                        "Yapay koruyucu kimyasalların doğrudan eklenmesi",
+                        "Dondurularak kurutma yöntemi"
+                      ],
+                      "answer": 1,
+                      "explanation": "Fermente gıda üretimi: Sucuk, pastırma ve turşu gibi ürünler mikroorganizmaların fermantasyon tepkimeleri sayesinde korunur ve lezzet kazanır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q27",
+                      "text": "Çizgili kaslarda yüksek tempolu egzersiz anında glikoliz hızı kandan sağlanan oksijen alma hızını aştığında, kas hücresinde aşağıdaki durumlardan hangisi gerçekleşir?",
+                      "options": [
+                        "Hücre derhal canlılığını yitirir.",
+                        "Oksijenli solunum tamamen durur ve sadece kemosentez yapılır.",
+                        "Hücre mitokondrilerini dışarı atar.",
+                        "Oksijenli solunuma devam edilirken eş zamanlı olarak laktik asit fermantasyonu ile ek ATP üretilir."
+                      ],
+                      "answer": 3,
+                      "explanation": "Eş zamanlı solunum: Yoğun kas aktivitesinde oksijenli solunum devam ederken yetmeyen enerji ihtiyacı laktik asit fermantasyonu ile desteklenir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q28",
+                      "text": "Etil alkol fermantasyonu sürecinde gerçekleşen sıralı olaylar düşünüldüğünde, piruvattan (3C) sonra oluşan ara ürün ve son ürün çifti aşağıdakilerin hangisinde doğru sırada verilmiştir?",
+                      "options": [
+                        "Laktik asit -> Glikoz",
+                        "Sitrat -> Oksaloasetat",
+                        "Asetaldehit -> Etil alkol",
+                        "Piruvat -> Glikojen"
+                      ],
+                      "answer": 2,
+                      "explanation": "Dönüşüm sırası: Etil alkol fermantasyonunda piruvattan önce asetaldehit (ara ürün), ardından bu molekülün indirgenmesiyle etil alkol (son ürün) oluşur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q29",
+                      "text": "Yoğurt üretimi sırasında süte katılan yoğurt mayasında bulunan laktik asit bakterileri süt şekerini (laktoz/glikoz) işleyerek laktik aside dönüştürür. Bu süreçte ortamda gerçekleşen fiziksel ve kimyasal değişimlerle ilgili aşağıdakilerden hangisi doğrudur?",
+                      "options": [
+                        "Ortamda laktik asit biriktiği için pH düşer ve süt proteini çökelerek yoğurda dönüşür.",
+                        "Yoğurt kabında yoğun CO2 gazı birikerek kap patlar.",
+                        "Süte dışarıdan büyük miktarda ATP salgılanır.",
+                        "Sütteki glikoz miktarı sürekli artar."
+                      ],
+                      "answer": 0,
+                      "explanation": "Laktik asit etkisi: Laktik asit üretimi ortamın pH değerini düşürür (asitliği artırır), bu da süt proteinlerinin pıhtılaşarak yoğurt kıvamı almasını sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q30",
+                      "text": "Fermantasyon tepkimelerinde glikoz molekülü başına elde edilen net ATP miktarı 2 ATP iken, oksijenli solunumda bu miktar çok daha yüksektir. Fermantasyonda enerji veriminin düşük olmasının temel nedeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Glikozun hücreye girememesi",
+                        "Enzimlerin substrata bağlanamaması",
+                        "Glikozun organik son ürünlere kadar parçalanıp yapısındaki bağ enerjisinin büyük kısmının organik ürünlerde kalması",
+                        "ATP sentaz enziminin ters yönde çalışması"
+                      ],
+                      "answer": 2,
+                      "explanation": "Enerji verim nedeni: Fermantasyonda glikoz inorganik maddelere kadar tamamen yıkılamaz; enerjinin büyük kısmı organik son ürünlerin (etil alkol veya laktik asit) kimyasal bağlarında kalır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q31",
+                      "text": "Bir biyoloji öğretmeni tahtaya etil alkol ve laktik asit fermantasyonunun özelliklerini içeren bir karşılaştırma tablosu çizmiştir. Tabloda 'Substrat Düzeyinde Fosforilasyon ile ATP Üretimi' satırı için her iki fermantasyon sütununa sırasıyla ne yazılmalıdır?",
+                      "options": [
+                        "Yoktur – Var",
+                        "Vardır – Vardır",
+                        "Yoktur – Yoktur",
+                        "Sadece mitokondride vardır – Yoktur"
+                      ],
+                      "answer": 1,
+                      "explanation": "SDF üretimi: Glikoliz evresi her iki fermantasyon türünde de ortak olduğundan, Substrat Düzeyinde Fosforilasyon ile ATP üretimi her ikisinde de vardır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q32",
+                      "text": "Fermantasyon sonucunda oluşan ürünlerin çeşitliliği canlı hücrelerde bulunan hangi temel yapısal farktan kaynaklanmaktadır?",
+                      "options": [
+                        "Hücredeki su miktarından",
+                        "Hücre zarının kalınlığından",
+                        "Kullanılan glikozun cinsinden",
+                        "Glikolizden sonraki basamaklarda görev yapan enzim çeşitlerinin farklı olmasından"
+                      ],
+                      "answer": 3,
+                      "explanation": "Enzim çeşitliliği: Fermantasyon son ürünlerinin farklı olması (etil alkol veya laktik asit), glikolizden sonra çalışan enzim çeşitlerinin canlı türüne göre değişmesinden kaynaklanır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q33",
+                      "text": "Probiyotik mikroorganizmalar içeren fermente gıdaların düzenli tüketilmesi insan vücudunda savunma mekanizmalarını da destekler. Bu durumun bağışıklık sistemi üzerindeki temel etkisi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Sağlıklı bağırsak mikrobiyotasını güçlendirerek bağışıklık sistemini desteklemek",
+                        "Alyuvar sayısını tamamen sıfırlamak",
+                        "Antikor üretimini engellemek",
+                        "Vücut sıcaklığını sürekli düşürmek"
+                      ],
+                      "answer": 0,
+                      "explanation": "Bağışıklık etkisi: Probiyotikler bağırsak mikrobiyotasını dengede tutarak sindirim sağlığını iyileştirir ve bağışıklık sisteminin güçlenmesine katkı sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q34",
+                      "text": "Etil alkol fermantasyonu gerçekleşen kapalı bir kapta, tepkime sürecinde aşağıdakilerden hangisinin miktarında artış olması beklenmez?",
+                      "options": [
+                        "Etil alkol miktarı",
+                        "Karbondioksit (CO2) miktarı",
+                        "Serbest Glikoz miktarı",
+                        "Ortam sıcaklığı (Isı)"
+                      ],
+                      "answer": 2,
+                      "explanation": "Tepkime değişimi: Fermantasyon sırasında glikoz tüketildiği için ortamdaki serbest glikoz miktarı azalır, artması beklenmez.",
+                      "year": null
+                    },
+                    {
+                      "id": "q35",
+                      "text": "Laktik asit fermantasyonu gerçekleştiren omurgalı çizgili kas hücresi ile laktik asit bakterisi karşılaştırıldığında aşağıdakilerden hangisi her ikisi için de ORTAK bir özelliktir?",
+                      "options": [
+                        "Çekirdek zarına sahip olma",
+                        "Glikoliz ve son ürün evresini sitoplazmada gerçekleştirme",
+                        "Oksijen varlığında etil alkol üretme",
+                        "Mitokondri organelinde ATP sentezleme"
+                      ],
+                      "answer": 1,
+                      "explanation": "Sitoplazik reaksiyon: Bakteri (prokaryot) ve çizgili kas hücresinde (ökaryot) laktik asit fermantasyonunun tüm basamakları sitoplazma içinde gerçekleşir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q36",
+                      "text": "Aşağıdaki ifadelerden hangisi fermantasyon reaksiyonlarında görev alan NAD+ / NADH moleküllerinin fonksiyonunu doğru bir şekilde açıklar?",
+                      "options": [
+                        "NAD+, glikolizde hidrojen alarak indirgenir ve enerjiyi doğrudan ATP'ye çevirir.",
+                        "NADH, son ürün evresinde karbondioksit bağlayarak glikozu yeniden sentezler.",
+                        "NAD+, mitokondriye girerek oksijenle tepkimeye girer.",
+                        "Glikolizde hidrojen alıp NADH'ye dönüşen koenzim, son ürün evresinde hidrojenini vererek (NAD+'ya yükseltgenerek) glikolizin devamlılığını sağlar."
+                      ],
+                      "answer": 3,
+                      "explanation": "NAD+/NADH döngüsü: NAD+ glikolizde hidrojen alıp indirgenir, son ürün evresinde hidrojenini aktarıp yükseltgenerek glikoliz tepkimelerinin sürmesini sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q37",
+                      "text": "Boza, geleneksel fermente Türk içeceklerinden biridir. Tahılların fermantasyonu ile elde edilen bozanın üretimi sırasında mikroorganizmaların gerçekleştirdiği temel biyolojik olay aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Protein sentezi",
+                        "Enzimatik fermantasyon reaksiyonları",
+                        "Fotosentetik karbon tutulumu",
+                        "Yağ asidi oksidasyonu"
+                      ],
+                      "answer": 1,
+                      "explanation": "Boza üretimi: Boza; darı, mısır veya buğday gibi tahılların mikroorganizma fermantasyonu ile işlenmesi sonucu elde edilen geleneksel bir besindir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q38",
+                      "text": "Fermantasyon sırasında 1 molekül glikoz harcandığında oluşan toplam ATP (brüt) ile hücresel net ATP kazancı aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+                      "options": [
+                        "Brüt 2 ATP – Net 4 ATP",
+                        "Brüt 32 ATP – Net 2 ATP",
+                        "Brüt 4 ATP – Net 2 ATP",
+                        "Brüt 0 ATP – Net 2 ATP"
+                      ],
+                      "answer": 2,
+                      "explanation": "ATP bilançosu: Glikolizde glikozu aktifleştirmek için 2 ATP harcanır, 4 ATP üretilir; dolayısıyla brüt 4 ATP, net 2 ATP kazanılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q39",
+                      "text": "İnsan çizgili kas hücrelerinde laktik asit biriktiğinde kan dolaşımı ile karaciğere taşınabilir. Yeterli oksijen sağlandığında karaciğerde laktik asit hangi moleküle geri dönüştürülebilir?",
+                      "options": [
+                        "Piruvat veya Glikoz",
+                        "Etil alkol",
+                        "Asetaldehit",
+                        "Karbondioksit ve Alkol"
+                      ],
+                      "answer": 0,
+                      "explanation": "Laktik asit dönüşümü: Dinlenme durumunda kanda biriken laktik asit karaciğere giderek tekrar piruvat veya glikoza dönüştürülebilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q40",
+                      "text": "Fermantasyon süreci genel olarak değerlendirildiğinde, hücrelerin oksijen ve ETS kullanmaksızın enerji üretebilmesini sağlayan bu biyolojik mekanizmanın temel evrimsel ve hayati önemi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Atmosferdeki oksijen oranını yükseltmek",
+                        "Tüm organellerin sayısını iki katına çıkarmak",
+                        "Güneş ışığını doğrudan kimyasal enerjiye çevirmek",
+                        "Oksijensiz ortamlarda veya ani oksijen yetersizliğinde hücrelerin yaşamını sürdürmesi için gerekli ATP'yi sağlamak"
+                      ],
+                      "answer": 3,
+                      "explanation": "Fermantasyonun önemi: Fermantasyon, oksijensiz ortamlarda veya hücresel oksijenin yetersiz kaldığı anlarda canlıların metabolik ATP ihtiyacını karşılamayı sağlar.",
+                      "year": null
+                    }
+                  ]
+                },
+                {
+                  "id": "tpwnfj0",
+                  "title": "Enerji-Metabolizma İlişkisi",
+                  "objective": "Günlük hareketlerimizden uzaydaki zorlu yolculuklara kadar tüm yaşamsal faaliyetlerimizi sürdürebilmek için kesintisiz bir enerjiye ihtiyaç duyarız . Vücudumuza aldığımız besinlerdeki kimyasal enerjinin hücrelerde işlenmesi ve yaşamın devamı için gerçekleşen tüm kimyasal tepkimeler metabolizmamızı oluşturur . Ders boyunca canlıların enerji elde etme yollarını, hücrelerimizdeki yapım ve yıkım süreçleri olan anabolizma ve katabolizmayı, ayrıca ATP molekülünün yaşamsal işlevlerini genel hatlarıyla ele alacağız . Bu dersin sonunda, farklı besin gruplarının sağladığı enerji çeşitlerini ve sağlıklı bir yaşam için vücudumuzdaki enerji dengesini nasıl kurman gerektiğini öğreneceksin.",
+                  "summary": {
+                    "type": "html",
+                    "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/Biyoloji3_10.webp\">"
+                  },
+                  "video": null,
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "text": "Avrupa Uzay Ajansı (ESA), Mars ve daha uzak gökcisimlerine yapılacak uzun uzay yolculuklarında astronotların fiziksel ve psikolojik olumsuz etkilerini azaltmak istemektedir. Bu amaçla astronotların yolculuk süresince yapay kış uykusuna yatırılması hedeflenmektedir. Astronotların yapay kış uykusuna yatırılmasının temel biyolojik gerekçesi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Metabolizma hızını %75 oranında azaltarak enerji ve yaşam destek kaynaklarından tasarruf sağlamak",
+                        "Vücut sıcaklığını aşırı artırarak kas dokusunun kendi kendine yenilenmesini sağlamak",
+                        "Hücresel solunum hızını iki katına çıkararak beyin fonksiyonlarını hızlandırmak",
+                        "Kan dolaşımını tamamen durdurarak hücre yaşlanmasını engellemek"
+                      ],
+                      "answer": 0,
+                      "explanation": "Yapay Kış Uykusu: Uzay yolculuklarında kış uykusunun amacı, metabolizma hızını azaltarak kaynak tasarrufu sağlamak ve olumsuz etkileri en aza indirmektir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q2",
+                      "text": "Doğal olarak kış uykusuna yatmayan canlı türlerinde yapay kış uykusu durumunu tetiklemek için bilim insanları çeşitli kimyasal maddeler üzerinde deneyler yapmaktadır. Avrupa Uzay Ajansı (ESA) araştırmacılarının fareler üzerinde denediği ve kış uykusunu tetiklemeyi hedeflediği madde aşağıdakilerden hangisidir?",
+                      "options": [
+                        "DADLE",
+                        "Glikoz",
+                        "ATP",
+                        "Gliserol"
+                      ],
+                      "answer": 0,
+                      "explanation": "DADLE Maddesi: Araştırmacılar, kış uykusuna yatmayan canlılarda yapay kış uykusu durumunu sağlamak için DADLE adını verdikleri maddeyi kullanmaktadır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q3",
+                      "text": "Doğada bazı hayvan türleri olumsuz hava koşullarında ve yiyecek kıtlığında enerjilerini tasarruflu kullanmak için kış uykusuna yatar. Kış uykusundaki bir canlıda gerçekleşen fizyolojik değişimlerle ilgili aşağıdakilerden hangisi doğrudur?",
+                      "options": [
+                        "Kalp atım hızı artar ve vücut sıcaklığı yükselir.",
+                        "Kalp atım hızı azalır, nefes alışverişi yavaşlar ve vücut sıcaklığı düşer.",
+                        "Nefes alışverişi hızlanır ve metabolizma iki katına çıkar.",
+                        "Vücut sıcaklığı sabit kalırken beynin aktivite seviyesi maksimuma ulaşır."
+                      ],
+                      "answer": 1,
+                      "explanation": "Kış Uykusu Fizyolojisi: Kış uykusu sürecinde canlıların kalp atım hızı azalır, nefes alışverişi yavaşlar ve vücut sıcaklığı düşer.",
+                      "year": null
+                    },
+                    {
+                      "id": "q4",
+                      "text": "Uzunay yolculuklarında kış uykusuna yatırılan astronotlarda uzun süreli hareketsizlik nedeniyle kasların güçsüzleşmesi ve zayıflaması ciddi bir sağlık problemi oluşturmaktadır. Bilim insanlarının bu problemi çözmek için öngördüğü yaklaşım aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Astronotlara sürekli yüksek miktarda şeker yüklemesi yapmak",
+                        "Vücut sıcaklığını dondurucu seviyelere kadar düşürmek",
+                        "Astronotların beyin dalgalarını tamamen engellemek",
+                        "Kasları güçlendiren özel ilaçlar kullanmak"
+                      ],
+                      "answer": 3,
+                      "explanation": "Kas Güçsüzleşmesi: Kış uykusu sırasında kasların güçsüzleşmesi sorununu çözmek amacıyla kasları güçlendirici ilaçların kullanılabileceği düşünülmektedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q5",
+                      "text": "Astronotların uzun yolculukların büyük kısmını bireysel kapsüller içinde kış uykusunda geçirmelerinin uzay gemisi tasarımı açısından sağladığı temel avantaj aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Uzay gemisinin yerçekimi üretme zorunluluğunun ortadan kalkması",
+                        "Güneş panellerine olan ihtiyacın tamamen sıfırlanması",
+                        "Daha küçük boyutlarda bir uzay modülünün yeterli olması ve alan tasarrufu sağlanması",
+                        "Uzay gemisinin hızının doğrudan üç katına çıkması"
+                      ],
+                      "answer": 2,
+                      "explanation": "Uzay Modülü Tasarımı: Bireysel kapsüllerde kış uykusuna yatan astronotlar sayesinde daha küçük boyutlarda bir uzay modülü yeterli olmaktadır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q6",
+                      "text": "Canlıların çevre şartlarına uyum sağlama mekanizmaları incelendiğinde kış uykusu ile ilgili aşağıdaki ifadelerden hangisi kaynak metinde vurgulanan biyolojik bir gerçektir?",
+                      "options": [
+                        "İnsanlar soğuk iklimlerde doğal olarak kış uykusuna yatan canlılardır.",
+                        "Tüm memeli hayvan türleri kış aylarında metabolizmalarını tamamen durdurur.",
+                        "İnsanlar doğal kış uykusuna yatan canlı türlerinden biri değildir.",
+                        "Kış uykusu sadece bitkilerde görülen bir enerji depolama sürecidir."
+                      ],
+                      "answer": 2,
+                      "explanation": "Doğal Kış Uykusu: Metinde insan soyunun doğal olarak kış uykusuna yatan canlı türlerinden biri olmadığı açıkça belirtilmiştir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q7",
+                      "text": "Canlı organizmaların yaşamlarını devam ettirebilmeleri, büyüyüp gelişebilmeleri için vücutlarında kesintisiz olarak gerçekleşen tüm kimyasal tepkimelerin bütününe ne ad verilir?",
+                      "options": [
+                        "Fotosentez",
+                        "Metabolizma",
+                        "Hidroliz",
+                        "Aktif taşıma"
+                      ],
+                      "answer": 1,
+                      "explanation": "Metabolizma Tanımı: Metabolizma, canlı organizmalarda yaşamın sürdürülebilmesi için gerçekleşen kimyasal reaksiyonların bütünüdür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q8",
+                      "text": "Hücrelerde basit yapıdaki moleküllerin birleştirilerek daha karmaşık yapıdaki moleküllerin sentezlendiği metabolik yapım tepkimelerine ne ad verilir?",
+                      "options": [
+                        "Katabolizma",
+                        "Solunum",
+                        "Anabolizma",
+                        "Sindirim"
+                      ],
+                      "answer": 2,
+                      "explanation": "Anabolizma: Basit moleküllerden karmaşık moleküllerin sentezlendiği yapım tepkimelerine anabolizma denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q9",
+                      "text": "Hücrelerde büyük ve karmaşık moleküllerin daha küçük moleküllere parçalandığı yıkım tepkimeleri metabolizmanın bir parçasıdır. Bu yıkım tepkimelerine verilen genel ad aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Fotosentez",
+                        "Katabolizma",
+                        "Biyosentez",
+                        "Anabolizma"
+                      ],
+                      "answer": 1,
+                      "explanation": "Katabolizma: Büyük moleküllerden daha küçük moleküllerin oluşturulduğu yıkım tepkimelerine katabolizma denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q10",
+                      "text": "Aşağıdaki biyolojik süreçlerden hangisi hücrede gerçekleşen bir anabolizma (yapım) tepkimesine örnek gösterilebilir?",
+                      "options": [
+                        "Besinlerin mide ve bağırsaklarda sindirilmesi",
+                        "Glikozun hücrede oksijenle parçalanarak solunuma uğraması",
+                        "Proteinlerin amino asitlere hidroliz edilmesi",
+                        "Bitkilerin fotosentezle karbohidrat ve protein gibi organik besin sentezlemesi"
+                      ],
+                      "answer": 3,
+                      "explanation": "Anabolizma Örneği: Bitkilerin fotosentez yoluyla organik besin sentezlemesi anabolik (yapım) bir tepkimedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q11",
+                      "text": "Hücre içinde veya organlarda gerçekleşen bazı tepkimeler yıkım karakterlidir. Ders kaynağına göre aşağıdaki olaylardan hangileri katabolik tepkimelere örnek oluşturur?",
+                      "options": [
+                        "Sindirim ve hücresel solunum olayları",
+                        "Fotosentez ve kemosentez olayları",
+                        "Protein sentezi ve nişasta sentezi",
+                        "Yağ sentezi ve DNA eşlenmesi"
+                      ],
+                      "answer": 0,
+                      "explanation": "Katabolizma Örnekleri: Sindirim ve solunum olayları büyük molekülleri küçülten katabolik (yıkım) tepkimelerdir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q12",
+                      "text": "Canlıların günlük yaşamlarında beslenmelerinin en temel ve birincil biyolojik amacı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Vücut ağırlığını sürekli artırmak",
+                        "Metabolik süreçler için gerekli enerjiyi ve yapısal maddeleri sağlamak",
+                        "Vücuttaki su miktarını sıfırlamak",
+                        "Metabolizma hızını tamamen durdurmak"
+                      ],
+                      "answer": 1,
+                      "explanation": "Beslenmenin Amacı: Beslenmenin asıl amacı, metabolik süreçler için gerekli enerjiyi ve yapısal maddeleri sağlamaktır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q13",
+                      "text": "Sağlıklı bir yaşam için vücuda alınan besin bileşenlerinden bazıları doğrudan enerji sağlarken bazıları metabolizmanın düzenli çalışmasını sağlar. Aşağıdaki gruplardan hangisinde metabolizmayı düzenleyen bileşenler bir arada verilmiştir?",
+                      "options": [
+                        "Karbohidratlar, Yağlar, Proteinler",
+                        "Vitaminler, Mineraller, Su",
+                        "Glikoz, Yağ asidi, Amino asit",
+                        "Katı yağlar, Nişasta, Glikojen"
+                      ],
+                      "answer": 1,
+                      "explanation": "Düzenleyici Besinler: Karbohidrat, yağ ve proteinler enerji sağlarken; vitaminler, mineraller ve su metabolizmanın düzenlenmesinde rol oynar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q14",
+                      "text": "Bir bireyin sağlıklı bir yaşam sürdürebilmesi için beslenme ve enerji yönetimi açısından dikkat etmesi gereken temel kural aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Alınan enerji miktarının harcanan enerjiden daima 3 kat fazla olması",
+                        "Enerji alımı ile harcanan enerji miktarı arasında denge sağlanması",
+                        "Sadece protein ağırlıklı beslenip hiç karbohidrat alınmaması",
+                        "Günlük fiziksel aktivitelerin tamamen sonlandırılması"
+                      ],
+                      "answer": 1,
+                      "explanation": "Enerji Dengesi: Sağlıklı yaşam için enerji alımı ile harcanan enerji miktarı arasında denge sağlanmalıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q15",
+                      "text": "Karbohidrat, yağ ve proteinlerin birer gramının oksijenli solunumla vücuda sağladığı ortalama enerji miktarları karşılaştırıldığında en yüksek enerjiyi veren besin grubu aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Karbohidratlar (4,0 kcal/g)",
+                        "Proteinler (4,0 kcal/g)",
+                        "Yağlar (9,0 kcal/g)",
+                        "Mineraller (0 kcal/g)"
+                      ],
+                      "answer": 2,
+                      "explanation": "Yağların Enerji Değeri: Yağların 1 gramı 9,0 kcal enerji vererek karbohidrat ve proteinlere (4,0 kcal/g) göre en yüksek enerjiye sahiptir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q16",
+                      "text": "Tahıl, meyve, sebze ve süt gibi gıdalarda bulunan ve hücrelerde hızlı enerji kaynağı olarak kullanılan karbohidratların 1 gramının oksijenli solunumla sağladığı enerji değeri kaç kcal'dir?",
+                      "options": [
+                        "2,0 kcal/g",
+                        "4,0 kcal/g",
+                        "9,0 kcal/g",
+                        "12,0 kcal/g"
+                      ],
+                      "answer": 1,
+                      "explanation": "Karbohidrat Enerji Değeri: Karbohidratların 1 gramı vücuda ortalama 4,0 kcal (16,7 kJ) enerji sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q17",
+                      "text": "Amino asitlerden oluşan; et, süt ürünleri ve baklagillerde bolca bulunan proteinlerin 1 gramının vücuda sağladığı enerji değeri aşağıdakilerden hangisidir?",
+                      "options": [
+                        "4,0 kcal/g (16,7 kJ/g)",
+                        "9,0 kcal/g (37,7 kJ/g)",
+                        "1,0 kcal/g (4,18 kJ/g)",
+                        "6,0 kcal/g (25,0 kJ/g)"
+                      ],
+                      "answer": 0,
+                      "explanation": "Protein Enerji Değeri: Proteinlerin 1 gramının oksijenli solunumla sağladığı enerji değeri 4,0 kcal/g'dır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q18",
+                      "text": "Besin ögelerinden biri olan karbohidratların yapısını oluşturan temel bileşenler aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+                      "options": [
+                        "Amino asitler",
+                        "Yağ asitleri ve gliserol",
+                        "Glikoz, fruktoz ve galaktoz",
+                        "Vitaminler ve mineraller"
+                      ],
+                      "answer": 2,
+                      "explanation": "Karbohidrat Bileşenleri: Tablo 1.4'e göre karbohidratların temel bileşenleri glikoz, fruktoz ve galaktozdur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q19",
+                      "text": "Vücutta uzun süreli enerji depolamada önemli rol oynayan ve katı/sıvı yağlar ile et ve süt ürünlerinde bulunan yağların temel bileşenleri aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Glikoz ve fruktoz",
+                        "Amino asitler",
+                        "Yağ asitleri ve gliserol",
+                        "Nükleotitler"
+                      ],
+                      "answer": 2,
+                      "explanation": "Yağ Bileşenleri: Yağların temel bileşenleri yağ asitleri ve gliseroldür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q20",
+                      "text": "Gerektiğinde hücresel solunumda enerji verici olarak da kullanılan protein moleküllerinin yapı taşları (temel bileşenleri) aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Glikoz molekülleri",
+                        "Yağ asitleri",
+                        "Gliserol molekülleri",
+                        "Amino asitler"
+                      ],
+                      "answer": 3,
+                      "explanation": "Protein Bileşenleri: Proteinlerin yapısını oluşturan temel bileşenler amino asitlerdir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q21",
+                      "text": "Hücresel solunumda yağ moleküllerinin eşit miktardaki karbohidratlara göre 2 kat daha fazla ATP üretmesinin kimyasal nedeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Yağların bol miktarda C-H bağı içermesi ve solunumda daha fazla oksijen kullanılması",
+                        "Yağ moleküllerinde oksijen atomu sayısının karbohidratlardan daha fazla olması",
+                        "Yağların suda çok hızlı çözünerek doğrudan kana karışması",
+                        "Yağların sadece anabolik tepkimelerde tüketilmesi"
+                      ],
+                      "answer": 0,
+                      "explanation": "Yağların ATP Verimi: Yağlar bol miktarda C-H bağı içerir; oksijenli solunumda daha fazla oksijen kullanarak karbohidratlara göre 2 kat fazla ATP üretir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q22",
+                      "text": "Karbohidratların kimyasal yapısı yağlar ile kıyaslandığında aşağıdaki ifadelerden hangisi doğru olur?",
+                      "options": [
+                        "Karbohidratların C-H bağ sayısı yağlardan fazladır.",
+                        "Karbohidratların oksijen içeriği daha yüksektir ve C-H bağları daha azdır.",
+                        "Karbohidratlar solunumda yağlara göre iki kat daha fazla oksijen harcar.",
+                        "Karbohidratların 1 gramı yağlardan daha fazla kilokalori verir."
+                      ],
+                      "answer": 1,
+                      "explanation": "Karbohidrat Kimyasal Yapısı: Karbohidratların oksijen içeriği yağlara göre daha yüksek, C-H bağları ise daha azdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q23",
+                      "text": "Besinlerden elde edilen enerji miktarını ifade etmek için kullanılan ve 1 gram suyun sıcaklığını 1°C artırmak için gereken ısı enerjisi miktarına ne ad verilir?",
+                      "options": [
+                        "Jul",
+                        "Kalori",
+                        "Watt",
+                        "Derece"
+                      ],
+                      "answer": 1,
+                      "explanation": "Kalori Tanımı: Bir kalori, 1 gram suyun sıcaklığını 1°C artırmak için gereken ısı enerjisi miktarıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q24",
+                      "text": "Yiyecek paketlerinin ambalajları üzerinde sıklıkla karşılaşılan ve 1.000 kaloriye eşit olan enerji birimi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kilokalori (kcal)",
+                        "Milikalori (mcal)",
+                        "Mikrokalori",
+                        "Nanojul"
+                      ],
+                      "answer": 0,
+                      "explanation": "Kilokalori: Bir kilokalori (kcal) 1.000 kaloriye eşittir ve ambalaj üzerindeki 'kalori' ifadesi kilokaloriyi belirtir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q25",
+                      "text": "Gıda etiketlerinde enerji değerleri kilokalori (kcal) yanı sıra kilojul (kJ) cinsinden de gösterilir. Ders kaynağındaki dönüşüm oranına göre 1 kilokalori kaç jule eşittir?",
+                      "options": [
+                        "1,000 jule",
+                        "2,390 jule",
+                        "4,184 jule",
+                        "9,000 jule"
+                      ],
+                      "answer": 2,
+                      "explanation": "Jul-Kalori Dönüşümü: Ders kaynağına göre 1 kilokalori 4,184 jule eşittir (1 jul ise 0,239 kilokaloriye eşittir).",
+                      "year": null
+                    },
+                    {
+                      "id": "q26",
+                      "text": "Bir porsiyonu (250 ml) 111 kcal enerji, 3,8 g yağ, 11,8 g karbohidrat ve 7,5 g protein içeren bir içecek ambalajı incelendiğinde bu besin maddesi ile ilgili hangisi söylenebilir?",
+                      "options": [
+                        "Sıfır karbohidrat içerir.",
+                        "Yağ oranı protein oranından daha yüksektir.",
+                        "İçerdiği karbohidrat miktarı protein ve yağ miktarından daha fazladır.",
+                        "Tamamen yağsız bir gıdadır."
+                      ],
+                      "answer": 2,
+                      "explanation": "Besin Etiketi Analizi: 250 ml süt örneğinde 11,8 g karbohidrat bulunmakta olup bu değer protein (7,5 g) ve yağdan (3,8 g) daha fazladır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q27",
+                      "text": "Sağlığı bozacak ölçüde vücutta aşırı yağ birikmesi sonucu ortaya çıkan, metabolik hastalıklara ve ciddi sağlık sorunlarına yol açan durum aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Anabolizma",
+                        "Obezite",
+                        "Kış uykusu",
+                        "Aktif taşıma"
+                      ],
+                      "answer": 1,
+                      "explanation": "Obezite Tanımı: Obezite, sağlığı bozacak ölçüde vücutta aşırı yağ birikmesidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q28",
+                      "text": "Aşağıdakilerden hangisi obezitenin oluşumunda rol oynayan en önemli temel nedenlerden biri olarak kabul edilmez?",
+                      "options": [
+                        "Aşırı yağlı, tuzlu ve şeker içeriği yüksek besinlerin fazla tüketilmesi",
+                        "Vücuda gereksinim duyduğundan daha fazla besin alınması",
+                        "Fiziksel aktivite yetersizliği ve hareketsiz yaşam",
+                        "Düzenli yürüyüş yapılması ve dengeli beslenme"
+                      ],
+                      "answer": 3,
+                      "explanation": "Obezite Nedenleri: Düzenli yürüyüş ve dengeli beslenme obeziteyi önler; aşırı yağlı/şekerli beslenme ve hareketsizlik ise obeziteye neden olur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q29",
+                      "text": "Vücutta aşırı yağ birikmesiyle karakterize olan obezite hastalığı birçok ikincil sağlık sorununa zemin hazırlar. Aşağıdakilerden hangisi obezitenin yol açtığı rahatsızlıklardan biri değildir?",
+                      "options": [
+                        "Diyabet ve inme",
+                        "Kalp damar rahatsızlıkları ve kalp krizi",
+                        "Solunum hastalıkları",
+                        "Fotosentez hızının yavaşlaması"
+                      ],
+                      "answer": 3,
+                      "explanation": "Obezitenin Sonuçları: Obezite insanlarda diyabet, inme, kalp kriz ve solunum rahatsızlıklarına neden olur; fotosentez ise bitkilere özgü bir olaydır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q30",
+                      "text": "Önemli bir toplum sağlığı sorunu olan obezitenin oluşumunu engellemek ve sağlıklı vücut ağırlığını korumak için alınması gereken önlem aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Günlük alınan enerjinin harcanan enerjiden fazla olmamasına dikkat etmek",
+                        "Günlük fiziksel aktiviteleri tamamen kesmek",
+                        "Sadece şekerli ve işlenmiş gıdalarla beslenmek",
+                        "Su tüketimini tamamen durdurmak"
+                      ],
+                      "answer": 0,
+                      "explanation": "Obeziteyi Önleme: Obeziteyi önlemek için alınan günlük enerjinin harcanan enerjiden fazla olmamasına ve düzenli egzersize dikkat edilmelidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q31",
+                      "text": "Vücuda alınan besinlerdeki kimyasal enerjinin hücrelerde kullanılabilir enerji formuna dönüştürülmesi sürecinde gerçekleşen temel biyolojik olay aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Besinlerin hücresel solunumda oksijenle tepkimeye girerek ATP üretmesi",
+                        "Proteinlerin anabolizma ile doğrudan ısıya çevrilmesi",
+                        "Glikozun sindirim kanalında dışarı atılması",
+                        "Suyun hücre zarından aktif taşımayla çıkarılması"
+                      ],
+                      "answer": 0,
+                      "explanation": "Hücresel Solunum ve ATP: Enerji, besinlerin hücresel solunumda oksijenle tepkimeye girerek ATP üretmesiyle açığa çıkar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q32",
+                      "text": "Hücrelerde besinlerin solunumla parçalanması ve ATP sentezlenmesi sürecinde yan ürün (metabolik atık) olarak açığa çıkan maddeler aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Glikoz ve amino asit",
+                        "Oksijen ve nitrat",
+                        "Karbondioksit ve su",
+                        "Yağ asidi ve gliserol"
+                      ],
+                      "answer": 2,
+                      "explanation": "Solunum Atıkları: Besinlerin hücresel solunumla ATP'ye dönüştürülmesi sürecinde karbondioksit (CO2) ve su (H2O) metabolik atık olarak açığa çıkar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q33",
+                      "text": "Hücrede sentezlenen ATP molekülünden yaşamsal faaliyetler için gerekli kimyasal enerjinin serbest kalması aşağıdaki kimyasal olaylardan hangisi ile gerçekleşir?",
+                      "options": [
+                        "ATP'nin fosfat bağlarının hidrolizi",
+                        "ATP'nin fotosentezle birleştirilmesi",
+                        "ATP'nin hücre dışına egzozla atılması",
+                        "ATP'nin C-H bağlarının sıfırlanması"
+                      ],
+                      "answer": 0,
+                      "explanation": "ATP Hidrolizi: ATP molekülünün fosfat bağlarının hidrolizi sonucu yapısındaki kimyasal enerji serbest kalır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q34",
+                      "text": "ATP hidrolizi ile açığa çıkan kimyasal enerji hücresel düzeyde birçok yaşamsal faaliyeti yürütmek için kullanılır. Aşağıdakilerden hangisi ATP enerjisinin doğrudan harcandığı bu yaşamsal faaliyetlerden biridir?",
+                      "options": [
+                        "Kas faaliyetleri, biyosentez tepkimeleri, sinirsel iletim ve aktif taşıma",
+                        "Oksijenin kana pasif difüzyonla geçmesi",
+                        "Midede besinlerin fiziksel olarak öğütülmesi",
+                        "Suyun yerçekimi etkisiyle aşağı akması"
+                      ],
+                      "answer": 0,
+                      "explanation": "ATP Kullanım Alanları: Serbest kalan ATP enerjisi kas faaliyetleri, biyosentez, sinirsel iletim ve aktif taşıma gibi süreçlerde kullanılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q35",
+                      "text": "Canlıların hücresel solunumla besinlerden elde ettiği enerjiyi farklı formlara dönüştürmesi ve kullanması sırasında, enerjinin bir kısmı çevreye hangi formda yayılır?",
+                      "options": [
+                        "Isı enerjisi",
+                        "Nükleer enerji",
+                        "Işık enerjisi",
+                        "Kinetik ses enerjisi"
+                      ],
+                      "answer": 0,
+                      "explanation": "Isı YAYILIMI: Enerjinin dönüşümü ve kullanımı sırasında enerjinin bir kısmı çevreye ısı enerjisi olarak verilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q36",
+                      "text": "Sporcuların veya yoğun fiziksel aktivite yapan bireylerin ani ve hızlı enerji ihtiyacını karşılamak için öncelikli olarak tükettikleri besin grubu aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Yağlar",
+                        "Karbohidratlar",
+                        "Proteinler",
+                        "Mineral tuzları"
+                      ],
+                      "answer": 1,
+                      "explanation": "Hızlı Enerji Kaynağı: Karbohidratlar hücrelerde hızlı enerji kaynağı olarak işlev görür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q37",
+                      "text": "Canlı organizmalarda uzun süreli enerji depolamada görev alan ve 1 gramının yıkımıyla en yüksek enerjiyi açığa çıkaran organik besin grubu aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Karbohidratlar",
+                        "Yağlar",
+                        "Su",
+                        "Vitaminler"
+                      ],
+                      "answer": 1,
+                      "explanation": "Uzun Süreli Depolama: Yağlar uzun süreli enerji depolamada önemli rol oynar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q38",
+                      "text": "Canlıların büyüyüp gelişebilmesi, yıpranan doku ve organların onarılması ve vücut yapısının korunması için besinlerle alınması gereken zorunlu organik maddeler arasında ilk sırada hangisi yer alır?",
+                      "options": [
+                        "Karbohidrat ve yağlar",
+                        "Proteinler",
+                        "Sadece su ve tuz",
+                        "Glikoz molekülleri"
+                      ],
+                      "answer": 1,
+                      "explanation": "Proteinlerin Yapısal Rolü: Proteinler yapıyı oluşturan amino asitlerden oluşur ve doku onarımı ile büyümede önceliklidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q39",
+                      "text": "Satın alınan işlenmiş bir gıdanın ambalaj etiketinde 'Enerji: 456 kcal / 1908 kJ' yazmaktadır. Bu etiketteki bilgilere dayanarak gıda ürünü hakkında aşağıdakilerden hangisi kesin olarak ifade edilebilir?",
+                      "options": [
+                        "Ürünün enerjisi hem kilokalori hem de kilojul birimleriyle sunulmuştur.",
+                        "Ürün sıfır kaloriye sahiptir.",
+                        "Ürün sadece su ve mineralden oluşmaktadır.",
+                        "Ürünün 1 gramı 900 kcal enerji vermektedir."
+                      ],
+                      "answer": 0,
+                      "explanation": "Gıda Etiketleri: Yiyecek ambalajlarında enerji miktarı kilokalori (kcal) ve kilojul (kJ) birimleriyle birlikte gösterilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q40",
+                      "text": "Bir bireyin günlük aldığı besin kalorisi ile günlük harcadığı kalori miktarı tam olarak birbirine eşit olduğunda bireyin vücut ağırlığındaki değişim nasıl olur?",
+                      "options": [
+                        "Vücut ağırlığı sabit kalır ve mevcut kilo korunur.",
+                        "Vücut ağırlığı hızla artar ve obezite oluşur.",
+                        "Birey hızla kilo kaybeder ve aşırı zayıflar.",
+                        "Metabolizma tamamen durur."
+                      ],
+                      "answer": 0,
+                      "explanation": "Enerji Dengesi ve Kilo: Alınan enerji ile harcanan enerji miktarı eşit olduğunda normal vücut ağırlığı korunur.",
+                      "year": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biyoloji-4",
+          "name": "Biyoloji-4",
+          "status": "published",
+          "flipbook": "https://online.fliphtml5.com/wdwra/biyoloji_04-BwLr/",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh4RSJF-xIxQMvf1RaAzAcE0K6KEmZUl0W__8klP33QNCaPgEHQZ1sLb2Ob2CmLzoYAY1jjWpHnPjLkGCi3u6ldl9zRQYM_kH_D-uKqf9Q0Wfhlg_vv9IBa5-FUHtq4gzqOWynUzQc1hOAB4UPKuoUZ_tZGj2WZpw4zqQQt2BNQGavvQ/s1600/01.webp",
+          "units": [
+            {
+              "id": "u0f221i",
+              "title": "Ekoloji",
+              "single": false,
+              "topics": [
+                {
+                  "id": "tcpaxch",
+                  "title": "Ekosistemin Bileşenleri",
+                  "objective": "Doğadaki tüm canlıların birbirleriyle ve içinde yaşadıkları çevreyle kurduğu bağ, gezegenimizdeki yaşamın sürdürülebilirliği ve dengesi açısından büyük bir öneme sahiptir . Ekosistem adı verilen bu yapıda canlılar; ışık, su, sıcaklık, toprak ve pH gibi cansız çevre faktörleriyle kesintisiz bir etkileşim içinde varlıklarını sürdürürler . Dersimiz boyunca ekosistemi oluşturan üretici, tüketici ve ayrıştırıcı canlıların üstlendiği hayati rolleri, besin zincirini ve madde döngülerinin bu muazzam dengeyi nasıl ayakta tuttuğunu inceleyeceğiz . Bu derste, canlılar ile cansız çevre arasındaki kusursuz uyumu keşfederek doğanın işleyişini çok daha derinlemesine öğrenmiş olacaksınız.",
                   "summary": {
                     "type": "text",
                     "body": ""
@@ -13653,9 +15254,86 @@
                   "questions": []
                 },
                 {
-                  "id": "tpwnfj0",
-                  "title": "Enerji-Metabolizma İlişkisi",
-                  "objective": "",
+                  "id": "tfhmezv",
+                  "title": "Komünitelerde ve Popülasyonlarda Görülen Etkileşimler ve Değişimler",
+                  "objective": "Doğadaki canlılar ve yaşam alanları, birbirleriyle ve çevreleriyle sürekli bir etkileşim içinde bulunarak ekosistemlerin dengesini sağlar . Bu derste; belirli bir alanda bir arada yaşayan farklı canlı türlerinin oluşturduğu komüniteleri ve aynı türe ait bireylerin oluşturduğu popülasyonları genel çerçevesiyle ele alacağız . Canlılar arasındaki rekabet, av-avcı ve ortak yaşam ilişkilerinin yanı sıra komünitelerde zamanla gerçekleşen tür değişimlerini (süksesyon) ve popülasyon dinamiklerini keşfedeceksin . Böylece doğadaki canlı topluluklarının nasıl bir uyum ve dengeli değişim içinde varlığını sürdürdüğünü bütüncül bir bakış açısıyla öğrenme fırsatı bulacaksın.",
+                  "summary": {
+                    "type": "text",
+                    "body": ""
+                  },
+                  "video": null,
+                  "questions": []
+                },
+                {
+                  "id": "tlfabcv",
+                  "title": "Ekosistemdeki Madde ve Enerji Akışı",
+                  "objective": "Doğada yaşayan tüm canlıların birbirleriyle ve cansız çevreleriyle kurduğu sürekli etkileşim, ekosistemlerin dengesini ve yaşamın sürekliliğini sağlayan en temel unsurdur . Bu canlılık dengesinin merkezinde yer alan madde ve enerji akışı; güneş enerjisinin bitkiler tarafından besine dönüştürülüp üreticilerden tüketicilere ve ayrıştırıcılara aktarılmasıyla gerçekleşir . Dersimiz boyunca canlılar arasındaki karmaşık beslenme ilişkilerini gösteren besin zinciri ve besin ağlarını, enerjinin aktarım düzenini açıklayan ekolojik piramitleri ve zararlı maddelerin doğadaki biyolojik birikim süreçlerini keşfedeceğiz . Bu dersin sonunda, doğadaki enerji döngüsünün işleyişini ve canlıların birbirlerine nasıl bağımlı olduğunu net bir şekilde kavramış olacaksınız.",
+                  "summary": {
+                    "type": "text",
+                    "body": ""
+                  },
+                  "video": null,
+                  "questions": []
+                },
+                {
+                  "id": "tok9n8a",
+                  "title": "Madde Döngüleri",
+                  "objective": "Doğadaki yaşamın sürekliliği ve ekolojik dengenin korunması, canlıların ihtiyaç duyduğu maddelerin kesintisiz bir dolaşım içinde bulunmasına bağlıdır . Madde döngüsü olarak adlandırılan bu temel kavram, yaşamsal elemanların canlı ile cansız çevre arasında sürekli olarak aktarılmasını ifade eder . Dersimiz boyunca ekosistemin en önemli süreçlerinden olan su, karbon ve azot döngülerinin atmosfer, toprak ve canlılar arasındaki doğal hareketini genel hatlarıyla ele alacağız . Bu konuları inceleyerek doğadaki bu hassas devridaim mekanizmalarının nasıl çalıştığını anlayacak ve madde döngülerindeki dengenin canlı hayatı için taşıdığı kritik önemi keşfedeceksiniz.",
+                  "summary": {
+                    "type": "text",
+                    "body": ""
+                  },
+                  "video": null,
+                  "questions": []
+                },
+                {
+                  "id": "tugvkf7",
+                  "title": "Ekolojik Sürdürülebilirliğin Önemi",
+                  "objective": "Dünyamızda artan nüfus ve tüketimle birlikte doğal kaynakların korunması ve gezegenimizin yaşanabilir kalması, geleceğimiz açısından hayati bir önem taşımaktadır . Bu derste ele alacağımız ekolojik sürdürülebilirlik, doğanın kendini yenilemesine fırsat tanıyarak doğal kaynakları, biyoçeşitliliği ve ekosistem dengesini gelecek kuşaklar adına korumayı ifade eder . Ders boyunca yenilenebilir ve yenilenemeyen kaynakların kullanımını, küresel ısınmayla mücadelede öne çıkan \"net sıfır\" hedeflerini, sıfır enerjili binaları ve sürdürülebilir kalkınma amaçlarını genel hatlarıyla keşfedeceğiz . Bu yolculuğun sonunda, çevremizi ve canlı yaşamını korumak için günlük hayatımızda ve toplumda ekolojik sürdürülebilirliğin neden bu kadar kritik olduğunu kavramış olacaksın.",
+                  "summary": {
+                    "type": "text",
+                    "body": ""
+                  },
+                  "video": null,
+                  "questions": []
+                },
+                {
+                  "id": "tjmc45o",
+                  "title": "Ekolojik Sürdürebilirliği Kısıtlayan Durumlar",
+                  "objective": "Doğal kaynakların korunarak gelecek nesillere aktarılmasını hedefleyen ekolojik sürdürülebilirlik, tüm canlıların ve gezegenimizin sağlıklı geleceği için büyük bir önem taşımaktadır . Ancak artan nüfus, bilinçsiz tüketim ve insan faaliyetleri sonucu ortaya çıkan çevresel sorunlar, ekosistemlerin doğal dengesini bozarak sürdürülebilirliği kısıtlamaktadır . Bu derste; habitat kaybı ve parçalanması, çeşitli kirlilik türleri, küresel iklim değişikliği, erozyon, orman yangınları ve biyoçeşitlilik kaybı gibi doğanın dengesini engelleyen temel durumları genel hatlarıyla inceleyeceğiz . Böylece çevremize olan etkimizi ve doğadaki dengenin korunması adına ekolojik sürdürülebilirliği nelerin kısıtladığını öğreneceksiniz.",
+                  "summary": {
+                    "type": "text",
+                    "body": ""
+                  },
+                  "video": null,
+                  "questions": []
+                },
+                {
+                  "id": "t51skjt",
+                  "title": "Ekolojik Ayak İzinin Küçültülmesi",
+                  "objective": "Günlük yaşamımızda tükettiğimiz doğal kaynakların sınırlılığı ve çevre üzerindeki baskının artması, geleceğimiz için gezegenimizle sorumlu bir ilişki kurmamızı ve çevresel sürdürülebilirliği sağlamamızı her zamankinden daha önemli hâle getiriyor . Ekolojik ayak izi kavramı ise doğadan ne kadar kaynak kullandığımızı, çevreye ne kadar atık bıraktığımızı ve doğa üzerindeki etkimizin büyüklüğünü bütüncül bir şekilde anlamamızı sağlıyor . Dersimiz boyunca gıda, su ve karbon ayak izimizi oluşturan etkenlerden biyokapasite kavramına; atık suların ve ambalajların geri dönüştürülmesinden yenilenebilir enerji kullanımına kadar pek çok temel süreci genel hatlarıyla inceleyeceğiz . Bu sayede günlük yaşam alışkanlıklarını ve tüketim tercihlerini sorgulayarak kendi ekolojik ayak izini nasıl küçültebileceğini ve doğayı korumak için ne tür pratik adımlar atabileceğini öğreneceksin.",
+                  "summary": {
+                    "type": "text",
+                    "body": ""
+                  },
+                  "video": null,
+                  "questions": []
+                },
+                {
+                  "id": "t5uth5u",
+                  "title": "Doğal Kaynakların ve Biyoçeşitliliğin Korunması ",
+                  "objective": "Doğamızın ve sahip olduğumuz doğal kaynakların sürdürülebilirliği, insan yaşamının kesintisiz devam edebilmesi ve sağlıklı gıda ile temiz suya erişebilmemiz için biyoçeşitliliğin korunmasına bağlıdır . Biyoçeşitlilik; tek hücreli canlılardan karmaşık organizmalara kadar yeryüzündeki tüm canlıların genetik zenginliğini ve yaşadıkları ekosistemleri kapsayan temel doğa varlığımızdır . Artan insan faaliyetleri ve tüketim nedeniyle tehlikeye giren bu canlı zenginliğini korumak amacıyla uluslararası antlaşmalar doğrultusunda tür ve alan koruma çalışmalarının yanı sıra tohum bankaları ve botanik bahçeleri gibi alan dışı koruma önlemleri yürütülmektedir . Bu derste; biyoçeşitliliğin yaşamımızdaki kritik rolünü, canlı türlerini ile habitatları korumaya yönelik ulusal ve uluslararası çalışmaları keşfedecek ve doğaya sahip çıkma sorumluluğunu öğreneceksiniz.",
+                  "summary": {
+                    "type": "text",
+                    "body": ""
+                  },
+                  "video": null,
+                  "questions": []
+                },
+                {
+                  "id": "t4cpbho",
+                  "title": "Atık Yönetimi",
+                  "objective": "Günlük yaşantımızda tüketimin artması ve teknolojinin hızlı değişimiyle birlikte ortaya çıkan atıklar, doğamızı ve sağlığımızı doğrudan etkileyen önemli bir çevre konusu haline gelmiştir . Atık yönetimi; kaynakların verimli kullanılmasını, atık oluşumunun en aza indirilmesini ve oluşan atıkların çevreye zarar vermeden yeniden değerlendirilmesini hedefleyen bütüncül bir yaklaşımdır . Bu derste; evsel atıklardan elektronik eşyalara kadar çeşitli atık türlerinin kaynağında nasıl ayrıştırıldığını, toplandığını ve kompostlaştırma veya düzenli depolama gibi yöntemlerle nasıl bertaraf edildiğini genel hatlarıyla ele alacağız . Öğrenme sürecimiz boyunca, atıkların ayrıştırılıp geri dönüştürülmesinin çevre korumaya, ülke ekonomisine ve sürdürülebilir bir geleceğe nasıl katkı sağladığını keşfedeceksiniz.",
                   "summary": {
                     "type": "text",
                     "body": ""
@@ -13666,14 +15344,6 @@
               ]
             }
           ]
-        },
-        {
-          "id": "biyoloji-4",
-          "name": "Biyoloji-4",
-          "status": "published",
-          "flipbook": "",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh4RSJF-xIxQMvf1RaAzAcE0K6KEmZUl0W__8klP33QNCaPgEHQZ1sLb2Ob2CmLzoYAY1jjWpHnPjLkGCi3u6ldl9zRQYM_kH_D-uKqf9Q0Wfhlg_vv9IBa5-FUHtq4gzqOWynUzQc1hOAB4UPKuoUZ_tZGj2WZpw4zqQQt2BNQGavvQ/s1600/01.webp",
-          "units": []
         },
         {
           "id": "secmeli-biyoloji-1",
