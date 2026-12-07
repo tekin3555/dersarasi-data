@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-06T20:14:09.224Z",
+  "updatedAt": "2026-12-07T18:16:59.880Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -20038,15 +20038,2151 @@
           "id": "secmeli-biyoloji-1",
           "name": "Seçmeli Biyoloji-1",
           "status": "published",
-          "flipbook": "",
+          "flipbook": "https://online.fliphtml5.com/wdwra/frqs/",
           "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgY1JwEt07HSBhCEotgT8-nkVAFWWMEhoQBUudohVOKAsVamV7FEYsmRkB1sF3-0WOaSLDfKNRiuicTx8z22370Uw9U04fnKayHkpHXFk5e0FWteZ69GgjyCvHOvqbUnXKTgC3UfXbRiUROyYHikmasyzrm1S1bMB0tbLBvMwGeB0yl0Q/s1600/01.webp",
-          "units": []
+          "units": [
+            {
+              "id": "u02ky93",
+              "title": "İnsan Fizyolojisi 1",
+              "single": false,
+              "topics": [
+                {
+                  "id": "tj5wrgu",
+                  "title": "Denetleyici Ve Düzenleyici Sistem, Duyu Organları",
+                  "objective": "Günlük hayatımızda hissettiğimiz, algıladığımız, yürüdüğümüz veya çevremizden gelen uyarılara tepki verdiğimiz her an, vücudumuzun iç dengesini koruyan ve tüm organların eş güdümlü çalışmasını sağlayan hayati bir kontrol mekanizması devrededir . Denetleyici ve düzenleyici sistem; sinir sistemi, hormon üreten endokrin bezler ve çevremizi algılamamızı sağlayan duyu organlarının bir araya gelmesiyle canlının hayatta kalmasını ve vücut fonksiyonlarının düzenli yürütülmesini sağlar . Ders boyunca beyin ve omurilikten oluşan merkezî sinir sisteminin işleyişini, hormonların kararlı iç dengeyi (homeostasi) nasıl koruduğunu ve duyu organlarımızın dış dünyayı nasıl algıladığını genel hatlarıyla ele alacağız . Bu üniteyi tamamladığınızda, vücudumuzdaki sistemlerin muazzam iş birliğini, bu sistemlerin sağlığını koruma yollarını ve ilgili rahatsızlıkları öğrenerek kendi fizyolojinizi çok daha yakından tanıyacaksınız.",
+                  "summary": {
+                    "type": "html",
+                    "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/secmeli_biyoloji1_1.webp\">"
+                  },
+                  "video": null,
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "text": "Duyu organlarında bulunan ve canlının çevresindeki ışık, sıcaklık veya kimyasal maddeler gibi uyarılara karşı özelleşmiş almaç hücrelere reseptör adı verilir. Çevreden alınan uyarılara merkezî sinir sisteminden verilen cevabı kas veya salgı bezi gibi ilgili organlara taşıyarak faaliyete geçiren nöron türü aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Duyu nöronu",
+                        "Motor nöron",
+                        "Ara nöron",
+                        "Reseptör hücresi"
+                      ],
+                      "answer": 1,
+                      "explanation": "Motor Nöron: Merkezî sinir sisteminde oluşturulan cevabı kas veya salgı bezi gibi tepki organına (efektör) ileten götürücü nöronlardır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q2",
+                      "text": "Sinir sistemindeki nöronlar üstlendikleri işlevlere göre sınıflandırılır. Vücudun iç ve dış ortamından alınan bilgileri değerlendiren, bu bilgileri işleyip uygun cevabı oluşturan ve tamamen merkezî sinir sisteminde (beyin ve omurilik) yer alan nöron grubu aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Getirici nöronlar",
+                        "Efektör nöronlar",
+                        "Motor nöronlar",
+                        "Ara nöronlar"
+                      ],
+                      "answer": 3,
+                      "explanation": "Ara Nöron: Merkezî sinir sisteminde bulunarak duyu nöronlarından gelen bilgileri değerlendirip cevabı motor nöronlara ileten bağlayıcı nöronlardır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q3",
+                      "text": "Bir motor nöronu zedelenen bir bireyde duyular algılanabilmekte ancak kaslara emir iletilemediği için tepki verilememektedir. Buna karşılık, vücudun iç ve dış ortamından gelen uyarılardan reseptörler aracılığıyla yararlanarak bu uyarıları beyin ve omuriliğe taşıyan nöron türü aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Duyu nöronu",
+                        "Motor nöron",
+                        "Efektör nöron",
+                        "Ara nöron"
+                      ],
+                      "answer": 0,
+                      "explanation": "Duyu Nöronu: Çevresel reseptörlerden aldığı uyarıları merkezî sinir sistemine taşıyan getirici nöronlardır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q4",
+                      "text": "Bir uyarının duyu organıyla algılanıp vücutta bir tepkiye dönüştürülmesi sürecinde sırasıyla reseptör, duyu nöronu, merkezî sinir sistemi ve motor nöron görev yapar. Bu sıralamanın sonunda merkezî sinir sisteminden gelen emri yerine getiren kas veya salgı bezi gibi yapılara ne ad verilir?",
+                      "options": [
+                        "Reseptör",
+                        "İmpuls",
+                        "Efektör organ",
+                        "Gangliyon"
+                      ],
+                      "answer": 2,
+                      "explanation": "Efektör Organ: Merkezî sinir sisteminde değerlendirilen yanıta göre tepkiyi gerçekleştiren kas ve salgı bezi gibi organdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q5",
+                      "text": "İnsan merkezî sinir sistemi beyin ve omurilikten oluşur. Beynin bölümlerinden biri olan ve kas hareketlerinin düzenlenmesi, iç kulak ile gözden gelen uyarıların koordinasyonu ve vücut dengesinin sağlanmasında temel işlev gören yapı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Beyincik",
+                        "Omurilik soğanı",
+                        "Pons",
+                        "Hipotalamus"
+                      ],
+                      "answer": 0,
+                      "explanation": "Beyincik: İstemli kas hareketlerini düzenleyen ve vücudun dengesini sağlayan merkezî sinir sistemi bölümüdür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q6",
+                      "text": "Omurilik soğanı; solunum, dolaşım, sindirim ve boşaltım gibi yaşamsal sistemlerin çalışmasını düzenler. Ayrıca çiğneme, yutma, hapşırma ve öksürme gibi hayati refleksleri kontrol eder. Bu kritik işlevlerinden ötürü omurilik soğanına verilen özel isim aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Varolii köprüsü",
+                        "Denge merkezi",
+                        "Hafıza düğümü",
+                        "Hayat düğümü"
+                      ],
+                      "answer": 3,
+                      "explanation": "Hayat Düğümü: Yaşamsal sistemleri ve temel refleksleri kontrol ettiği için omurilik soğanına verilen isimdir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q7",
+                      "text": "Memelilere özgü olan, orta beyin ile omurilik soğanı arasında yer alan ve beyincik yarımkürelerini birbirine bağlayarak aralarındaki impuls iletimini sağlayan beyin sapı yapısı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Omurilik",
+                        "Pons (Varolii köprüsü)",
+                        "Beyincik",
+                        "Talamus"
+                      ],
+                      "answer": 1,
+                      "explanation": "Pons (Varolii Köprüsü): Beyincik yarımkürelerini birbirine bağlayan ve uyanıklık ile solunum merkezlerine yardımcı olan memelilere özgü yapıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q8",
+                      "text": "Omurilik, omur kemikleri tarafından korunan kalın bir sinir demetidir. Omuriliğin enine kesiti incelendiğinde beyindekinin aksine dışta ak madde, içte ise kanatları açık kelebek biçiminde boz madde bulunur. Bu boz maddede duyu nöronlarının omuriliğe giriş yaptığı arka uçlara ne ad verilir?",
+                      "options": [
+                        "Ön (ventral) kök",
+                        "Motor kök",
+                        "Arka (dorsal) kök",
+                        "Ak madde kanalı"
+                      ],
+                      "answer": 2,
+                      "explanation": "Arka (Dorsal) Kök: Omuriliğin enine kesitinde boz maddenin arkaya bakan ve duyu nöronlarının giriş yaptığı bölümüdür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q9",
+                      "text": "Bir uyarana karşı istemsiz ve otomatik olarak verilen yanıtlar refleks olarak adlandırılır. Doğuştan gelen diz kapağı refleksi ve emme refleksi kalıtsal reflekse örnektir. Buna karşılık bisiklete binmek, yüzmek veya araba kullanmak gibi önce beyin kabuğunda öğrenilip ardından omuriliğe devredilen refleks türü aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kazanılmış refleks",
+                        "Kalıtsal refleks",
+                        "Otonom refleks",
+                        "Şartsız refleks"
+                      ],
+                      "answer": 0,
+                      "explanation": "Kazanılmış Refleks: Öğrenme yoluyla sonradan kazanılan ve omurilik tarafından yönetilen alışkanlık davranışlarıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q10",
+                      "text": "Çevresel sinir sistemi, beyin ve omurilikten çıkan sinirlerden oluşur. Beyinden çıkan 12 çift kafa sinirinden biri olan ve akciğer, kalp, mide, pankreas ve bağırsak gibi iç organların çalışmasını düzenleyen onuncu kafa siniri aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Siyatik sinir",
+                        "Somatik sinir",
+                        "Ön kök siniri",
+                        "Vagus siniri"
+                      ],
+                      "answer": 3,
+                      "explanation": "Vagus Siniri: 10. kafa siniri olup iç organların istemsiz faaliyetlerini düzenleyen geniş dağılımlı sinirdir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q11",
+                      "text": "İnsan vücudundaki omurilik sinirleri 31 çift olup omurilikten çıkarak tüm vücuda yayılır. Bu sinirler arasında yer alan ve bel bölgesinden çıkıp bacaklara kadar uzanan vücudun en uzun siniri aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Vagus siniri",
+                        "Optik sinir",
+                        "Siyatik sinir",
+                        "Otonom sinir"
+                      ],
+                      "answer": 2,
+                      "explanation": "Siyatik Sinir: Omurilikten çıkarak bacaklara giden vücudun en uzun siniridir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q12",
+                      "text": "Çevresel sinir sistemi somatik ve otonom olmak üzere ikiye ayrılır. Akson çapları geniş ve miyelinli nöronlardan oluşan, koşmak, yazı yazmak veya resim çizmek gibi beynin kontrolündeki istemli vücut hareketlerini yöneten sistem aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Otonom sinir sistemi",
+                        "Somatik sinir sistemi",
+                        "Merkezî sinir sistemi",
+                        "Endokrin sistem"
+                      ],
+                      "answer": 1,
+                      "explanation": "Somatik Sinir Sistemi: Miyelinli nöronlarla istemli kas hareketlerini hızlı bir şekilde kontrol eden sinir sistemidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q13",
+                      "text": "İç organların ve bazı salgı bezlerinin çalışmasını istemsiz olarak düzenleyen sinir sistemidir. Nöronlarının tamamı miyelinsiz olduğu için impuls iletim hızı somatik sinirlere göre daha yavaş olan bu sistem aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Otonom sinir sistemi",
+                        "Somatik sinir sistemi",
+                        "Merkezî sinir sistemi",
+                        "Beyincik sistemi"
+                      ],
+                      "answer": 0,
+                      "explanation": "Otonom Sinir Sistemi: Miyelinsiz nöronlardan oluşan ve iç organların istemsiz faaliyetlerini yöneten sistemdir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q14",
+                      "text": "Tıp alanındaki çalışmalarıyla ün kazanan, Doğu ve Batı tıp dünyasında yaklaşık 600 yıl boyunca temel otoritelerden biri kabul edilen tarihi bilim insanı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "İbn-i Heysem",
+                        "Mahmut Gazi Yaşargil",
+                        "Biruni",
+                        "İbn-i Sina"
+                      ],
+                      "answer": 3,
+                      "explanation": "İbn-i Sina: Tıp alanındaki eserleri ve fizyoloji çalışmalarıyla tanınan tarihi hekimdir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q15",
+                      "text": "Endokrin bezler ürettikleri salgıları doğrudan kana veren iç salgı bezleridir. Bu bezlerin kana salgıladığı, kan yoluyla taşınarak yalnızca üzerinde özgül reseptör taşıyan hedef hücreleri uyaran kimyasal düzenleyicilere ne ad verilir?",
+                      "options": [
+                        "Enzim",
+                        "Nörotransmitter",
+                        "Hormon",
+                        "Mukus"
+                      ],
+                      "answer": 2,
+                      "explanation": "Hormon: Endokrin bezlerce doğrudan kana salgılanan ve hedef hücrelerdeki reseptörlere bağlanarak görev yapan kimyasal maddelerdir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q16",
+                      "text": "Ara beyinde yer alan hipofiz bezi salgıladığı hormonlarla diğer iç salgı bezlerinin çalışmasını denetler. Hipofizin ön lobundan salgılanan ve kas ile kemiklerin büyümesini uyararak gelişimi sağlayan hormon aşağıdakilerden hangisidir?",
+                      "options": [
+                        "ADH (Antidiüretik hormon)",
+                        "STH (Büyüme hormonu)",
+                        "TSH (Tiroit uyarıcı hormon)",
+                        "Oksitosin"
+                      ],
+                      "answer": 1,
+                      "explanation": "Büyüme Hormonu (STH): Hipofiz ön lobundan salgılanıp kas ve kemiklerin büyümesini düzenleyen hormondur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q17",
+                      "text": "Büyüme hormonu (STH) çocukluk döneminde yetersiz salgılandığında cüceliğe, fazla salgılandığında devliğe yol açar. Yetişkinlik döneminde STH'nin fazla salgılanması durumunda el, ayak ve kafatası kemiklerinde görülen orantısız büyüme rahatsızlığı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Akromegali",
+                        "Şekersiz şeker hastalığı",
+                        "Miyopi",
+                        "Diyabet"
+                      ],
+                      "answer": 0,
+                      "explanation": "Akromegali: Yetişkinlerde büyüme hormonunun aşırı salgılanmasıyla el, ayak ve yüzde görülen orantısız kemik büyümesidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q18",
+                      "text": "Hipofiz bezi ön lobundan salgılanan ACTH hormonu, böbrek üstü bezlerinin kabuk (korteks) bölgesini uyararak buradan hormon salgılanmasını sağlar. Buna göre böbrek üstü bezini uyaran hipofiz hormonu aşağıdakilerden hangisidir?",
+                      "options": [
+                        "TSH",
+                        "MSH",
+                        "FSH",
+                        "ACTH (Adrenokortikotropik hormon)"
+                      ],
+                      "answer": 3,
+                      "explanation": "ACTH: Böbrek üstü bezinin kabuk bölgesini uyararak hormon salgılanmasını tetikleyen hipofiz ön lop hormonudur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q19",
+                      "text": "Hipofiz ön lobundan salgılanan LH (Lüteinleştirici hormon) dişilerde olgunlaşan yumurtanın serbest kalmasını (yumurtlamayı) sağlar. Yumurtlamadan sonra yumurtanın geliştiği keseciğin dönüştüğü ve östrojen ile progesteron salgılayan sarı renkli yapıya ne ad verilir?",
+                      "options": [
+                        "Folikül",
+                        "Korpus luteum (Sarı cisim)",
+                        "Testis",
+                        "Endometriyum"
+                      ],
+                      "answer": 1,
+                      "explanation": "Korpus Luteum (Sarı Cisim): LH etkisiyle yırtılan folikülün dönüştüğü, östrojen ve progesteron salgılayan yapıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q20",
+                      "text": "Deride bulunan melanosit hücrelerini uyararak deriye renk veren melanin pigmentinin sentezlenmesini sağlayan hipofiz ön lop hormonu aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Prolaktin (LTH)",
+                        "STH",
+                        "MSH (Melanosit uyarıcı hormon)",
+                        "ADH"
+                      ],
+                      "answer": 2,
+                      "explanation": "MSH: Derideki melanositleri uyararak melanin pigmenti üretimini sağlayan hormondur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q21",
+                      "text": "Hipofiz bezinin arka lobundan salgılanan antidiüretik hormon (ADH, Vazopressin), böbrek tübüllerinden suyun geri emilimini artırarak kandaki su dengesini korur. ADH eksikliğinde böbreklerden su emilemediği için aşırı su kaybı ve sık idrara çıkma ile seyreden rahatsızlık aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Şekersiz şeker hastalığı",
+                        "Akromegali",
+                        "Renk körlüğü",
+                        "Tip 1 Diyabet"
+                      ],
+                      "answer": 0,
+                      "explanation": "Şekersiz Şeker Hastalığı: ADH eksikliğine bağlı olarak böbreklerden suyun geri emilememesi sonucu oluşan rahatsızlıktır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q22",
+                      "text": "Doğum sürecinde rahim kaslarının kasılmasını sağlayarak doğumu kolaylaştıran ve doğum sonrasında süt bezlerinden sütün salgılanmasını tetikleyen hipofiz arka lop hormonu aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Prolaktin",
+                        "Östrojen",
+                        "Aldosteron",
+                        "Oksitosin"
+                      ],
+                      "answer": 3,
+                      "explanation": "Oksitosin: Rahim kaslarını kastırarak doğumu sağlayan ve süt salgılanmasını başlatan arka lop hormonudur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q23",
+                      "text": "Korku, heyecan, öfke ve panik gibi stres durumlarında böbrek üstü bezinin öz (medulla) bölgesinden salgılanan; kalp atışını hızlandıran, kan basıncını artıran ve göz bebeklerini büyüten hormon aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kortizol",
+                        "Adrenalin (Epinefrin)",
+                        "Aldosteron",
+                        "Kalsitonin"
+                      ],
+                      "answer": 1,
+                      "explanation": "Adrenalin: Stres ve tehlike anlarında böbrek üstü bezi öz bölgesinden salgılanıp vücudu alarma geçiren hormondur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q24",
+                      "text": "Pankreas, sindirim kanalına enzim salgıladığı için dış salgı bezi, kana insülin ve glukagon hormonlarını salgıladığı için iç salgı bezi olarak çalışan karma bir bezdir. Pankreastan salgılanan ve kan şekerini düşürmek üzere glikozun hücrelere geçişini sağlayan hormon aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Glukagon",
+                        "Adrenalin",
+                        "İnsülin",
+                        "Parathormon"
+                      ],
+                      "answer": 2,
+                      "explanation": "İnsülin: Pankreastan salgılanıp kandaki glikozun hücrelere girmesini sağlayarak kan şekerini düşüren hormondur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q25",
+                      "text": "Yetersiz beslenme veya uzun süreli açlık durumlarında kan şekeri normal değerlerin altına düştüğünde pankreas uyarılır. Karaciğerdeki glikojen depolarının yıkılarak kana glikoz verilmesini sağlayan ve kan şekerini yükselten hormon aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Glukagon",
+                        "İnsülin",
+                        "Kalsitonin",
+                        "Prolaktin"
+                      ],
+                      "answer": 0,
+                      "explanation": "Glukagon: Kan şekeri düştüğünde karaciğer glikojenini yıkarak kan şekerini normale çıkaran pankreas hormonudur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q26",
+                      "text": "Kandaki kalsiyum düzeyinin dengelenmesinde zıt (antagonist) çalışan iki hormon görev yapar. Tiroit bezinden salgılanıp kalsiyumun kandan kemiklere geçmesini sağlayan kalsitonin hormonuna karşılık, kandaki kalsiyum azaldığında paratiroit bezinden salgılanıp kemiklerden kana kalsiyum geçişini artıran hormon aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Tiroksin",
+                        "Aldosteron",
+                        "Kortizol",
+                        "Parathormon"
+                      ],
+                      "answer": 3,
+                      "explanation": "Parathormon: Paratiroit bezinden salgılanarak kemiklerden kana kalsiyum geçişini sağlayan ve kan kalsiyumunu artıran hormondur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q27",
+                      "text": "Vücudun iç ve dış ortam değişikliklerine rağmen kan basıncı, vücut sıcaklığı, kan pH'sı ve kan şekeri gibi değerleri sabit sınırlar içinde tutma çabasına ne ad verilir?",
+                      "options": [
+                        "Refleks yayı",
+                        "İmpuls iletimi",
+                        "Homeostasi (Kararlı iç denge)",
+                        "Geri bildirim"
+                      ],
+                      "answer": 2,
+                      "explanation": "Homeostasi: Canlının iç ortam koşullarını kararlı ve dengeli tutma mekanizmasıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q28",
+                      "text": "Endokrin bezlerin birbiri üzerindeki etkileriyle kandaki hormon seviyelerini dengede tutmalarına geri bildirim (feed-back) denir. Hedef organdaki hormon seviyesi arttığında salgılatıcı bezin uyarılmasını baskılayarak hormon salgısını azaltan mekanizmaya ne ad verilir?",
+                      "options": [
+                        "Pozitif geri bildirim",
+                        "Negatif geri bildirim",
+                        "Otonom uyarılma",
+                        "Refleks kontrolü"
+                      ],
+                      "answer": 1,
+                      "explanation": "Negatif Geri Bildirim: Artan hormon seviyesinin üretimi durduracak veya azaltacak yönde bezi etkilemesidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q29",
+                      "text": "Duyu organlarında çevresel uyarıları almak için özelleşmiş reseptör hücreler bulunur. Gözde ağ tabakada yer alan ve ışık uyarılarına karşı duyarlı olan reseptör çeşidi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Fotoreseptör",
+                        "Kemoreseptör",
+                        "Termoreseptör",
+                        "Mekanoreseptör"
+                      ],
+                      "answer": 0,
+                      "explanation": "Fotoreseptör: Gözde bulunup ışık uyaranlarını algılayan özelleşmiş alıcı hücre türüdür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q30",
+                      "text": "Reseptörler aldıkları uyarının niteliğine göre gruplandırılır. Burun ve dilde bulunan, ortamda çözünmüş olan kimyasal maddelere karşı duyarlılık gösteren reseptör türü aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Mekanoreseptör",
+                        "Fotoreseptör",
+                        "Termoreseptör",
+                        "Kemoreseptör"
+                      ],
+                      "answer": 3,
+                      "explanation": "Kemoreseptör: Burun ve dilde mukus/tükürük içerisinde çözünen kimyasalları algılayan reseptörlerdir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q31",
+                      "text": "İç kulakta yer alan salyangoz içindeki korti organında ses dalgalarının oluşturduğu sıvı titreşimlerini ve fiziki dokunma/basınç değişimlerini algılayan reseptör türü aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Fotoreseptör",
+                        "Mekanoreseptör",
+                        "Kemoreseptör",
+                        "Termoreseptör"
+                      ],
+                      "answer": 1,
+                      "explanation": "Mekanoreseptör: İşitme ve denge organı kulak ile deride fiziksel basınç ve titreşimi alan reseptörlerdir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q32",
+                      "text": "Kulak dış, orta ve iç kulak olmak üzere üç kısımdan oluşur. İç kulakta yer alan, içi sıvı dolu kanallardan oluşan ve üzerinde mekanoreseptörler taşıyan korti organını barındırarak işitme impulslarını oluşturan yapı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kulak zarı",
+                        "Östaki borusu",
+                        "Salyangoz",
+                        "Çekiç kemiği"
+                      ],
+                      "answer": 2,
+                      "explanation": "Salyangoz: İç kulakta korti organını barındıran ve ses dalgalarını sinir impulsuna dönüştüren yapıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q33",
+                      "text": "Deri, dokunma organı olup vücudun dış yüzeyini kaplar. Derinin yapısını oluşturan ve vücudun dışını sarıp organların iç yüzeyini kaplayan, kan damarı ve sinir içermeyen doku türü aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Epitel doku",
+                        "Temel bağ doku",
+                        "Çizgili kas dokusu",
+                        "Sinir dokusu"
+                      ],
+                      "answer": 0,
+                      "explanation": "Epitel Doku: Vücut yüzeyini örten, hücresel aralıkları az olan, kan damarı ve sinir barındırmayan koruyucu dokudur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q34",
+                      "text": "Deri iki ana tabakadan oluşur: Üst deri (epidermis) ve alt deri (dermis). Kan damarları, sinir uçları, ter ve yağ bezleri, kıl kökleri ile sıcak, soğuk ve basınç reseptörlerinin yer aldığı deri tabakası aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Korun tabakası",
+                        "Malpighi tabakası",
+                        "Epidermis (üst deri)",
+                        "Dermis (alt deri)"
+                      ],
+                      "answer": 3,
+                      "explanation": "Dermis (Alt Deri): Reseptörler, kan damarları, ter bezleri ve kıl köklerinin bulunduğu canlı deri katmanıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q35",
+                      "text": "Burun boşluğunun üst kısmında koku reseptörlerinin ve koku hücrelerinin yoğunlaştığı özel bölgeye sarı bölge adı verilir. Nezleye yakalanıldığında veya ortam havası çok kuru olduğunda koku alınmasının zorlaşmasının temel sebebi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Fotoreseptörlerin ışığı alamaması",
+                        "Koku moleküllerinin çözünmesi için gerekli nem dengesinin bozulması",
+                        "Duyu nöronlarının miyelin kılıfını kaybetmesi",
+                        "Vagus sinirinin uyarılması"
+                      ],
+                      "answer": 1,
+                      "explanation": "Koku Reseptörlerinin Uyarılması: Koku taneciklerinin algılanabilmesi için mukus içinde çözünmesi gerektiğinden aşırı veya yetersiz nem koku almayı zorlaştırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q36",
+                      "text": "Dili örten epitel dokuda tat tomurcuklarını barındıran papilla adında çıkıntılar bulunur. Dildeki tat tomurcukları tatlı, tuzlu, ekşi ve acı tatları algılar. Buna göre dilin ön uç kısmı en çok hangi tadı algılamaya duyarlıdır?",
+                      "options": [
+                        "Acı",
+                        "Ekşi",
+                        "Tatlı",
+                        "Tuzlu"
+                      ],
+                      "answer": 2,
+                      "explanation": "Dilin Tat Bölgeleri: Dilde tat tomurcukları her tarafında bulunsa da ön ucu tatlıya karşı daha duyarlıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q37",
+                      "text": "Gözün ağ tabakasında bulunan koni hücrelerinin bozukluğuna bağlı olarak ortaya çıkan, kırmızı ve yeşil renklerin birbirisinden ayırt edilemediği kalıtsal göz kusuru aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Renk körlüğü",
+                        "Miyopi",
+                        "Hipermetropi",
+                        "Astigmatizma"
+                      ],
+                      "answer": 0,
+                      "explanation": "Renk Körlüğü: Kırmızı ve yeşil renklerin ayırt edilemediği, kalıtsal ve tedavisi olmayan göz kusurudur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q38",
+                      "text": "Yakındaki cisimleri net görüp uzaktaki cisimleri net göremeyen bir göz bozukluğu olan miyopide, görüntü ağ tabakanın önüne düşer. Miyopi göz kusurunun düzeltilmesinde ve net görüş sağlanmasında hangi mercek türü kullanılır?",
+                      "options": [
+                        "İnce kenarlı mercek",
+                        "Kalın kenarlı mercek",
+                        "Silindirik mercek",
+                        "Düzlem ayna"
+                      ],
+                      "answer": 1,
+                      "explanation": "Miyopi: Uzağı görememe kusuru olup kalın kenarlı mercek kullanımı ile düzeltilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q39",
+                      "text": "Uzaktaki cisimleri net görüp yakındaki cisimleri net görememe durumu olarak bilinen hipermetropi göz kusurunda net görüş sağlamak amacıyla kullanılan mercek türü aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kalın kenarlı mercek",
+                        "Silindirik mercek",
+                        "İçbükey mercek",
+                        "İnce kenarlı mercek"
+                      ],
+                      "answer": 3,
+                      "explanation": "Hipermetropi: Yakını görememe kusuru olup ince kenarlı mercek kullanımı ile düzeltilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q40",
+                      "text": "Duyu organlarının sağlığını korumak büyük önem taşır. Okuma ve yazma sırasında göz sağlığını korumak için göz ile kitap arasında bırakılması gereken ideal uzaklık mesafesi yaklaşık ne kadar olmalıdır?",
+                      "options": [
+                        "5–10 cm",
+                        "10–15 cm",
+                        "20–35 cm",
+                        "50–70 cm"
+                      ],
+                      "answer": 2,
+                      "explanation": "Göz Sağlığı: Okuma sırasında göz ile kitap arasında 20–35 cm mesafe bırakılması göz sağlığının korunması için idealdir.",
+                      "year": null
+                    }
+                  ]
+                },
+                {
+                  "id": "t2oitug",
+                  "title": "Destek ve Hareket Sistemi",
+                  "objective": "Günlük yaşamda otobüste dengede durmaktan dik durmaya ve hareket etmeye kadar tüm fiziksel aktivitelerimizi gerçekleştirmemizi sağlayan temel yapı destek ve hareket sistemimizdir . Vücudumuza biçim ve destek sunan bu yapı; kemik, kıkırdak ve kas dokuları ile kemikleri birbirine bağlayan eklemlerin bütüncül bir uyum içinde çalışması esasına dayanır . Ders boyunca iskeletimizi oluşturan dokuların temel özelliklerini, kas ve eklem çeşitlerini, karşılaşılabilecek sistem rahatsızlıklarını ve sistem sağlığını korumak için yapılması gerekenleri genel hatlarıyla inceleyeceğiz . Bu konuyu tamamladığınızda, vücudunuzun hareket kabiliyetinin ardındaki yapıyı anlayacak ve destek ile hareket sisteminizin sağlığını korumak için nelere dikkat etmeniz gerektiğini öğreneceksiniz",
+                  "summary": {
+                    "type": "html",
+                    "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/secmeli_biyoloji1_2.webp\">"
+                  },
+                  "video": null,
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "text": "Kemik dokuyu oluşturan hücreler ve bu hücrelerin arasını dolduran organik ve inorganik maddelerden oluşan ara madde sırasıyla aşağıdakilerin hangisinde doğru verilmiştir?",
+                      "options": [
+                        "Osteosit – Osein",
+                        "Kondrosit – Kondrin",
+                        "Osteosit – Kondrin",
+                        "Kondrosit – Osein"
+                      ],
+                      "answer": 0,
+                      "explanation": "Osteosit ve Osein: Kemik doku hücrelerine osteosit, hücreler arası ara maddeye osein adı verilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q2",
+                      "text": "İnsan vücudunda yaşın ilerlemesine bağlı olarak kemiklerin daha sert ve kırılgan bir yapıya dönüşmesinin temel sebebi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kırmızı kemik iliği miktarının artması",
+                        "Kemikte kalsiyum ve fosfat tuzlarının birikme oranının artması",
+                        "Kollagen lif oranının kalsiyum tuzlarına göre yükselmesi",
+                        "Periost tabakasının tamamen ortadan kalkması"
+                      ],
+                      "answer": 1,
+                      "explanation": "İnorganik Tuz Birikimi: Yaş ilerledikçe kalsiyum ve fosfat gibi inorganik tuzların birikme oranı artarken organik madde oranı azalır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q3",
+                      "text": "Kemiğin dışını saran, yeni kemik hücrelerinin oluşumunu, kemiğin enine büyümesini ve kırılan kemiklerin onarımını sağlayan yapı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Havers kanalı",
+                        "Epifiz plak",
+                        "Periost",
+                        "Volkmann kanalı"
+                      ],
+                      "answer": 2,
+                      "explanation": "Periost: Kemik zarı olan periost, kemiğin enine büyümesini, yenilenmesini ve onarımını gerçekleştirir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q4",
+                      "text": "Aşağıdakilerden hangisi insan iskeletini oluşturan kemiklerin genel görevlerinden biri değildir?",
+                      "options": [
+                        "Vücuda şekil vermek ve desteklik sağlamak",
+                        "Kırmızı kemik iliğinde kan hücreleri üretmek",
+                        "Kalsiyum, fosfat ve magnezyum gibi mineralleri depolamak",
+                        "Sindirim enzimlerini salgılayarak besinleri kimyasal olarak sindirmek"
+                      ],
+                      "answer": 3,
+                      "explanation": "Kemik Görevleri: Kemikler destek sağlama, organları koruma, kan hücresi üretme ve mineral depolama görevi yapar; sindirim enzimi salgılamazlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q5",
+                      "text": "Sert (sıkı) kemik dokuda kan damarları ve sinirlerin geçtiği boyuna kanallara ve bu kanalları birbirine bağlayan yan kanallara ne ad verilir?",
+                      "options": [
+                        "Volkmann kanalı – Epifiz plak",
+                        "Havers kanalı – Volkmann kanalı",
+                        "Havers kanalı – Kırmızı ilik kanalı",
+                        "Osein kanalı – Kondrin kanalı"
+                      ],
+                      "answer": 1,
+                      "explanation": "Havers ve Volkmann Kanalları: Sert kemik dokuda boyuna uzanan kanallara Havers kanalı, bunları enine bağlayan yan kanallara Volkmann kanalı denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q6",
+                      "text": "Süngerimsi kemik doku ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+                      "options": [
+                        "Yalnızca uzun kemiklerin gövde kısmında yer alır.",
+                        "Yapısında Havers ve Volkmann kanalları düzenli sıralanmıştır.",
+                        "Gözenekli bir yapıya sahip olup bu gözeneklerin içi kırmızı kemik iliği ile doludur.",
+                        "Sarı kemik iliğinin üretildiği tek ana bölgedir."
+                      ],
+                      "answer": 2,
+                      "explanation": "Süngerimsi Kemik Doku: Süngerimsi kemik doku gözenekli yapıdadır ve gözeneklerinde kırmızı kemik iliği bulunur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q7",
+                      "text": "Uzun kemiklerin yapısında bulunan sarı kemik iliği ile ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
+                      "options": [
+                        "İçerisinde çok sayıda yağ hücresi bulunduğu için sarı renkte görünür.",
+                        "Yapısında akyuvar hücreleri üretilebilir.",
+                        "Uzun kemiklerin gövde kısmındaki ilik kanalında yer alır.",
+                        "Yassı ve kısa kemiklerin iç kısmındaki ilik kanalında bol miktarda bulunur."
+                      ],
+                      "answer": 3,
+                      "explanation": "Sarı Kemik İliği: Sarı kemik iliği ve ilik kanalı sadece uzun kemiklerde bulunur; yassı ve kısa kemiklerde bulunmaz.",
+                      "year": null
+                    },
+                    {
+                      "id": "q8",
+                      "text": "Bir bireyde ergenlik dönemi tamamlandıktan sonra kemiklerin boyca uzamasının durmasının temel nedeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kıkırdak yapıdaki epifiz plağın ergenlik sonunda kemikleşmesi",
+                        "Kırmızı kemik iliğinin tamamen sarı kemik iliğine dönüşmesi",
+                        "Periost tabakasının hücresel bölünme yeteneğini yitirmesi",
+                        "Eklem kıkırdağının tamamen aşınarak ortadan kalkması"
+                      ],
+                      "answer": 0,
+                      "explanation": "Epifiz Plak: Uzun kemiklerde boyca uzamayı sağlayan kıkırdak yapılı epifiz plak ergenlikten sonra kemikleştiği için boy uzaması durur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q9",
+                      "text": "Aşağıdaki kemik türü ve vücutta bulunduğu yer eşleştirmelerinden hangisi yanlıştır?",
+                      "options": [
+                        "Kafatası kemiği – Yassı kemik",
+                        "Omur kemiği – Düzensiz şekilli kemik",
+                        "Parmak kemikleri – Kısa kemik",
+                        "Uyluk kemiği – Uzun kemik"
+                      ],
+                      "answer": 2,
+                      "explanation": "Parmak Kemikleri: Parmak kemikleri uzun kemikler sınıfında yer alırken, bilek kemikleri kısa kemikler grubundadır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q10",
+                      "text": "Kıkırdak dokunun beslenmesi ve atık maddelerin uzaklaştırılması süreciyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+                      "options": [
+                        "Kıkırdak doku kılcal kan damarları açısından zengin bir dokudur.",
+                        "Kıkırdak hücreleri besin maddelerini doğrudan Havers kanallarından alır.",
+                        "Sinir lifleri sayesinde besin ihtiyacını beyne iletir.",
+                        "Kıkırdak dokuda kan damarı ve sinir bulunmaz, beslenme bağ dokudan difüzyonla gerçekleşir."
+                      ],
+                      "answer": 3,
+                      "explanation": "Kıkırdak Dokuda Difüzyon: Kıkırdak dokuda kan damarı bulunmaz; besin ve oksijen ihtiyacı bağ dokudan difüzyonla karşılanır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q11",
+                      "text": "Kıkırdak dokuyu oluşturan hücrelere ve kıkırdak dokunun ara maddesine verilen isimler aşağıdakilerin hangisinde doğru sıralanmıştır?",
+                      "options": [
+                        "Kondrosit – Kondrin",
+                        "Osteosit – Osein",
+                        "Kondrin – Kondrosit",
+                        "Osteosit – Kondrin"
+                      ],
+                      "answer": 0,
+                      "explanation": "Kondrosit ve Kondrin: Kıkırdak doku hücrelerine kondrosit, ara maddesine ise kondrin adı verilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q12",
+                      "text": "Saydam ve camsı bir görünüme sahip, yapısındaki kollagen lifler sayesinde basınca dayanıklı olan ve soluk borusu, burun ile eklem başlarında bulunan kıkırdak çeşidi hangisidir?",
+                      "options": [
+                        "Elastik kıkırdak",
+                        "Hiyalin kıkırdak",
+                        "Fibröz kıkırdak",
+                        "Sarı esnek kıkırdak"
+                      ],
+                      "answer": 1,
+                      "explanation": "Hiyalin Kıkırdak: Soluk borusu, burun, bronşlar ve eklem başlarında bulunan camsı görünümlü kıkırdak hiyalin kıkırdaktır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q13",
+                      "text": "Kulak kepçesi, kulak yolu, östaki borusu ve gırtlak kapağında (epiglotis) bulunan, esnek ve bükülebilir yapıdaki kıkırdak türü aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Hiyalin kıkırdak",
+                        "Sert kıkırdak",
+                        "Fibröz kıkırdak",
+                        "Elastik kıkırdak"
+                      ],
+                      "answer": 3,
+                      "explanation": "Elastik Kıkırdak: Kulak kepçesi ve gırtlak kapağı gibi yapılarda bükülebilirliği sağlayan kıkırdak türü elastik kıkırdaktır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q14",
+                      "text": "Omurlar arası disklerde ve diz kapağında bulunan, bol miktarda kollagen lif içerdiği için basınca ve çekmeye karşı en dayanıklı kıkırdak çeşidi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Fibröz kıkırdak",
+                        "Hiyalin kıkırdak",
+                        "Elastik kıkırdak",
+                        "Camsı kıkırdak"
+                      ],
+                      "answer": 0,
+                      "explanation": "Fibröz Kıkırdak: Omurlar arası disklerde yer alan ve basınca/çekmeye en dayanıklı kıkırdak çeşidi fibröz kıkırdaktır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q15",
+                      "text": "Kas hücresinin zarına, sitoplazmasına ve endoplazmik retikulumuna sırasıyla verilen özel isimler aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+                      "options": [
+                        "Sarkoplazma – Sarkolemma – Miyofibril",
+                        "Sarkolemma – Sarkoplazma – Sarkoplazmik retikulum",
+                        "Miyofibril – Sarkolemma – Sarkoplazma",
+                        "Sarkoplazmik retikulum – Miyozin – Aktin"
+                      ],
+                      "answer": 1,
+                      "explanation": "Kas Hücre Yapısı: Kas hücresi zarına sarkolemma, sitoplazmasına sarkoplazma, endoplazmik retikulumuna sarkoplazmik retikulum denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q16",
+                      "text": "Kas telciklerini (miyofibril) oluşturan protein yapılı iplikçiklerden ince ve kalın olanları sırasıyla aşağıdakilerin hangisinde verilmiştir?",
+                      "options": [
+                        "Miyozin – Aktin",
+                        "Osein – Kondrin",
+                        "Aktin – Miyozin",
+                        "Kolajen – Elastin"
+                      ],
+                      "answer": 2,
+                      "explanation": "Aktin ve Miyozin: Miyofibrillerdeki ince protein iplikçiklerine aktin, kalın olanlara ise miyozin denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q17",
+                      "text": "Çizgili kasların (iskelet kasları) çalışması ve özellikleri ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+                      "options": [
+                        "Somatik sinir sistemi kontrolünde istemli olarak çalışırlar ve çabuk yorulurlar.",
+                        "Otonom sinir sistemiyle istemsiz çalışırlar ve hiç yorulmazlar.",
+                        "Hücreleri tek çekirdekli ve mekik şekillidir.",
+                        "Düz kaslara göre daha yavaş ve ritmik kasılırlar."
+                      ],
+                      "answer": 0,
+                      "explanation": "Çizgili Kas Özellikleri: Çizgili kaslar somatik sinir kontrolünde istemli çalışır, hızlı hareket eder ve çabuk yorulurlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q18",
+                      "text": "Çizgili kasları iskelet kemiklerine bağlayan bağ dokudan oluşmuş özel yapılara ne ad verilir?",
+                      "options": [
+                        "Eklem kapsülü",
+                        "Tendon",
+                        "Epifiz plak",
+                        "Periost"
+                      ],
+                      "answer": 1,
+                      "explanation": "Tendon: İskelet kaslarının kemiklere bağlanmasını sağlayan bağ doku yapısına tendon denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q19",
+                      "text": "Düz kasların yapısı ve işleyişi hakkında verilen aşağıdaki bilgilerden hangisi yanlıştır?",
+                      "options": [
+                        "Hücreleri mekik şeklinde olup tek çekirdeklidir.",
+                        "Çalışması otonom sinir sistemi tarafından kontrol edilir.",
+                        "Mikroskop altında incelendiğinde belirgin açık ve koyu bantlar gösterir.",
+                        "Mide, bağırsak ve damar gibi iç organların yapısında bulunur."
+                      ],
+                      "answer": 2,
+                      "explanation": "Düz Kas Yapısı: Düz kas hücreleri mekik şeklinde ve tek çekirdekli olup mikroskop altında bantlı görünüm göstermezler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q20",
+                      "text": "Yapısal olarak çizgili kasa (enine bantlaşma gösterir), çalışma prensibi olarak düz kasa (istemsiz ve ritmik çalışır) benzeyen kas çeşidi hangisidir?",
+                      "options": [
+                        "İskelet kası",
+                        "Bacak kası",
+                        "Düz kas",
+                        "Kalp kası"
+                      ],
+                      "answer": 3,
+                      "explanation": "Kalp Kası: Kalp kası bantlı yapısıyla çizgili kasa, otonom sinirlerle istemsiz çalışmasıyla düz kasa benzer.",
+                      "year": null
+                    },
+                    {
+                      "id": "q21",
+                      "text": "Oynar eklemler ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+                      "options": [
+                        "Omuz, kalça, diz ve dirsek eklemleri oynar eklemlere örnektir.",
+                        "Vücutta hareketi en kısıtlı olan ve kemikleri tamamen birbirine kaynamış eklemlerdir.",
+                        "Kol ve bacaklarda yüksek hareket kabiliyeti sağlarlar.",
+                        "Kemik uçlarında sürtünmeyi önleyen eklem kıkırdağı bulunur."
+                      ],
+                      "answer": 1,
+                      "explanation": "Oynar Eklem: Oynar eklemler yüksek hareket serbestliğine sahip eklemlerdir; kısıtlı veya kaynamış değildirler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q22",
+                      "text": "Omurga üzerinde yer alan boyun ve bel omurları arasında bulunan eklem çeşidi ve bu eklemlerdeki aşınmayı önleyen yapı aşağıdakilerin hangisinde verilmiştir?",
+                      "options": [
+                        "Oynar eklem – Sarı ilik",
+                        "Oynamaz eklem – Periost",
+                        "Yarı oynar eklem – Kıkırdak diskler",
+                        "Oynamaz eklem – Tendon"
+                      ],
+                      "answer": 2,
+                      "explanation": "Yarı Oynar Eklem: Omurlar arasında sınırlı harekete sahip yarı oynar eklemler ve sürtünmeyi önleyen kıkırdak diskler bulunur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q23",
+                      "text": "Kafatası ve yüz kemikleri (alt çene hariç) arasında bulunan eklem çeşidi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Oynar eklem",
+                        "Yarı oynar eklem",
+                        "Tam oynar eklem",
+                        "Oynamaz eklem"
+                      ],
+                      "answer": 3,
+                      "explanation": "Oynamaz Eklem: Kafatası ve yüz kemikleri (alt çene hariç) hareketsiz yani oynamaz eklemlerle bağlıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q24",
+                      "text": "Vurma veya çarpma sonucu kemik bütünlüğünün bozulmasıyla oluşan rahatsızlıkta, özellikle omurga bölgesindeki şüphelerde hastanın kesinlikle hareket ettirilmemesinin nedeni nedir?",
+                      "options": [
+                        "Omuriliğin zarar görme ve felç oluşma riskinin bulunması",
+                        "Epifiz plağının enine büyümesini durdurma tehlikesi",
+                        "Kırmızı kemik iliğinin sarı kemik iliğine dönüşmesini önlemek",
+                        "Kan damarlarının Havers kanalından tamamen çekilmesi"
+                      ],
+                      "answer": 0,
+                      "explanation": "Omurga Kırıkları ve Felç: Omurga kırıklarında omurilik zedelenmesi felce yol açabileceğinden hasta tıbbi ekip gelene kadar hareket ettirilmemelidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q25",
+                      "text": "Oynar eklemi zorlayan bir hareket sonucu kemiklerin eklem yerinden ayrılmasıyla oluşan ve tıbbi müdahale olmadan kendiliğinden düzelmeyen durum hangisidir?",
+                      "options": [
+                        "Burkulma",
+                        "Menisküs yırtığı",
+                        "Çıkık",
+                        "Romatoid artrit"
+                      ],
+                      "answer": 2,
+                      "explanation": "Çıkık: Kemiklerin eklem yerinden çıkması durumudur ve uzman hekim müdahalesi gerektirir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q26",
+                      "text": "Eklemlerin çevresindeki bağların ani ve sert hareketler sonucu kısmen yırtılması durumuna ne ad verilir?",
+                      "options": [
+                        "Kırık",
+                        "Artroz",
+                        "Çıkık",
+                        "Burkulma"
+                      ],
+                      "answer": 3,
+                      "explanation": "Burkulma: Eklem çevresindeki bağların sert hareketle kısmen yırtılmasına burkulma denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q27",
+                      "text": "Diz ekleminde bulunan, üzerine binen ağırlığı dağıtma görevi üstlenen ve yırtılması durumunda dizde kilitlenme ile ağrıya yol açan kıkırdak yapı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Menisküs",
+                        "Epifiz plak",
+                        "Periost",
+                        "Tendon"
+                      ],
+                      "answer": 0,
+                      "explanation": "Menisküs: Dizde yükü dağıtan kıkırdak dokudur; yırtılması kilitlenme ve hareket kısıtlılığına neden olur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q28",
+                      "text": "Zamanla eklem kıkırdağının aşınması ve dökülerek altındaki kemik yüzeylerin ortaya çıkması sonucu gelişen, hareket sırasında kıtırtı sesine neden olan kireçlenme rahatsızlığının tıbbi adı nedir?",
+                      "options": [
+                        "Romatoid artrit",
+                        "Osteoartrit (Artroz)",
+                        "Menisküs",
+                        "Kemik kırığı"
+                      ],
+                      "answer": 1,
+                      "explanation": "Osteoartrit (Artroz): Eklem kıkırdağının aşınmasıyla kemik yüzeylerin ortaya çıkması ve sürtünmeyle ses yapması durumudur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q29",
+                      "text": "Özellikle el ve ayak bileği gibi küçük eklemleri tutan iltihaplı eklem rahatsızlığı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Menisküs yırtığı",
+                        "Osteoartrit",
+                        "Kalça çıkığı",
+                        "Romatoid artrit"
+                      ],
+                      "answer": 3,
+                      "explanation": "Romatoid Artrit: Eklemlerde meydana gelen iltihaplanmadır ve en yaygın olarak küçük eklemleri etkiler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q30",
+                      "text": "Destek ve hareket sisteminin sağlığını korumak için beslenmede özellikle hangi minerallerin ve vitaminin yeterli miktarda alınması gerekir?",
+                      "options": [
+                        "Kalsiyum, Fosfor ve D vitamini",
+                        "Sodyum, Potasyum ve C vitamini",
+                        "İyot, Çinko ve B12 vitamini",
+                        "Demir, Kükürt ve A vitamini"
+                      ],
+                      "answer": 0,
+                      "explanation": "Kalsiyum, Fosfor ve D Vitamini: Kemik ve kas sağlığı için kalsiyum ve fosfor mineralleri ile D vitamini tüketimi esastır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q31",
+                      "text": "Kemik dokudaki osteosit adı verilen kemik hücreleri besin ve oksijeni doğrudan hangi yapı içerisindeki kan damarlarından alırlar?",
+                      "options": [
+                        "Periost zarından",
+                        "Havers kanalından",
+                        "Epifiz plağından",
+                        "Eklem kapsülünden"
+                      ],
+                      "answer": 1,
+                      "explanation": "Havers Kanalı Beslenmesi: Sert kemik dokudaki osteositler besin ve oksijeni Havers kanalındaki kan damarlarından sağlarlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q32",
+                      "text": "Gövdesindeki ilik kanalında bol miktarda yağ hücresi içeren sarı kemik iliği bulunan kemik çeşidi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Yassı kemik",
+                        "Kısa kemik",
+                        "Uzun kemik",
+                        "Düzensiz kemik"
+                      ],
+                      "answer": 2,
+                      "explanation": "Sarı İlik ve Uzun Kemik: Sarı kemik iliği yalnız uzun kemiklerin gövde bölümünde bulunan ilik kanalında yer alır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q33",
+                      "text": "İnsan vücudundaki kas kütlesinin yaklaşık %80'ini oluşturan ve somatik sinirlerle istemli kontrol edilen kas türü hangisidir?",
+                      "options": [
+                        "Çizgili kas (İskelet kası)",
+                        "Düz kas",
+                        "Kalp kası",
+                        "Mide kası"
+                      ],
+                      "answer": 0,
+                      "explanation": "Çizgili Kas Kütlesi: Toplam kas kütlesinin yaklaşık %80'ini oluşturan istemli kaslar çizgili kaslardır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q34",
+                      "text": "Yapısında elastik lifler bulunduran, bükülebilir özellikteki elastik kıkırdak aşağıdaki organların hangisinde yer almaz?",
+                      "options": [
+                        "Kulak kepçesi",
+                        "Omurlar arası diskler",
+                        "Östaki borusu",
+                        "Epiglotis (Gırtlak kapağı)"
+                      ],
+                      "answer": 1,
+                      "explanation": "Elastik Kıkırdak Dağılımı: Omurlar arası disklerde elastik kıkırdak değil, fibröz kıkırdak bulunur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q35",
+                      "text": "Kas liflerinde bulunan ince aktin iplikçikleri ile kalın miyozin iplikçiklerinin mikroskop altındaki ışığı kırma durumları ile ilgili hangisi doğrudur?",
+                      "options": [
+                        "Aktin ve miyozin ışığı eşit kırarak düz görünüm oluşturur.",
+                        "Aktin ışığı çok kırarak koyu, miyozin az kırarak açık görünür.",
+                        "Aktin ışığı az kırarak açık, miyozin ışığı çok kırarak koyu görünür.",
+                        "Aktin ve miyozin mikroskopta hiç görünmez."
+                      ],
+                      "answer": 2,
+                      "explanation": "Bantlaşma Mekanizması: İnce aktin ışığı az kırarak açık renkli, kalın miyozin ışığı çok kırarak koyu renkli görünür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q36",
+                      "text": "Yaşlılık döneminde kırıkların daha geç iyileşmesi ve kemiklerin daha kolay kırılması kemik dokudaki hangi değişimle açıklanır?",
+                      "options": [
+                        "Su oranının yükselmesi",
+                        "Kırmızı kemik iliğinin sürekli çoğalması",
+                        "Organik madde oranının artması",
+                        "Organik madde oranının azalıp inorganik tuzların birikiminin artması"
+                      ],
+                      "answer": 3,
+                      "explanation": "Yaşlılıkta Kemik Değişimi: Yaş ilerledikçe organik maddeler azalır, inorganik tuzların birikmesi kemiği daha kırılgan yapar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q37",
+                      "text": "İnsanda iç organların (mide, bağırsak, damarlar) duvarında bulunan ve otonom sinir sistemiyle istemsiz çalışan kas türü hangisidir?",
+                      "options": [
+                        "Düz kas",
+                        "Çizgili kas",
+                        "Kalp kası",
+                        "İskelet kası"
+                      ],
+                      "answer": 0,
+                      "explanation": "Düz Kas ve İç Organlar: İç organların yapısında mekik şekilli, tek çekirdekli ve istemsiz çalışan düz kaslar yer alır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q38",
+                      "text": "Kemiğin dışındaki periost zarının görevleri arasında aşağıdakilerden hangisi yer almaz?",
+                      "options": [
+                        "Kemiğin enine büyümesini sağlamak",
+                        "Kemiğin boyca uzamasını sağlamak",
+                        "Yeni kemik hücrelerinin oluşumunu sağlamak",
+                        "Kırılan kemiklerin onarımını gerçekleştirmek"
+                      ],
+                      "answer": 1,
+                      "explanation": "Periost ve Epifiz Plak: Periost enine büyüme ve onarımı üstlenir; boyca uzamadan epifiz plak sorumludur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q39",
+                      "text": "Kalp kası ile ilgili verilen ifadelerden hangisi yanlıştır?",
+                      "options": [
+                        "Mikroskopta dallanmış ve bantlı bir yapı gösterir.",
+                        "İstem dışı çalıştığı için otonom sinirlerle kontrol edilir.",
+                        "Çalışma prensibi bakımından çizgili kas gibi istemli çalışır ve çabuk yorulur.",
+                        "Sürekli ve ritmik çalıştığı için bol sayıda mitokondri içerir."
+                      ],
+                      "answer": 2,
+                      "explanation": "Kalp Kası Çalışması: Kalp kası istemsiz (otonom) çalışır ve yorulmaz; çalışma ilkesi yönüyle düz kasa benzer.",
+                      "year": null
+                    },
+                    {
+                      "id": "q40",
+                      "text": "Destek ve hareket sisteminin sağlığını korumak amacıyla yapılan aşağıdaki davranışlardan hangisi yanlıştır?",
+                      "options": [
+                        "Yaşa ve sağlık durumuna uygun spor ve egzersiz yapmak",
+                        "Vücudu dik pozisyonda tutmaya özen göstermek",
+                        "Dengeli beslenerek protein, kalsiyum ve D vitamini almak",
+                        "İskelete binen yükü artırmak için aniden ağır yükler kaldırmak"
+                      ],
+                      "answer": 3,
+                      "explanation": "Sistem Sağlığı ve Ağır Yük: Ağır yük kaldırmak ve zorlayıcı hareketler yapmak iskelet ve kas sağlığına zararlıdır.",
+                      "year": null
+                    }
+                  ]
+                },
+                {
+                  "id": "tlyzvoe",
+                  "title": "Sindirim Sistemi",
+                  "objective": "Tükettiğimiz besinlerin vücudumuzda enerjiye dönüşmesini ve hücrelerimiz tarafından kullanılabilmesini sağlayan sindirim sistemi, yaşamsal faaliyetlerimizin sürdürülebilmesinde temel bir role sahiptir . Temelde besinlerin yapı taşlarına kadar parçalanması süreci olan sindirim; mekanik ve kimyasal yöntemlerle gerçekleşerek ihtiyaç duyulan maddelerin hücresel düzeyde kullanılmasına imkân tanır . Bu derste; ağızdan başlayan sindirim kanalını, sürece katkı sağlayan yardımcı organları, besin emilimini ve sistem sağlığını koruma yollarını genel hatlarıyla keşfedeceğiz . Dersin sonunda, sindirim sisteminin organ yapısını, işleyiş mantığını ve bu sistemin sağlığını korumak için dikkat edilmesi gereken hususları öğrenmiş olacaksınız.",
+                  "summary": {
+                    "type": "html",
+                    "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/secmeli_biyoloji1_3.webp\">"
+                  },
+                  "video": null,
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "text": "İnsan vücuduna alınan besinlerin hücre içine alınarak enerji üretiminde kullanılabilmesi için yapı taşlarına ayrılması gerekir. Bu süreçte besinlerin fiziksel olarak küçük parçalara bölünmesi mekanik sindirim, enzimler yardımıyla monomerlerine parçalanması ise kimyasal sindirim olarak adlandırılır. Buna göre, besinlerin çiğnenerek küçük parçalara ayrılması ve enzimlerin etki yüzeyinin artırılması süreci aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Mekanik sindirim",
+                        "Kimyasal sindirim",
+                        "Hücresel solunum",
+                        "Besin emilimi"
+                      ],
+                      "answer": 0,
+                      "explanation": "Mekanik Sindirim: Besinlerin fiziksel olarak küçük parçalara ayrılarak enzimlerin etki yüzeyinin genişletilmesi sürecidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q2",
+                      "text": "Yemek borusu yutak ile mide arasında yer alan kaslı bir organdır. Başlangıcındaki kaslar çizgili kas yapısında olduğu için yutma olayı istemli başlar. Yemek borusunun devam eden kısmında ise istemsiz çalışan düz kaslar bulunur. Yemek borusunda besinlerin mideye doğru ilerlemesini sağlayan bu ritmik kasılma ve gevşeme hareketlerine ne ad verilir?",
+                      "options": [
+                        "Segmentasyon hareketi",
+                        "Peristaltik hareket",
+                        "Emme hareketi",
+                        "Fagositoz hareketi"
+                      ],
+                      "answer": 1,
+                      "explanation": "Peristaltik Hareket: Düz kasların ritmik kasılıp gevşemesiyle besinlerin sindirim kanalında ilerletilmesini sağlayan istemsiz harekettir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q3",
+                      "text": "Mide, yemek borusu ile ince bağırsak arasında kalan torba şeklinde bir organdır. Midenin yemek borusuyla birleştiği üst kısma mide ağzı (kardia), ince bağırsak ile birleştiği alt kısma ise mide kapısı (pilor) denir. Bu kapakçık yapılar besinlerin ters yöne geçişini engeller. Midede sindirilen besinlerin ince bağırsağa geçişini kontrol eden ve geri dönüşü engelleyen yapı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kardia",
+                        "Periton",
+                        "Pilor",
+                        "Çekum"
+                      ],
+                      "answer": 2,
+                      "explanation": "Pilor (Mide Kapısı): Midenin ince bağırsak ile birleştiği yerde bulunan ve kimusun ince bağırsağa geçişini düzenleyen kapakçık yapısıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q4",
+                      "text": "Mideye ulaşan besinler, midenin enine, boyuna ve çapraz yerleşmiş düz kaslarının kasılıp gevşemesiyle mekanik olarak karıştırılır. Bu esnada mukoza tabakasından salgılanan mide öz suyu ile birleşen besinler asidik ve bulamaç kıvamında bir karışım oluşturur. Midede oluşan bu asidik bulamaç yapısına ne ad verilir?",
+                      "options": [
+                        "Kimüs (Şilus)",
+                        "Mukus",
+                        "Safra",
+                        "Kimus"
+                      ],
+                      "answer": 3,
+                      "explanation": "Kimus: Besinlerin midede düz kasların çalkalama hareketi ve mide öz suyu ile karışarak oluşturduğu asidik bulamaçtır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q5",
+                      "text": "Mide öz suyunda hidroklorik asit (HCl), mukus ve inaktif durumda olan pepsinojen enzimi bulunur. HCl, midenin pH değerini yaklaşık 2 seviyesine düşürür. Kuvvetli bir asit olan HCl'nin mide öz suyundaki temel işlevlerinden biri pepsinojen enzimini aktifleştirmektir. HCl etkisiyle pepsinojenin aktifleştirmesi sonucu protein sindiriminde görev alan hangi aktif enzim oluşur?",
+                      "options": [
+                        "Amilaz",
+                        "Pepsin",
+                        "Lipaz",
+                        "Tripsin"
+                      ],
+                      "answer": 1,
+                      "explanation": "Pepsin Enzimi: Midede pasif haldeki pepsinojenin hidroklorik asit (HCl) ile aktifleştirilmesi sonucu oluşan ve proteinlerin sindirimini başlatan aktif enzimdir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q6",
+                      "text": "Bir insanın lezzetli bir yemeği görmesi, koklaması veya besinin mide duvarına temas etmesi otonom sinir sistemine ait vagus sinirini uyarır. Uarılan vagus siniri mide bezlerini harekete geçirerek kan dolaşımına bir hormon salgılatır. Kan yoluyla tekrar mideyi uyararak mide öz suyu salgısını artıran bu hormon aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Gastrin",
+                        "Sekretin",
+                        "Kolesistokinin",
+                        "İnsülin"
+                      ],
+                      "answer": 0,
+                      "explanation": "Gastrin Hormonu: Vagus sinirinin uyarılmasıyla mide bezlerinden kana salgılanan ve mide öz suyu üretimini artıran hormondur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q7",
+                      "text": "İnce bağırsak yaklaşık 7,5 metre uzunluğunda olup besinlerin kimyasal sindiriminin tamamlandığı ve emilimin yoğun gerçekleştiği organdır. İnce bağırsak sırasıyla üç bölümden oluşur: onikiparmak bağırsağı (duodenum), boş bağırsak (jejenum) ve kıvrımlı bağırsak (ileum). İnce bağırsağın karaciğer ve pankreastan gelen salgıların döküldüğü ilk bölümü aşağıdakilerden hangisidir?",
+                      "options": [
+                        "İleum",
+                        "Jejenum",
+                        "Kolon",
+                        "Duodenum"
+                      ],
+                      "answer": 3,
+                      "explanation": "Duodenum (Onikiparmak Bağırsağı): Mideden hemen sonra gelen, karaciğer ve pankreas salgılarının döküldüğü ince bağırsağın ilk bölümüdür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q8",
+                      "text": "İnce bağırsağın iç yüzeyini kaplayan mukoza tabakası, sindirilmiş besin monomerlerinin emilimini kolaylaştırmak amacıyla bağırsak boşluğuna doğru parmak şeklinde kıvrımlar yapar. Bu kıvrımlara villus denir. Villusları oluşturan epitel hücrelerinin bağırsak boşluğuna bakan yüzeyinde ise mikrovillus adı verilen sitoplazmik uzantılar yer alır. İnce bağırsaktaki villus ve mikrovillusların temel biyolojik görevi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Mekanik sindirimi gerçekleştirmek",
+                        "Asidik kimusu nötralize etmek",
+                        "Emilim yüzey alanını artırmak",
+                        "Sindirim hormonlarını salgılamak"
+                      ],
+                      "answer": 2,
+                      "explanation": "Emilim Yüzeyi: Villus ve mikrovilluslar, ince bağırsağın iç yüzey alanını yaklaşık 600 kat genişleterek besin maddelerinin emilimini maksimum seviyeye çıkarır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q9",
+                      "text": "Mideden gelen asidik özellikteki kimus onikiparmak bağırsağına ulaştığında, bağırsak hücresinden sekretin ve kolesistokinin hormonları kana salgılanır. Sekretin hormonu karaciğeri safra üretimi için uyarırken, pankreası da bikarbonat iyonları (HCO3-) salgılaması için uyarır. Pankreastan salgılanan bikarbonat iyonlarının ince bağırsaktaki temel işlevi nedir?",
+                      "options": [
+                        "Asidik ortamı nötralize ederek pH'ı düzenlemek",
+                        "Yağların kimyasal sindirimini gerçekleştirmek",
+                        "Proteinleri küçük peptitlere parçalamak",
+                        "İnce bağırsak hareketlerini tamamen durdurmak"
+                      ],
+                      "answer": 0,
+                      "explanation": "Sekretin ve Bikarbonat: Bikarbonat iyonları, mideden gelen kuvvetli asidik kimusu nötralize ederek ince bağırsak pH'ını enzimlerin çalışabileceği ortama getirir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q10",
+                      "text": "Besin maddeleri onikiparmak bağırsağına girdiğinde bağırsak epiteli tarafından kolesistokinin hormonu salgılanır. Bu hormon kan yoluyla hedef organlara taşınır. Kolesistokinin hormonunun etkisiyle safra kesesi kasılarak depolanan safrayı kanala boşaltırken, pankreas da sindirim enzimlerini üretip ince bağırsağa salgılar. Buna göre kolesistokinin hormonu aşağıdaki organlardan hangisini uyararak safra salgısının bağırsağa dökülmesini sağlar?",
+                      "options": [
+                        "Mide",
+                        "Karaciğer",
+                        "Safra kesesi",
+                        "Tükürük bezi"
+                      ],
+                      "answer": 2,
+                      "explanation": "Kolesistokinin Hormonu: Safra kesesinin kasılmasını sağlayarak depolanmış safranın onikiparmak bağırsağına boşaltılmasını uyaran hormondur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q11",
+                      "text": "İnce bağırsaktan sonra gelen kalın bağırsak yaklaşık 1-1,5 metre uzunluğundadır. Kalın bağırsak üç temel bölümden oluşur: İnce bağırsakla birleştiği başlangıç kısmı çekum (kör bağırsak), ortadaki geniş çerçeve oluşturan kolon ve dışarı açılan son kısım rektum (düz bağırsak). Çekum bölgesinde yer alan parmak şeklindeki küçük çıkıntının iltihaplanmasıyla oluşan rahatsızlık hangisidir?",
+                      "options": [
+                        "Gastrit",
+                        "Ülser",
+                        "Hemoroit",
+                        "Apandisit"
+                      ],
+                      "answer": 3,
+                      "explanation": "Apandisit: Kör bağırsakta (çekum) bulunan parmak şeklindeki apandis çıkıntısının iltihaplanması sonucu ortaya çıkan hastalıktır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q12",
+                      "text": "Kalın bağırsak, ince bağırsaktan farklı bir yapısal ve işlevsel özelliğe sahiptir. Kalın bağırsağın mukoza tabakasında villuslar ve sindirim enzimi üreten hücreler bulunmaz. Bu nedenle kalın bağırsak içerisinde kimyasal sindirim olayı gerçekleşmez. Buna göre, aşağıdakilerden hangisi kalın bağırsağın temel görevlerinden biridir?",
+                      "options": [
+                        "Proteinlerin ve karbonhidratların enzimatik sindirimi",
+                        "Su, mineral ve B-K vitaminlerinin emilimi",
+                        "Safra tuzlarının ve mide asidinin üretilmesi",
+                        "Besin monomerlerinin lenf kılcallarına taşınması"
+                      ],
+                      "answer": 1,
+                      "explanation": "Kalın Bağırsak Görevleri: Sindirilmeyen atıklardaki suyun, safra tuzlarının ve yararlı bakterilerce üretilen B ve K vitaminlerinin emilimini sağlamaktır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q13",
+                      "text": "Karaciğer hücreleri tarafından üretilen ve safra kesesinde depolanan safra salgısı; su, safra tuzları, kolesterol, yağ asitleri ve bilirubinden oluşur. Safranın içeriğinde kesinlikle sindirim enzimi yer almaz. Buna göre safranın yağlar üzerindeki etkisi ile ilgili aşağıdakilerden hangisi doğrudur?",
+                      "options": [
+                        "Yağları küçük damlacıklara ayırarak mekanik sindirim yapması",
+                        "Yağları yağ asidi ve gliserole kadar kimyasal olarak parçalaması",
+                        "Yağların ince bağırsakta emilimini tamamen engellemesi",
+                        "Mide öz suyunun asitliğini artırarak peptit bağlarını koparması"
+                      ],
+                      "answer": 0,
+                      "explanation": "Safra Salgısı: Enzim içermediği için kimyasal sindirim yapmaz; yağları fiziksel olarak küçük damlacıklara bölerek mekanik sindirim sağlar ve lipazın etki yüzeyini artırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q14",
+                      "text": "Karaciğer vücudun en büyük metabolik organlarından biridir. Proteinlerin hücrelerde yıkımı veya amino asit metabolizması sonucunda oldukça zehirli bir atık madde olan amonyak (NH3) açığa çıkar. Karaciğer hücreleri bu zehirli maddeyi daha az zararlı bir bileşiğe dönüştürerek böbreklerden atılmasına yardımcı olur. Karaciğerde amonyağın dönüştürüldüğü bu bileşik aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Glikojen",
+                        "Fibrinojen",
+                        "Üre",
+                        "Bilirubin"
+                      ],
+                      "answer": 2,
+                      "explanation": "Üre Sentezi: Karaciğer, protein metabolizması sonucu oluşan yüksek derecede zehirli amonyağı daha az zararlı olan üreye dönüştürür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q15",
+                      "text": "Karaciğer, sindirim sistemine yardımcı olmanın yanı sıra vücut iç dengesinin korunmasında hayati rollere sahiptir. Kandaki glikoz fazlasını glikojene dönüştürerek depolar, gerektiğinde tekrar glikoza çevirip kana verir. Ayrıca bazı vitamin türlerini bünyesinde depolama kapasitesine sahiptir. Aşağıdaki vitamin çiftlerinden hangileri karaciğerde depolanan yağda eriyen vitaminlerdendir?",
+                      "options": [
+                        "B ve C vitaminleri",
+                        "A ve D vitaminleri",
+                        "B ve K vitaminleri",
+                        "C ve D vitaminleri"
+                      ],
+                      "answer": 1,
+                      "explanation": "Karaciğerde Vitamin Depolanması: Karaciğer, yağda eriyen A, D, E ve K vitaminlerini depolar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q16",
+                      "text": "Pankreas, mide ile onikiparmak bağırsak arasında yer alan yaklaşık 75-80 gram ağırlığında yaprak şeklinde bir organdır. Pankreas hem kan dolaşımına hormon salgıladığı hem de sindirim kanalına enzim içerikli pankreas öz suyunu döktüğü için karma bez olarak tanımlanır. Pankreasın kan şekerini düzenlemek amacıyla kana salgıladığı hormonlar hangileridir?",
+                      "options": [
+                        "Gastrin ve Sekretin",
+                        "Pepsin ve Lipaz",
+                        "Kolesistokinin ve Eritropoietin",
+                        "İnsülin ve Glukagon"
+                      ],
+                      "answer": 3,
+                      "explanation": "Pankreas Hormonları: Pankreas iç salgı bezi olarak kan şekerini düzenleyen insülin ve glukagon hormonlarını kana salgılar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q17",
+                      "text": "İnsanlarda tükürük bezi kulak altı, çene altı ve dil altı olmak üzere üç çift olarak bulunur. Tükürük salgısının pH değeri 6-7 arasında olup nötr özellik gösterir. Tükürük içeriğinde su, iyonlar, mukus ve sindirim enzimleri yer alır. Ağızda tükürük salgısı sayesinde kimyasal sindirimi ilk başlayan besin grubu aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Karbonhidratlar",
+                        "Proteinler",
+                        "Yağlar",
+                        "Vitaminler"
+                      ],
+                      "answer": 0,
+                      "explanation": "Tükürük ve Karbonhidrat Sindirimi: Tükürük içinde bulunan amilaz enzimi sayesinde karbonhidratların kimyasal sindirimi ağızda başlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q18",
+                      "text": "Yetişkin bir insanda günde ortalama 1000-1500 mL tükürük üretilir. Tükürük ağız içinin nemli kalmasını, besinlerin kayganlaşmasını ve ağız hijyenini sağlar. Tükürüğün pH değerinin yükselmesi (bazikleşmesi) durumunda tükürük yapısındaki kalsiyum ve fosfor gibi mineraller çökelmeye başlar. Bu minerallerin diş yüzeyinde çökelmesi sonucu hangi yapı oluşur?",
+                      "options": [
+                        "Mide ülseri",
+                        "Diş taşları",
+                        "Aft ve uçuk",
+                        "Dil iltihabı"
+                      ],
+                      "answer": 1,
+                      "explanation": "Diş Taşları: Tükürük pH'sının yükselmesi sonucu kalsiyum ve fosfor maddelerinin diş yüzeyinde çökmesiyle diş taşları meydana gelir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q19",
+                      "text": "Sindirim sistemi organlarının yapısında veya kapakçık mekanizmalarında bozukluklar meydana gelebilir. Mide ağzında (kardia) bulunan kasların tam kapanmaması veya gevşemesi sonucunda midedeki asitli kimus içeriğinin yemek borusuna geri kaçması durumuna ne ad verilir?",
+                      "options": [
+                        "Gastrit",
+                        "Ülser",
+                        "Reflü",
+                        "Hemoroit"
+                      ],
+                      "answer": 2,
+                      "explanation": "Reflü: Mide içeriğinin veya mide asidinin yemek borusuna geri kaçması sonucu yemek borusunda yanma ve tahrişe yol açan rahatsızlıktır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q20",
+                      "text": "Mide veya onikiparmak bağırsağı iç yüzeyindeki koruyucu mukus tabakasının tahrip olması sonucu organ duvarında yaralar meydana gelir. Uzun süreli aşırı asit salgısı, bazı ilaçların kullanımı ve özellikle Helicobacter pylori adlı bakterinin neden olduğu enfeksiyon bu doku hasarını tetikler. Sindirim kanalında oluşan bu yaralı rahatsızlık aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Hemoroit",
+                        "İshal",
+                        "Kabızlık",
+                        "Ülser"
+                      ],
+                      "answer": 3,
+                      "explanation": "Ülser: Mide ya da onikiparmak bağırsağı mukoza tabakasının Helicobacter pylori bakterisi veya yüksek asit nedeniyle tahrip olmasıyla oluşan yaralardır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q21",
+                      "text": "Kalın bağırsağın dışarıya açılan ve dışkılama kontrolünü sağlayan son kısmına anüs denir. Anüs bölgesinde yer alan toplardamarların genişlemesi, şişmesi ve varisleşmesi sonucu ağrı veya kanamayla seyreden sindirim sistemi rahatsızlığı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Gastrit",
+                        "Reflü",
+                        "Hemoroit",
+                        "Ülser"
+                      ],
+                      "answer": 2,
+                      "explanation": "Hemoroit: Anüs bölgesindeki damarsal yapıların genişlemesi ve varisleşmesiyle ortaya çıkan rahatsızlıktır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q22",
+                      "text": "Sindirim sisteminin sağlıklı yapısının korunmasında beslenme alışkanlıkları ve sıvı alımı kritik rol oynar. Yetersiz su tüketildiğinde kalın bağırsakta atıklardan aşırı su emilir ve bağırsak hareketleri yavaşlar. Su eksikliğinde kalın bağırsak hareketlerinin yavaşlaması sonucu en sık karşılaşılan sindirim sorunu hangisidir?",
+                      "options": [
+                        "Kabızlık ve şişkinlik",
+                        "İshal ve sıvı kaybı",
+                        "Mide ülseri",
+                        "Diş çürümesi"
+                      ],
+                      "answer": 0,
+                      "explanation": "Su Tüketimi: Yeterince su içilmediğinde kalın bağırsak hareketleri yavaşlar, bu durum şişkinlik ve kabızlığa yol açar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q23",
+                      "text": "Tam tahıllı gıdalar, sebze ve meyveler lif (posa) açısından oldukça zengindir. İnsan vücudu lifleri sindiremez ancak lifler bağırsak içeriğinin hacmini artırır, suda tutunarak dışkıyı yumuşatır ve kalın bağırsak peristaltik hareketlerini hızlandırır. Buna göre günlük diyette lifli gıdaların yeterince bulunması öncelikle hangi durumu engeller?",
+                      "options": [
+                        "Protein sindirimini",
+                        "Ağızda tükürük salgısını",
+                        "Midede gastrin hormonunu",
+                        "Kabızlık oluşumunu"
+                      ],
+                      "answer": 3,
+                      "explanation": "Lifli Gıdalar: Lif dışkıda su tutulmasını sağlayıp bağırsak hareketlerini artırarak kabızlığı önler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q24",
+                      "text": "Yiyeceklerin hijyenik koşullarda hazırlanması sindirim sağlığı için gereklidir. İyi yıkanmamış sebze ve meyvelerin tüketilmesiyle tifo, kolera ve dizanteri gibi hastalık etkeni mikroorganizmalar vücuda girerek bağırsak enfeksiyonlarına sebep olur. Bu tür enfeksiyonların önlenmesi için gıda tüketiminde dikkat edilmesi gereken temel kural nedir?",
+                      "options": [
+                        "Gıdaları yüksek yağda kızartmak",
+                        "Sebze ve meyveleri bol su ile yıkamak",
+                        "Yiyeceklere katkı maddeleri eklemek",
+                        "Yalnızca işlenmiş şarküteri ürünleri yemek"
+                      ],
+                      "answer": 1,
+                      "explanation": "Gıda Hijyeni: Sebze ve meyvelerin bol su ile yıkanarak tüketilmesi enfeksiyon yapıcı bakteri ve parazitlerin bulaşmasını engeller.",
+                      "year": null
+                    },
+                    {
+                      "id": "q25",
+                      "text": "Hamburger, pizza ve kızartılmış ürünler gibi hızlı hazırlanan fast food tarzı gıdalar yüksek oranda yağ ve katkı maddesi içerirken bağırsakların ihtiyaç duyduğu lifi içermez. Posasız ve yüksek yağlı fast food ağırlıklı beslenen bireylerde uzun vadede hangi ciddi hastalık riski artış gösterir?",
+                      "options": [
+                        "Diş taşı oluşumu",
+                        "Reflü önlenmesi",
+                        "B ve K vitamini fazlalığı",
+                        "Bağırsak kanseri"
+                      ],
+                      "answer": 3,
+                      "explanation": "Fast Food Zararları: Posasız, katkı maddeli ve yüksek yağlı beslenme alışkanlığı bağırsak kanseri riskini belirgin şekilde artırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q26",
+                      "text": "Gazlı ve asitli içecekler yüksek miktarda asit, şeker ve kafein içerir. Yüksek asit oranı mideyi uyararak reflü ve ülser riskini artırır. Bu içeceklerde bulunan kafein maddesinin vücuttaki mineral emilimine etkisi ile ilgili aşağıdakilerden hangisi doğrudur?",
+                      "options": [
+                        "Demirin emilimini azaltarak demir eksikliğine yol açması",
+                        "Kalsiyumun emilimini katkat artırması",
+                        "B12 vitamininin böbrekten atılmasını engellemesi",
+                        "Sodyumun hücre içine girmesini sağlaması"
+                      ],
+                      "answer": 0,
+                      "explanation": "Asitli İçecekler ve Kafein: Asitli içeceklerdeki kafein, bağırsaklardan demir emilimini azaltarak demir eksikliği anemisine zemin hazırlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q27",
+                      "text": "İnsan kalın bağırsağında yaklaşık 500 farklı türde katrilyonlarca yararlı mikroorganizma yaşar. Bu mikroorganizma topluluğuna bağırsak florası denir. Sağlıklı bir bağırsak florasının vücuda sağladığı faydalar arasında aşağıdakilerden hangisi yer almaz?",
+                      "options": [
+                        "Sindirilemeyen gıdaların parçalanmasına yardım etme",
+                        "B ve K vitaminlerini sentezleme",
+                        "Midede hidroklorik asit (HCl) salgılama",
+                        "Zararlı bakterilerin çoğalmasını baskılama"
+                      ],
+                      "answer": 2,
+                      "explanation": "Bağırsak Florası: Kalın bağırsakta bulunur, vitamin sentezler ve zararlı bakterileri baskılar; mide asidi (HCl) salgılamak ise mide hücrelerinin görevidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q28",
+                      "text": "Mide ve diğer karın organlarının dış yüzeyi bağ doku ile kaplıdır. Bu bağ dokunun en dış kısmı periton adı verilen ince bir zar ile örtülüdür. Periton zarının salgıladığı sıvının temel işlevi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Proteinlerin kimyasal sindirimini başlatmak",
+                        "Organın dış yüzeyini kayganlaştırarak sürtünmeye karşı korumak",
+                        "Mide iç yüzeyini HCl asidinden korumak",
+                        "Onikiparmak bağırsağına safra salgılamak"
+                      ],
+                      "answer": 1,
+                      "explanation": "Periton Zarı: Mide ve karın organlarının dışını kaplayarak salgıladığı sıvı sayesinde organların birbirine sürtünmesini ve zarar görmesini engeller.",
+                      "year": null
+                    },
+                    {
+                      "id": "q29",
+                      "text": "Canlıların yaşamlarını sürdürebilmeleri için enerjiye ihtiyaçları vardır. Besin maddeleri büyük polimer moleküller halinde alındığında hücre zarından doğrudan geçemez. Besinlerin hücre zarından geçebilecek yapı taşlarına kadar parçalanması sürecine sindirim denir. Hücre içine alınan bu besin monomerleri öncelikle hangi biyolojik süreçte kullanılır?",
+                      "options": [
+                        "Safra sentezinde",
+                        "Dışkı oluşumunda",
+                        "Hücresel solunuma katılarak ATP enerjisi üretiminde",
+                        "Diş minesi yapımında"
+                      ],
+                      "answer": 2,
+                      "explanation": "Sindirim Amacı: Besinleri yapı taşlarına ayırıp hücre içine alarak hücresel solunum tepkimelerinde enerji (ATP) üretmektir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q30",
+                      "text": "Ağız boşluğunda yer alan dişler, besinleri kesme, koparma ve öğütme işlevlerini üstlenir. Dişler sayesinde besinler fiziksel olarak daha küçük parçalara bölünür. Dişlerin gerçekleştirdiği bu mekanik sindirim sürecinin temel amacı nedir?",
+                      "options": [
+                        "Sindirim enzimlerinin etki yüzeyini artırmak",
+                        "Besinleri kimyasal olarak monomerlerine dönüştürmek",
+                        "Tükürük pH'sını nötrden asidike düşürmek",
+                        "Mide gastrin hormonu salgısını durdurmak"
+                      ],
+                      "answer": 0,
+                      "explanation": "Dişler ve Mekanik Sindirim: Besinleri fiziksel parçalara ayırarak enzimlerin temas edeceği substrat yüzeyini genişletir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q31",
+                      "text": "Mide öz suyunda proteinleri sindiren pepsin enzimi ve pH'ı 2 olan kuvvetli hidroklorik asit (HCl) bulunur. Buna rağmen mide kendi hücresel yapısını bu yakıcı asit ve sindirici enzimden korur. Mide iç yüzeyini kaplayarak mide hücrelerinin HCl ve pepsinden zarar görmesini engelleyen koruyucu salgı maddesi hangisidir?",
+                      "options": [
+                        "Safra",
+                        "Bikarbonat",
+                        "Pepsinojen",
+                        "Mukus"
+                      ],
+                      "answer": 3,
+                      "explanation": "Mukus Tabakası: Mide mukoza hücreleri tarafından salgılanarak mide iç duvarını kaplar ve HCl ile pepsinin mideyi sindirmesini önler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q32",
+                      "text": "Karaciğer, safra üretimi ve besin metabolizması yanında kan dolaşım sistemiyle ilgili hayati proteinler ve bileşikler üretir. Kanın vücut dışına çıktığında pıhtılaşmasını sağlayan fibrinojen proteini ile kanın damar içinde pıhtılaşmasını engelleyen madde karaciğerde sentezlenir. Kanın pıhtılaşma dengesini sağlayan bu organ aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Pankreas",
+                        "Karaciğer",
+                        "İnce bağırsak",
+                        "Mide"
+                      ],
+                      "answer": 1,
+                      "explanation": "Karaciğer Görevleri: Kan pıhtılaşmasında rol alan fibrinojeni ve damar içi pıhtılaşmayı önleyen maddeleri sentezler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q33",
+                      "text": "İnce bağırsak dıştan içe doğru üç ana katmandan oluşur. En dışta koruyucu bağ doku, ortada peristaltik hareketleri sağlayan düz kas dokusu ve en içte mukus ile enzim salgılayan mukoza tabakası bulunur. Mukoza tabakasının bağırsak boşluğuna dökülen salgısı olan ince bağırsak öz suyunun temel görevi nedir?",
+                      "options": [
+                        "İçerdiği enzimlerle besinlerin kimyasal sindirimini tamamlamak",
+                        "Karaciğerde safra depolamak",
+                        "Kan şekerini düşürmek için insülin salgılamak",
+                        "Besinleri ağza doğru kusma hareketiyle iletmek"
+                      ],
+                      "answer": 0,
+                      "explanation": "İnce Bağırsak Öz Suyu: İçerdiği sindirim enzimleriyle besin maddelerinin kimyasal sindirimini son ürünlerine kadar tamamlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q34",
+                      "text": "Mide mukoza tabakasının alkol, tütün kullanımı, stres, hatalı beslenme veya enfeksiyonlar nedeniyle iltihaplanması durumuna gastrit denir. Gastrit ilerlediğinde mide dokusunda derin yaralara dönüşebilir. Mide mukozasının iltihaplanmasıyla karakterize olan bu sindirim sistemi rahatsızlığı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Hemoroit",
+                        "İshal",
+                        "Apandisit",
+                        "Gastrit"
+                      ],
+                      "answer": 3,
+                      "explanation": "Gastrit: Mide mukozasının yüzeysel iltihaplanması durumudur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q35",
+                      "text": "İshal (diyare), dışkının sulu ve sık aralıklarla dışarı atılması durumudur. İshal sırasında bağırsak hareketleri çok hızlandığı için su ve elektrolit emilimi yeterince gerçekleşemez. İshal rahatsızlığı geçiren bir bireyde ortaya çıkan en büyük tehlike ve uygulanması gereken tedavi yöntemi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Aşırı lif tüketimi - Fast food yenmelidir.",
+                        "Protein eksikliği - Kalsiyum ilacı alınmalıdır.",
+                        "Su ve tuz kaybı - Kaybedilen su ve tuz yerine konmalıdır.",
+                        "Kan şekeri düşmesi - Ağızdan sadece şeker verilmelidir."
+                      ],
+                      "answer": 2,
+                      "explanation": "İshal Tedavisi: İshalde en büyük tehlike ciddi su ve elektrolit (tuz) kaybıdır; bu nedenle sıvı ve tuz takviyesi yapılmalıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q36",
+                      "text": "Düzenli yürüyüş yapmak, koşmak, yüzmek gibi fiziksel aktiviteler genel vücut sağlığını desteklediği gibi sindirim sistemi organlarına giden kan akışını da artırır. Fiziksel egzersizin kalın bağırsak üzerindeki doğrudan olumlu etkisi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Mide asidinin pH'ını 1'e düşürmek",
+                        "Bağırsak hareketlerini hızlandırarak dışkılamayı kolaylaştırmak",
+                        "Safra kesesindeki safra taşlarını eritmek",
+                        "Tükürükteki amilaz miktarını yok etmek"
+                      ],
+                      "answer": 1,
+                      "explanation": "Egzersiz ve Sindirim: Egzersiz yapmak kan akışını düzenler ve kalın bağırsak peristaltik hareketlerini artırarak dışkılamayı kolaylaştırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q37",
+                      "text": "Sindirim kanalında ince bağırsağın son kısmı olan ileum ile kalın bağırsağın ilk kısmı olan çekum birleşir. Bu birleşim noktasında özel bir kapakçık mekanizması bulunur. Bu kapakçığın varlığının temel biyolojik amacı nedir?",
+                      "options": [
+                        "Kalın bağırsaktaki atık ve bakterilerin ince bağırsağa geri kaçmasını önlemek",
+                        "Midedeki kimusun doğrudan anüse geçmesini sağlamak",
+                        "Pankreas öz suyunun kan dolaşımına karışmasını engellemek",
+                        "Safra tuzlarının mideye gitmesini sağlamak"
+                      ],
+                      "answer": 0,
+                      "explanation": "Bağırsak Birleşim Kapağı: Kalın bağırsaktaki zengin bakteri florasının ve atık maddelerin ince bağırsağa geri dönmesini engelleyen güvenlik kapakçığıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q38",
+                      "text": "İnsan vücudunda ömrünü tamamlamış (yaşlanmış) kırmızı kan hücreleri (alyuvarlar) karaciğerdeki özel hücreler tarafından yakalanarak parçalanır. Alyuvarların hemoglobin yıkımı sonucu oluşan atık maddelerden biri olan bilirubin, karaciğer tarafından safra bileşimine katılır. Yaşlanan alyuvarları parçalama görevi üstlenen organ hangisidir?",
+                      "options": [
+                        "Akciğer",
+                        "Mide",
+                        "İnce bağırsak",
+                        "Karaciğer"
+                      ],
+                      "answer": 3,
+                      "explanation": "Alyuvar Yıkımı: Karaciğer, yaşlanmış alyuvarları parçalayarak açığa çıkan yıkım ürünlerini safraya katar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q39",
+                      "text": "Sucuk, salam, sosis gibi şarküteri ürünleri işlenmiş gıdalar kategorisinde yer alır. Bu gıdalarda koruyucu kimyasallar ve katı yağlar yüksek miktarda bulunur. Doğal ve işlenmemiş gıdalarla beslenmenin sindirim sağlığı açısından önemi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Midede Pepsin enziminin salgılanmasını tamamen durdurmak",
+                        "Tükürük bezlerinin kulak altından çene altına taşınmasını sağlamak",
+                        "Sindirim organlarını koruyarak katkı maddelerinin olumsuz etkilerini önlemek",
+                        "Kalın bağırsaktaki yararlı bakterilerin tamamını yok etmek"
+                      ],
+                      "answer": 2,
+                      "explanation": "Doğal Beslenme: İşlenmemiş ve katkısız gıdalar tüketmek, sindirim organlarını kimyasal katkı maddelerinin kanserojen ve tahriş edici etkilerinden korur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q40",
+                      "text": "Besinlerin vücuda alındığı ve sindirim kanalının başlangıcını oluşturan ağız; dudaklar, yanaklar, damak ve yutak ile çevrelenmiş bir boşluktur. Ağız boşluğunda besinlerin tadının algılanmasını, karıştırılmasını ve yutağa iletilmesini sağlayan kaslı organ aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Dişler",
+                        "Dil",
+                        "Yemek borusu",
+                        "Pankreas"
+                      ],
+                      "answer": 1,
+                      "explanation": "Dil: Ağız boşluğunda besinlerin tat duyusunun alınmasını, tükürükle karıştırılmasını ve yutmaya hazır hale getirilerek yutağa itilmesini sağlayan kaslı organdır.",
+                      "year": null
+                    }
+                  ]
+                },
+                {
+                  "id": "t9bcgsl",
+                  "title": "Dolaşım Sistemleri",
+                  "objective": "Vücudumuzdaki tüm hücrelerin yaşamını sürdürebilmesi için gerekli olan besin ve oksijenin taşınması ile metabolik atıkların uzaklaştırılması dolaşım sistemimiz sayesinde gerçekleşir . Kalp, kan ve damarlardan oluşan bu hayati sistem; aynı zamanda vücut ısısının düzenlenmesinden hormonların iletilmesine ve bağışıklığın sağlanmasına kadar pek çok temel görevi üstlenir . Ders boyunca kanın izlediği büyük ve küçük kan dolaşımını, doku sıvısını dengeleyen lenf sistemini ve hastalıklara karşı koruyucu bağışıklık mekanizmalarını genel hatlarıyla tanıyacağız . Bu bölümü tamamladığınızda, dolaşım organlarınızın yapısını, çalışma mantığını ve sistem sağlığını korumak için dikkat etmeniz gerekenleri kavramış olacaksınız.",
+                  "summary": {
+                    "type": "html",
+                    "body": "<img src=\"https://tekin3555.github.io/dersarasi-data/img/secmeli_biyoloji1_4.webp\">"
+                  },
+                  "video": null,
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "text": "Dolaşım sistemi; besin ve oksijenin hücrelere taşınması, metabolik atıkların uzaklaştırılması, hormon iletimi, vücut ısısının düzenlenmesi ve bağışıklığın sağlanması gibi yaşamsal görevleri yürütür. Buna göre aşağıdakilerden hangisi insanda dolaşım sistemini oluşturan temel üç yapıdan biridir?",
+                      "options": [
+                        "Kalp",
+                        "Akciğer",
+                        "Böbrek",
+                        "Mide"
+                      ],
+                      "answer": 0,
+                      "explanation": "Dolaşım sisteminin yapısı: Dolaşım sistemi kalp, damarlar ve kandan oluşur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q2",
+                      "text": "İnsan kalbi dört odacıktan oluşur ve göğüs kafesinde iki akciğer arasında yer alır. Kulakçıklar ve karıncıklar arasındaki kapakçıklar kanın tek yönde akmasını sağlar. Buna göre kalbin sağ kulakçığı ile sağ karıncığı arasında bulunan ve kanın kulakçığa geri kaçmasını önleyen kapakçık aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Biküspit (mitral) kapakçık",
+                        "Triküspit kapakçık",
+                        "Yarımay kapakçığı",
+                        "Aort kapakçığı"
+                      ],
+                      "answer": 1,
+                      "explanation": "Triküspit kapakçık: Sağ kulakçık ile sağ karıncık arasında üç parçalı triküspit kapakçık bulunur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q3",
+                      "text": "Kalbin odacıklarına bağlanan damarlar kanın akış yönüne göre görev yapar. Vücuttan gelen karbondioksitçe zengin (oksijence fakir) kanı kalbin sağ kulakçığına getiren ana damarlar aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Aort ve akciğer atardamarı",
+                        "Akciğer toplardamarı",
+                        "Alt ve üst ana toplardamarlar",
+                        "Koroner damarlar"
+                      ],
+                      "answer": 2,
+                      "explanation": "Ana toplardamarlar: Vücutta kirlenen kan alt ve üst ana toplardamarlarla kalbin sağ kulakçığına getirilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q4",
+                      "text": "Kalp duvarı dıştan içe doğru üç farklı tabakadan meydana gelir. Kalbin çalışması için gerekli olan ve karıncıklarda kulakçıklara göre daha kalın olan kas tabakası aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Perikart",
+                        "Endokart",
+                        "Epitel tabakası",
+                        "Miyokart"
+                      ],
+                      "answer": 3,
+                      "explanation": "Miyokart tabakası: Miyokart kalbin orta tabakası olup kalp kasından oluşur ve sol karıncıkta en kalındır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q5",
+                      "text": "İnsan kalbi embriyo döneminin 4. haftasından itibaren atmaya başlar ve kendi ürettiği impulslarla çalışır. Ancak bazı sinirsel ve hormonal faktörler kalp atış hızını değiştirir. Buna göre aşağıdakilerden hangisi kalp ritmini yavaşlatan bir etkendir?",
+                      "options": [
+                        "Adrenalin hormonu",
+                        "Asetilkolin hormonu",
+                        "Kafein maddesi",
+                        "Tiroksin hormonu"
+                      ],
+                      "answer": 1,
+                      "explanation": "Kalp ritminin düzenlenmesi: Vagus siniri ve asetilkolin hormonu kalbin çalışma hızını yavaşlatır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q6",
+                      "text": "Küçük kan dolaşımı, oksijence fakir kanın akciğerlerde temizlenip kalbe geri dönmesini sağlar. Buna göre küçük kan dolaşımının başlangıç ve bitiş odacıkları sırasıyla aşağıdakilerin hangisinde doğru verilmiştir?",
+                      "options": [
+                        "Sağ karıncık – Sol kulakçık",
+                        "Sol karıncık – Sağ kulakçık",
+                        "Sağ kulakçık – Sol karıncık",
+                        "Sol kulakçık – Sağ karıncık"
+                      ],
+                      "answer": 0,
+                      "explanation": "Küçük kan dolaşımı: Kan sağ karıncıktan akciğer atardamarı ile çıkar, akciğerde temizlenip akciğer toplardamarıyla sol kulakçığa döner.",
+                      "year": null
+                    },
+                    {
+                      "id": "q7",
+                      "text": "Kalbin ritmik kasılma ve gevşemesinin atardamarlarda hissedilmesine nabız denir. Karıncıkların kasılması ve gevşemesi sırasında kanın atardamar duvarına yaptığı basınca ise tansiyon adı verilir. Sağlıklı bir yetişkinde dinlenme hâlindeki normal büyük ve küçük tansiyon değerleri sırasıyla aşağıdakilerden hangisidir?",
+                      "options": [
+                        "140 / 90 mm Hg",
+                        "100 / 60 mm Hg",
+                        "130 / 85 mm Hg",
+                        "120 / 80 mm Hg"
+                      ],
+                      "answer": 3,
+                      "explanation": "Tansiyon değerleri: Sağlıklı bir bireyde dinlenme hâlinde büyük tansiyon 120 mm Hg, küçük tansiyon 80 mm Hg'dir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q8",
+                      "text": "Atardamarlar kanı kalpten dokulara taşır ve yüksek kan basıncına maruz kalır. Bu damarların yüksek basınca dayanabilmesini ve kanı ilerletebilmesini sağlayan yapısal özellik aşağıdakilerden hangisidir?",
+                      "options": [
+                        "İç yüzeyinde tek yönlü kapakçıklar bulundurması",
+                        "Çeperinin toplardamarlara göre daha ince olması",
+                        "Yapısındaki düz kas tabakasında bol miktarda elastik lif bulunması",
+                        "Sadece tek katlı endotel tabakasından oluşması"
+                      ],
+                      "answer": 2,
+                      "explanation": "Elastik lifler: Atardamarlardaki bol elastik lifler yüksek basınca dayanıklılık ve esneklik sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q9",
+                      "text": "Vücudumuzdaki damarlar taşıdıkları kanın gaz bileşimine göre sınıflandırılır. İstisnai durumlar hariç atardamarlar temiz, toplardamarlar kirli kan taşır. Buna göre insan vücudunda oksijence zengin (temiz) kan taşıyan toplardamar aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Akciğer toplardamarı",
+                        "Alt ana toplardamar",
+                        "Üst ana toplardamar",
+                        "Kapı toplardamarı"
+                      ],
+                      "answer": 0,
+                      "explanation": "Akciğer toplardamarı: İstisna olarak akciğer toplardamarı akciğerde temizlenen oksijence zengin kanı taşır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q10",
+                      "text": "Kalp dokusu kendi içindeki odacıklarda bulunan kandan doğrudan beslenemez. Kalbin oksijen ve besin ihtiyacını karşılayan, aorttan ayrılarak kalbin dış yüzeyini saran damarlar aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Akciğer atardamarları",
+                        "Lenf kılcalları",
+                        "Üst ana toplardamarlar",
+                        "Koroner damarlar"
+                      ],
+                      "answer": 3,
+                      "explanation": "Koroner damarlar: Aorttan ayrılan koroner damarlar kalp kasını besler; tıkanması kalp krizine yol açar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q11",
+                      "text": "Vücudun alt bölgelerinden kalbe dönen kanın yer çekimine karşı hareket etmesi gerekir. Aşağıdakilerden hangisi alt bölgelerdeki toplardamarlarda kanın kalbe doğru ilerlemesinde etkili olan faktörlerden biri değildir?",
+                      "options": [
+                        "Toplardamar içinde bulunan tek yönlü kapakçıklar",
+                        "Atardamarlardaki yüksek kan basıncının itiş gücü",
+                        "Damar etrafındaki iskelet kaslarının kasılması",
+                        "Soluk alma sırasında göğüs boşluğunda oluşan hacim artışı ve emme basıncı"
+                      ],
+                      "answer": 1,
+                      "explanation": "Toplardamarda kanın hareketi: Toplardamarlarda kan basıncı çok düşüktür; kanın hareketi kapakçıklar, kas kasılmaları ve emme basıncıyla sağlanır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q12",
+                      "text": "Kılcal damarlar ile doku sıvısı arasındaki madde alışverişini kan basıncı (KB) ve ozmotik basınç (OB) belirler. Kılcal damarın atardamar ucundan toplardamar ucuna doğru gidildikçe bu basınçların değişimi nasıl gerçekleşir?",
+                      "options": [
+                        "Kan basıncı sabit kalır, ozmotik basınç artar.",
+                        "Hem kan basıncı hem ozmotik basınç sürekli artar.",
+                        "Kan basıncı azalır, ozmotik basınç sabit kalır.",
+                        "Kan basıncı artar, ozmotik basınç azalır."
+                      ],
+                      "answer": 2,
+                      "explanation": "Madde alışverişi (Starling hipotezi): Kılcallarda atardamar ucundan toplardamar ucuna gidildikçe kan basıncı düşer, plazma proteinlerinden kaynaklanan ozmotik basınç ise değişmez.",
+                      "year": null
+                    },
+                    {
+                      "id": "q13",
+                      "text": "Kan dokusu vücutta taşıma, düzenleme, savunma ve koruma gibi önemli işlevleri yerine getirir. Aşağıdakilerden hangisi kanın düzenleme görevleri arasında yer alır?",
+                      "options": [
+                        "Akciğerlerden alınan oksijeni dokulara taşımak",
+                        "Vücuda giren mikroplara karşı antikor üretmek",
+                        "Yaralanma durumunda pıhtı oluşturarak kanamayı durdurmak",
+                        "Vücudun su, pH ve ısı dengesini sabit tutmak"
+                      ],
+                      "answer": 3,
+                      "explanation": "Kanın düzenleme görevi: Kan vücudun su, asit-baz (pH) dengesini ve vücut sıcaklığını düzenler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q14",
+                      "text": "İnsan kanı santrifüj edildiğinde plazma ve kan hücreleri olmak üzere iki ana kısma ayrılır. Kanın pıhtılaşmasında görev alan, çekirdeksiz ve kemik iliğindeki büyük hücrelerin parçalanmasıyla oluşan kan bileşeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kan pulcukları (Trombositler)",
+                        "Alyuvarlar (Eritrositler)",
+                        "Akyuvarlar (Lökositler)",
+                        "B lenfositleri"
+                      ],
+                      "answer": 0,
+                      "explanation": "Trombositler: Kan pulcukları renksiz, çekirdeksiz olup kanın pıhtılaşmasını sağlayan proteinleri üretir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q15",
+                      "text": "Alyuvarlar (eritrositler) kana kırmızı rengini veren hemoglobin proteinini taşır. Sağlıklı yetişkin insanlarda alyuvar hücreleri ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+                      "options": [
+                        "Ömürleri boyunca çekirdekli ve organelli yapılarını korurlar.",
+                        "Enfeksiyon durumunda sayıları hızla artarak mikropları fagosite ederler.",
+                        "Olgunlaştıklarında çekirdek ve organellerini kaybettikleri için bölünemezler.",
+                        "Yalnızca karaciğer ve dalakta üretilip kemik iliğinde parçalanırlar."
+                      ],
+                      "answer": 2,
+                      "explanation": "Alyuvar özellikleri: Olgun alyuvarlar daha çok oksijen taşıyabilmek için çekirdek ve organellerini kaybeder, bölünemezler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q16",
+                      "text": "Deniz seviyesinden yükseklere doğru çıkıldıkça havadaki oksijen oranı azalır. Yüksek rakımlı bir bölgeye taşınan bir insanda vücudun oksijen ihtiyacını karşılayabilmek için zamanla aşağıdaki değişimlerden hangisi gözlenir?",
+                      "options": [
+                        "Kan pulcuğu sayısının azalması",
+                        "Kandaki alyuvar sayısının artması",
+                        "Akyuvar üretiminin tamamen durması",
+                        "Kılcal damarlarda ozmotik basıncın düşmesi"
+                      ],
+                      "answer": 1,
+                      "explanation": "Alyuvar sayısı ve yükseklik: Yükseklerde oksijen azaldığı için vücut kemik iliğini uyararak alyuvar sayısını artırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q17",
+                      "text": "Akyuvarlar (lökositler) vücudu enfeksiyonlara ve yabancı maddelere karşı koruyan çekirdekli kan hücreleridir. Üretildikleri kemik iliğinde olgunlaşan ve salgıladıkları antikorlarla mikroorganizmaları etkisiz hâle getiren akyuvar çeşidi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "B lenfositleri",
+                        "T lenfositleri",
+                        "Eritrositler",
+                        "Trombositler"
+                      ],
+                      "answer": 0,
+                      "explanation": "B lenfositleri: B lenfositleri kemik iliğinde olgunlaşır ve antikora dayalı humoral (sıvısal) bağışıklık sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q18",
+                      "text": "İnsanlarda A, B, AB ve 0 olmak üzere dört temel kan grubu bulunur. Alyuvarlarının zarında hem A hem de B antijeni bulunduran ancak kan plazmasında hiç antikor taşımayan bir bireyin kan grubu aşağıdakilerden hangisidir?",
+                      "options": [
+                        "A grubu",
+                        "B grubu",
+                        "0 grubu",
+                        "AB grubu"
+                      ],
+                      "answer": 3,
+                      "explanation": "AB kan grubu: AB grubu alyuvarında A ve B antijenlerini taşır, plazmasında antikor bulundurmaz.",
+                      "year": null
+                    },
+                    {
+                      "id": "q19",
+                      "text": "Kan bağışı toplumsal dayanışma açısından hayati önem taşır. Ülkemizde kan bağışında bulunabilmek için kişide aranan temel kriterlerden biri aşağıdakilerden hangisidir?",
+                      "options": [
+                        "12-18 yaş aralığında bulunmak",
+                        "50 kg'ın üzerinde ve 18-65 yaş arasında olmak",
+                        "Herhangi bir kan grubuna sahip olmamak",
+                        "Yılda en az beş kez kan vermiş olmak"
+                      ],
+                      "answer": 1,
+                      "explanation": "Kan bağışı şartları: 18-65 yaş arası, 50 kg üzeri, hemoglobin değeri normal olan sağlıklı bireyler kan bağışlayabilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q20",
+                      "text": "Lenf sistemi; doku sıvısının fazlasını kan dolaşımına geri kazandıran, yağların emilimini sağlayan ve bağışıklığa katkı sunan ikinci bir dolaşım ağıdır. Aşağıdakilerden hangisi lenf sisteminin kan dolaşımından farklı olan bir özelliğidir?",
+                      "options": [
+                        "Alyuvar bakımından zengin ve kırmızı renkli sıvı taşıması",
+                        "İçinde yüksek basınçlı atardamarlar bulundurması",
+                        "Yapısında atardamar bulunmayıp sadece kılcal ve toplardamarlardan oluşması",
+                        "Kan dolaşımına göre çok daha hızlı akış göstermesi"
+                      ],
+                      "answer": 2,
+                      "explanation": "Lenf sisteminin yapısı: Lenf sisteminde atardamar ve alyuvar bulunmaz, lenf sıvısı renksizdir ve akışı yavaştır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q21",
+                      "text": "İnce bağırsaklardan emilen yağ asitleri ve gliserol ile vücudun alt kısmından toplanan lenf sıvısı kana karışmak için özel bir yol izler. Bu lenf sıvısı aşağıdaki yapılardan hangisinden geçerek sol köprücük altı toplardamarına ulaşır ve kana karışır?",
+                      "options": [
+                        "Göğüs kanalı",
+                        "Büyük lenf damarı",
+                        "Akciğer atardamarı",
+                        "Üst ana toplardamar"
+                      ],
+                      "answer": 0,
+                      "explanation": "Lenf dolaşımı 1. Yol: Vücudun alt kısmı ve bağırsaklardan gelen lenf göğüs kanalıyla sol köprücük altı toplardamarına aktarılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q22",
+                      "text": "Lenf damarlarının birleştiği yerlerde bulunan lenf düğümleri vücut savunmasında süzgeç görevi görür. Aşağıdakilerden hangisi insan vücudundaki en önemli lenf düğümü örneklerinden biridir?",
+                      "options": [
+                        "Karaciğer ve böbrekler",
+                        "Kalp ve akciğerler",
+                        "Dalak ve bademcikler",
+                        "Mide ve pankreas"
+                      ],
+                      "answer": 2,
+                      "explanation": "Lenf düğümleri: Dalak ve bademcikler en önemli lenf düğümleridir ve lenfosit üretip mikrop süzerler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q23",
+                      "text": "Dokular arasında sıvı miktarının artması ve birikmesi sonucunda ödem oluşur. Aşağıdaki durumlardan hangisi dokularda ödem oluşumuna yol açan nedenlerden biri değildir?",
+                      "options": [
+                        "Lenf damarlarının tıkanması veya kapakçıklarının bozulması",
+                        "Kılcal damarlardaki kan basıncının normalin altına düşmesi",
+                        "Kılcal damar geçirgenliğinin artması",
+                        "Doku sıvısındaki sodyum ve tuz miktarının artması"
+                      ],
+                      "answer": 1,
+                      "explanation": "Ödem nedenleri: Kılcal damarlarda kan basıncının artması ödeme yol açar; kan basıncının düşmesi ödemi azaltır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q24",
+                      "text": "Kalbi besleyen koroner damarların ani tıkanması veya daralması sonucu kalp kası hücrelerinin oksijensiz kalarak ölmesiyle ortaya çıkan hayati rahatsızlık aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Varis",
+                        "Anemi",
+                        "Lösemi",
+                        "Kalp krizi (Enfarktüs)"
+                      ],
+                      "answer": 3,
+                      "explanation": "Kalp krizi: Koroner damarların tıkanmasıyla kalp kasının oksijensiz kalıp beslenememesi kalp krizine yol açar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q25",
+                      "text": "Damar duvarlarının iç yüzeyinde \"plak\" adı verilen yağ kümelenmelerinin oluşması zamanla damar esnekliğini azaltır ve kan akışını zorlaştırır. Bu durum genel olarak nasıl adlandırılır?",
+                      "options": [
+                        "Varis",
+                        "Damar tıkanıklığı",
+                        "Kangren",
+                        "Anemi"
+                      ],
+                      "answer": 1,
+                      "explanation": "Damar tıkanıklığı: Damar duvarında plak birikimi damar tıkanıklığına ve sertleşmesine neden olur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q26",
+                      "text": "Yetişkin bir insanda kan basıncının sürekli olarak büyük tansiyonda 140 mm Hg, küçük tansiyonda ise 90 mm Hg değerlerinin üzerinde seyretmesi durumu aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Yüksek tansiyon (Hipertansiyon)",
+                        "Anemi",
+                        "Düşük tansiyon (Hipotansiyon)",
+                        "Kangren"
+                      ],
+                      "answer": 0,
+                      "explanation": "Hipertansiyon: Tansiyon değerlerinin 140/90 mm Hg üzerinde olması hipertansiyon olarak tanımlanır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q27",
+                      "text": "Bacaklardaki toplardamarlarda bulunan tek yönlü kapakçıkların meslek gereği uzun süre ayakta kalma veya gebelik gibi nedenlerle deforme olması sonucu kanın birikerek gri-mor çizgiler oluşturması rahatsızlığı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kangren",
+                        "Lösemi",
+                        "Varis",
+                        "Kalp krizi"
+                      ],
+                      "answer": 2,
+                      "explanation": "Varis oluşumu: Toplardamar kapakçıklarının bozulmasıyla kanın birikip damarı genişletmesi varise yol açar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q28",
+                      "text": "Dokulara yeterli miktarda kan ve oksijen gidememesi sonucu ilgili bölgede gerçekleşen hücresel ölümlere kangren denir. Şeker hastalarında kangren en sık vücudun hangi bölgesinde gözlenir?",
+                      "options": [
+                        "Göğüs kemiğinde",
+                        "Saçlı deride",
+                        "Avuç içinde",
+                        "Ayak parmaklarında"
+                      ],
+                      "answer": 3,
+                      "explanation": "Kangren: Şeker hastalığında damar yapısı bozulduğu için kangren en sık ayak parmaklarında görülür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q29",
+                      "text": "Kandaki alyuvar sayısının veya hemoglobin miktarının normalin altına düşmesi anemi (kansızlık) olarak bilinir. Aşağıdakilerden hangisi aneminin görülme sebeplerinden biri değildir?",
+                      "options": [
+                        "Yüksek rakımlı yerlerde uzun süre yaşanması",
+                        "Beslenmede demir ve B12 vitamini eksikliği",
+                        "Şiddetli kan kayıpları ve yaralanmalar",
+                        "Orak hücre anemisi gibi kalıtsal faktörler"
+                      ],
+                      "answer": 0,
+                      "explanation": "Anemi nedenleri: Yüksek rakımda yaşamak alyuvar sayısını artırır; demir eksikliği ve kan kaybı ise anemiye sebep olur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q30",
+                      "text": "Kandaki akyuvar hücrelerinin kemik iliğinde kontrolsüz, aşırı ve anormal biçimde çoğalarak diğer dokulara yayılmasıyla karakterize olan kan kanseri türü aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Anemi",
+                        "Lösemi",
+                        "Hipertansiyon",
+                        "Varis"
+                      ],
+                      "answer": 1,
+                      "explanation": "Lösemi: Lösemi, akyuvarların kontrolsüz artışıyla seyreden ve karaciğer ile lenf bezlerine yayılabilen kan kanseridir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q31",
+                      "text": "Dolaşım sisteminin sağlığını korumak amacıyla günlük yaşamda dikkat edilmesi gereken bazı kurallar vardır. Aşağıdakilerden hangisi dolaşım sağlığı açısından olumsuz bir davranış örneğidir?",
+                      "options": [
+                        "Yeterli ve dengeli beslenip düzenli egzersiz yapmak",
+                        "Aşırı tuzlu ve doymuş yağlı yiyeceklerden kaçınmak",
+                        "Sigara ve alkol kullanımından uzak durmak",
+                        "Kan dolaşımını kısıtlayacak kadar aşırı dar kıyafetler ve sıkı kemerler kullanmak"
+                      ],
+                      "answer": 3,
+                      "explanation": "Dolaşım sağlığı: Aşırı dar giysiler ve sıkı kemerler kan dolaşımını ve kalbin çalışmasını olumsuz etkiler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q32",
+                      "text": "Vücudun hastalık yapıcı mikroorganizmalara karşı kendini korumak ve savunmak amacıyla gösterdiği genel tepkiye ne ad verilir?",
+                      "options": [
+                        "Enfeksiyon",
+                        "Fagositoz",
+                        "Bağışıklık",
+                        "Alerji"
+                      ],
+                      "answer": 2,
+                      "explanation": "Bağışıklık tanımı: Vücudun hastalık etkenlerine karşı kendini savunma mekanizmasına bağışıklık denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q33",
+                      "text": "Vücudun doğal bağışıklık (özgül olmayan bağışıklık) mekanizmaları antijen türüne bakmaksızın savunma yapar. Aşağıdakilerden hangisi savunmanın birinci hattında yer alan yapılardan biridir?",
+                      "options": [
+                        "Derideki ter/yağ bezleri ve gözyaşındaki lizozim enzimi",
+                        "Fagositoz yapan akyuvar hücreleri",
+                        "İnterferon üreten savunma proteinleri",
+                        "T ve B lenfositleri"
+                      ],
+                      "answer": 0,
+                      "explanation": "Savunmanın 1. hattı: Deri, gözyaşı, tükürük ve mide asidi mikropların vücuda girişini engelleyen birinci hattır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q34",
+                      "text": "Vücuda giren mikrop savunmanın birinci hattını aşarsa savunmanın ikinci hattı devreye girer. Virüs bulaşmış hücrelerin salgıladığı ve komşu sağlıklı hücrelerin virüslere karşı direnç kazanmasını sağlayan antimikrobiyal protein aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Histamin",
+                        "Hemoglobin",
+                        "Fibrinojen",
+                        "İnterferon"
+                      ],
+                      "answer": 3,
+                      "explanation": "İnterferon: Virüs bulaşan hücrelerin salgıladığı interferon, diğer hücreleri virüs çoğalmasına karşı korur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q35",
+                      "text": "Doku yaralanmalarında salgılanan histamin proteini kılcal damar geçirgenliğini artırarak bölgeye kan akışını hızlandırır. Bu durum yaralı dokuda hangi tepkinin oluşmasına neden olur?",
+                      "options": [
+                        "Lenf dolaşımının tamamen durması",
+                        "Kandaki alyuvar sayısının hızla azalması",
+                        "Yangısal tepki (iltihaplanma, kızarıklık ve ödem)",
+                        "Pasif bağışıklığın kazanılması"
+                      ],
+                      "answer": 2,
+                      "explanation": "Yangısal tepki: Histamin etkisiyle damar geçirgenliğinin artması kızarıklık, ödem ve iltihaplanmaya (yangısal tepkiye) yol açar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q36",
+                      "text": "Kazanılmış bağışıklıkta (özgül bağışıklık) görev alan T lenfositlerinin doğrudan antijene saldırarak gerçekleştirdiği savunma türü aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Humoral (sıvısal) bağışıklık",
+                        "Hücresel bağışıklık",
+                        "Doğal bağışıklık",
+                        "Pasif bağışıklık"
+                      ],
+                      "answer": 1,
+                      "explanation": "Hücresel bağışıklık: T lenfositleri antijenle doğrudan temas ederek hücresel bağışıklık sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q37",
+                      "text": "Vücudun kendi ürettiği antikorlarla uzun süreli koruma elde etmesine aktif bağışıklık denir. Aşağıdakilerden hangisi aktif bağışıklık kazanma yollarından biridir?",
+                      "options": [
+                        "Anne sütü ile bebeğe antikor geçmesi",
+                        "Hasta bir kişiye hazır serum enjekte edilmesi",
+                        "Plasenta yoluyla fetüse antikor aktarılması",
+                        "Aşı yapılması veya hastalığın bizzat geçirilmesi"
+                      ],
+                      "answer": 3,
+                      "explanation": "Aktif bağışıklık: Aktif bağışıklık hastalığı geçirmek veya zayıflatılmış mikrop içeren aşı olmak ile kazanılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q38",
+                      "text": "Aşı ve serum bağışıklık sağlamada kullanılan iki farklı tıbbi üründür. Aşı ve serum arasındaki farklarla ilgili aşağıdaki kıyaslamalardan hangisi doğrudur?",
+                      "options": [
+                        "Aşı koruyucu olup sağlıklı kişiye yapılırken, serum tedavi edici olup hasta kişiye verilir.",
+                        "Aşı pasif bağışıklık sağlarken, serum aktif bağışıklık sağlar.",
+                        "Aşı hazır antikor içerirken, serum zayıflatılmış antijen içerir.",
+                        "Serum uzun süreli bağışıklık sağlarken, aşı sadece birkaç günlük geçici koruma sağlar."
+                      ],
+                      "answer": 0,
+                      "explanation": "Aşı ve Serum farkı: Aşı sağlıklı insana koruyucu amaçla verilir; serum ise hasta insana hazır antikor vererek tedavi sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q39",
+                      "text": "Virüs, bakteri veya mantar gibi hastalık etkenlerinin insan vücuduna girerek çoğalması durumuna enfeksiyon denir. Vücuda grip virüsü girdiğinde bağışıklık sisteminin gösterdiği temel yanıt aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kan pulcuklarının sayısını sıfıra indirmek",
+                        "Akyuvar sayısını artırarak virüse özgü antikor üretmek",
+                        "Kılcal damarlardaki ozmotik basıncı yükseltmek",
+                        "Alyuvarların çekirdeklerini yeniden oluşturmak"
+                      ],
+                      "answer": 1,
+                      "explanation": "Enfeksiyon yanıtı: Vücut enfeksiyona karşı akyuvar sayısını artırıp antikor üreterek yanıt verir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q40",
+                      "text": "Bağışıklık sisteminin polen, gıda veya ilaç gibi zararsız maddelere karşı aşırı ve kontrolsüz antikor üreterek tepki vermesi durumu aşağıdakilerden hangisiyle adlandırılır?",
+                      "options": [
+                        "Anemi",
+                        "Ödem",
+                        "Alerji",
+                        "Hipertansiyon"
+                      ],
+                      "answer": 2,
+                      "explanation": "Alerji: Bağışıklık sisteminin alerjen maddelere aşırı antikor tepkisi vermesi alerjidir.",
+                      "year": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "secmeli-biyoloji-2",
           "name": "Seçmeli Biyoloji-2",
           "status": "published",
-          "flipbook": "",
+          "flipbook": "https://online.fliphtml5.com/wdwra/yqke/",
           "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhq7v8yqFz8z74AoGOuamRNrQIOZ9aje-Fu6kaYGYstPcmkrDN-xy89HN7aG9t4dmr-qsdC-BK5PVeXLI4JiyyMLfkAXKsUmIgxNUnvY6q2AfvRG1CFFCmpSAIwoQljJa_s3qREB0PjzMZd975pxo0rJ3HmPMKei4mIIKbwUi18FVkTJg/s1600/01.webp",
           "units": []
         },
@@ -20054,7 +22190,7 @@
           "id": "secmeli-biyoloji-3",
           "name": "Seçmeli Biyoloji-3",
           "status": "published",
-          "flipbook": "",
+          "flipbook": "https://online.fliphtml5.com/wdwra/vocl/",
           "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjv0ODI2iqU5OUGeHuwu4u3WCiQNrWCBX5nVm3K-GPWqSFnzJwNQ-J6kdyPPIaitzxHkpKRY9qFSQnUF3jMNm8xWkL6eGZDd-ursPXIuQClBlYRHI64RwQtqGaQnwQIRtjAYr1ZmvCYHmzT6kIdwPVcgXDJdWJl8DfBxOrrZCelaDpobA/s1600/01.webp",
           "units": []
         },
@@ -20062,9 +22198,68 @@
           "id": "secmeli-biyoloji-4",
           "name": "Seçmeli Biyoloji-4",
           "status": "published",
-          "flipbook": "",
+          "flipbook": "https://online.fliphtml5.com/wdwra/gqks/",
           "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2M4fRiG8SC8-ghd4NACq41_GzrOXBOL1BJwSNIILf_aitoszVMuUNb_CLkOdedHgjKfF6yDSm4d3UqEkUMcOTcI3NF_xfpw9tJKmYjXlQZKEXX2hV48rjxih11aLjGiLvU0MorebQ3EcOFeI30POdYUWSwcnxmUCdi2Jtx4K1zcAg3g/s1600/Albu%CC%88m%20Kapag%CC%86%C4%B1.webp",
-          "units": []
+          "units": [
+            {
+              "id": "uuholfk",
+              "title": "Bitki Biyolojisi",
+              "single": false,
+              "topics": [
+                {
+                  "id": "t7npk1a",
+                  "title": "Bitkilerin Yapısı",
+                  "objective": "",
+                  "summary": {
+                    "type": "text",
+                    "body": ""
+                  },
+                  "video": null,
+                  "questions": []
+                },
+                {
+                  "id": "tpfat75",
+                  "title": "Bitkilerde Madde Taşınması",
+                  "objective": "",
+                  "summary": {
+                    "type": "text",
+                    "body": ""
+                  },
+                  "video": null,
+                  "questions": []
+                },
+                {
+                  "id": "tdyizyw",
+                  "title": "Bitkilerde Eşeyli Üreme",
+                  "objective": "",
+                  "summary": {
+                    "type": "text",
+                    "body": ""
+                  },
+                  "video": null,
+                  "questions": []
+                }
+              ]
+            },
+            {
+              "id": "uibr8k5",
+              "title": "Canlılar ve Çevre",
+              "single": true,
+              "topics": [
+                {
+                  "id": "t2i8uoj",
+                  "title": "Canlılar ve Çevre",
+                  "objective": "",
+                  "summary": {
+                    "type": "text",
+                    "body": ""
+                  },
+                  "video": null,
+                  "questions": []
+                }
+              ]
+            }
+          ]
         }
       ]
     },
