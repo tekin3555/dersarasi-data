@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-07T18:16:59.880Z",
+  "updatedAt": "2026-12-07T19:40:38.110Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -22184,7 +22184,1119 @@
           "status": "published",
           "flipbook": "https://online.fliphtml5.com/wdwra/yqke/",
           "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhq7v8yqFz8z74AoGOuamRNrQIOZ9aje-Fu6kaYGYstPcmkrDN-xy89HN7aG9t4dmr-qsdC-BK5PVeXLI4JiyyMLfkAXKsUmIgxNUnvY6q2AfvRG1CFFCmpSAIwoQljJa_s3qREB0PjzMZd975pxo0rJ3HmPMKei4mIIKbwUi18FVkTJg/s1600/01.webp",
-          "units": []
+          "units": [
+            {
+              "id": "uh60zda",
+              "title": "İnsan Fizyolojisi - 2",
+              "single": false,
+              "topics": [
+                {
+                  "id": "tsrg5oi",
+                  "title": "Solunum Sistemi",
+                  "objective": "Yaşamımızın devamı için her an gerçekleştirdiğimiz nefes alıp verme süreci, atmosferdeki oksijenin hücrelerimize iletilmesini ve metabolik faaliyetler sonucu oluşan karbondioksitin vücudumuzdan uzaklaştırılmasını sağlayan hayati bir sistemdir . Bu derste; burun, yutak, gırtlak, soluk borusu ve akciğerler gibi temel organlarımızın yapısını ve soluk alıp verme mekanizmasının nasıl çalıştığını keşfedeceksiniz . Aynı zamanda hayati gazların kanda nasıl taşındığını, karşılaşabileceğimiz solunum sistemi rahatsızlıklarını ve sistem sağlığını korumak için alabileceğimiz önlemleri öğreneceksiniz . Bu bölümü tamamladığınızda, solunum sistemimizin yapısını, işleyişini ve sağlığımızı korumanın yollarını tam anlamıyla kavramış olacaksınız.",
+                  "summary": {
+                    "type": "html",
+                    "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEit3Ydm2U_WRdnd1laHxTUNRncN1yP87_KYklwjEs2m1Yz0QZNS4shNvJGSNWJcvykP37igJqB7CK9j_eECyf5ElT8z_QKpjUv6bW2Z7lbXVq5NWMfZWCjd8NdFqUtqZ3eUcuwEe5AB3yeq2TCFZQcxnnO1CIyJ2w8FOEDZ5MTL08Uy6g/s1600/secmeli-biyoloji2-1.webp\">"
+                  },
+                  "video": null,
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "text": "İnsanlarda solunum sisteminin temel işlevi, hücresel solunum için gerekli olan oksijeni dış ortamdan almak ve metabolik faaliyetler sonucunda oluşan karbondioksiti vücuttan uzaklaştırmaktır. Bu bilgiye göre, insan solunum sistemini oluşturan organların sırasıyla doğru dizilimi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Burun – Yutak – Gırtlak – Soluk Borusu – Akciğerler",
+                        "Burun – Gırtlak – Yutak – Akciğerler – Soluk Borusu",
+                        "Yutak – Burun – Soluk Borusu – Gırtlak – Akciğerler",
+                        "Burun – Soluk Borusu – Gırtlak – Yutak – Akciğerler"
+                      ],
+                      "answer": 0,
+                      "explanation": "Solunum Organları Sıralaması: Dışarıdan alınan hava sırasıyla burun, yutak, gırtlak, soluk borusu ve akciğerler yolunu izler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q2",
+                      "text": "Soluk alma sırasında havanın ağız yerine burundan alınması sağlık açısından daha faydalıdır. Burun iç yüzeyini kaplayan yapılar havayı filtre eder ve uygun koşullara getirir. Aşağıdakilerden hangisi burnun solunan hava üzerindeki temel işlevlerinden biri değildir?",
+                      "options": [
+                        "Mukus salgısı sayesinde havayı nemlendirmek",
+                        "Oksijeni doğrudan alyuvardaki hemoglobine bağlamak",
+                        "İçindeki kıl ve kılcal damarlar yardımıyla havayı ısıtmak",
+                        "Solunan havadaki toz ve yabancı maddeleri tutmak"
+                      ],
+                      "answer": 1,
+                      "explanation": "Burun İşlevleri: Oksijenin hemoglobine bağlanması burunda değil, akciğer alveol kılcallarında gerçekleşir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q3",
+                      "text": "Sindirim ve solunum sistemlerinin kesişim noktasında bulunan yutak, alınan besinlerin yemek borusuna, havanın ise soluk borusuna yönlendirilmesinde rol oynar. Yutulma esnasında besinlerin soluk borusuna kaçmasını engelleyen özel kıkırdak yapı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Bronşçuk",
+                        "Pleura zarı",
+                        "Epiglottis (Gırtlak kapağı)",
+                        "Silli epitel"
+                      ],
+                      "answer": 2,
+                      "explanation": "Gırtlak Kapağı: Yutkunma sırasında epiglottis soluk borusunu kapatarak besinlerin solunum yoluna kaçmasını önler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q4",
+                      "text": "Soluk borusu (trakea); epitel doku, kıkırdak halkalar ve bağ dokudan oluşan tüp şeklinde bir organdır. Soluk borusunun iç yüzeyinde bulunan silli epitel hücrelerin temel görevi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Gaz değişimini doğrudan gerçekleştirmek",
+                        "Göğüs içi basıncı düşürerek akciğerleri genişletmek",
+                        "Kan hücresi üreterek hemoglobini dolaşıma katmak",
+                        "Mukus ile tutulan toz ve yabancı maddeleri sillerin tek yönlü hareketiyle yukarı itip dışarı atmak"
+                      ],
+                      "answer": 3,
+                      "explanation": "Silli Epitel Görevi: Mukus ile tutulan yabancı maddeler silli epitel hücrelerinin tek yönlü ve yukarı hareketi sayesinde dışarı atılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q5",
+                      "text": "İnsanda sağ ve sol akciğerlerin lop (bölme) sayıları birbirinden farklıdır. Sol akciğerin iki loptan oluşmasının temel anatomik sebebi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Sol akciğerin altında kalbin bulunması",
+                        "Karaciğerin sağ tarafta büyük yer kaplaması",
+                        "Diyafram kasının yalnızca sol tarafta yükselmesi",
+                        "Sol bronşun sağ bronşa göre daha uzun olması"
+                      ],
+                      "answer": 0,
+                      "explanation": "Akciğer Yapısı: Sol akciğerin altında kalp yer aldığı için iki bölmeli, sağ akciğer ise üç bölmelidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q6",
+                      "text": "Akciğerlerin dış yüzeyini örten iki katlı zar tabakasına 'pleura' denir. Bu iki zar arasında pleura sıvısı yer almaktadır. Pleura sıvısının vücuttaki temel işlevi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Alveollerde gaz alışverişi için enzim salgılamak",
+                        "Kaburgaların soluk alıp verme sırasında akciğerlere zarar vermesini önlemek ve hareketi kolaylaştırmak",
+                        "Kanda bikarbonat iyonlarının taşınmasını sağlamak",
+                        "Solunan havadaki bakterileri kimyasal olarak yok etmek"
+                      ],
+                      "answer": 1,
+                      "explanation": "Pleura Sıvısı: Zarlar arasındaki pleura sıvısı, kaburga hareketlerinin akciğere zarar vermesini önler ve soluk alıp vermede hareketi kolaylaştırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q7",
+                      "text": "Soluk borusu akciğerlere girmeden önce iki ana kola ayrılır. Bu kollara 'bronş' adı verilir. Bronşlar akciğer dokusu içinde daha küçük dallara ayrılarak hangi yapıları oluşturur?",
+                      "options": [
+                        "Epiglottis",
+                        "Sinüsler",
+                        "Bronşçuklar (Bronşiyoller)",
+                        "Pleura zarları"
+                      ],
+                      "answer": 2,
+                      "explanation": "Bronşçuk Yapısı: Akciğer içine giren bronşlar dallanarak daha küçük kılcal havayolları olan bronşçukları (bronşiyol) oluşturur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q8",
+                      "text": "Bronşçukların uç kısımlarında yer alan, etrafı yoğun kılcal damar ağıyla kaplı tek katlı yassı epitelden oluşan küçük hava keseciklerine 'alveol' denir. Alveollerin solunum sistemindeki temel işlevi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Soluk borusundaki mukus miktarını düzenlemek",
+                        "Ses tellerini titreştirerek konuşmayı sağlamak",
+                        "Diyafram kasının kasılma hızını kontrol etmek",
+                        "Akciğerlerin solunum yüzeyini artırarak kandaki gaz değişimini gerçekleştirmek"
+                      ],
+                      "answer": 3,
+                      "explanation": "Alveol İşlevi: Alveoller, akciğer solunum yüzeyini genişleterek oksijen ve karbondioksitin difüzyonla değişimini sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q9",
+                      "text": "Diyafram, göğüs boşluğu ile karın boşluğunu birbirinden ayıran çizgili kas yapısında bir tabakadır. Soluk alma (inspirasyon) sırasında diyafram kasında ve göğüs boşluğunda gerçekleşen değişim aşağıdakilerden hangisinde doğru verilmiştir?",
+                      "options": [
+                        "Diyafram kasılır ve düzleşir, göğüs boşluğu genişler.",
+                        "Diyafram gevşer ve kubbeleşir, göğüs boşluğu daralır.",
+                        "Diyafram gevşer, göğüs iç basıncı artar.",
+                        "Diyafram kasılır ve kubbeleşir, akciğer hacmi küçülür."
+                      ],
+                      "answer": 0,
+                      "explanation": "Soluk Alma Mekanizması: Soluk alma esnasında diyafram kası kasılarak düzleşir ve göğüs boşluğu genişler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q10",
+                      "text": "Soluk verme (ekspirasyon) sürecinde göğüs ve akciğer iç basıncında meydana gelen değişimlerle ilgili aşağıdakilerden hangisi doğrudur?",
+                      "options": [
+                        "Diyafram düzleşir, akciğer hava basıncı düşer.",
+                        "Kaburgalar arası kaslar gevşer, göğüs boşluğu daralır ve akciğer içi basınç artar.",
+                        "Göğüs hacmi büyür ve dışarıdaki hava akciğere emilir.",
+                        "Akciğer kasları kasılarak havayı dışarı itinir."
+                      ],
+                      "answer": 1,
+                      "explanation": "Soluk Verme Mekanizması: Soluk verirken kaslar gevşer, göğüs boşluğu daralır ve akciğer iç hava basıncı artarak hava dışarı atılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q11",
+                      "text": "Sağlıklı bir yetişkinde dinlenme halindeki soluk alıp verme sayısı dakikada ortalama 12-18 kezdir. Soluk alıp verme hızı ile ilgili olarak verilen aşağıdaki ifadelerden hangisi doğrudur?",
+                      "options": [
+                        "Egzersiz sırasında vücudun oksijen ihtiyacı azaldığı için soluk alma yavaşlar.",
+                        "Çocuklarda soluk alıp verme hızı yetişkinlere göre daha yavaştır.",
+                        "Yaş ve metabolizma hızına bağlı olarak çocuklarda soluk alıp verme hızı yetişkinlerden daha hızlıdır.",
+                        "Soluk alıp verme hızı yalnızca akciğerdeki pleura sıvısı miktarına bağlıdır."
+                      ],
+                      "answer": 2,
+                      "explanation": "Solunum Hızı: Yaş grupları kıyaslandığında çocuklarda soluk alıp verme hızı yetişkinlere oranla daha yüksektir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q12",
+                      "text": "Hemoglobin, kırmızı kan hücrelerinde (alyuvarlarda) bulunan ve solunum gazlarını taşıyan kırmızı renkli bir pigmenttir. Hemoglobin molekülünün yapısı ve özellikleri ile ilgili hangisi yanlıştır?",
+                      "options": [
+                        "Protein yapılıdır ve demir atomu içerir.",
+                        "Yapısında dört adet hem grubu bulundurur.",
+                        "Her bir hem grubu bir molekül oksijen bağlayabilir.",
+                        "İnsan ve diğer omurgalılarda alyuvarda değil, sadece kan plazmasında çözünmüş olarak bulunur."
+                      ],
+                      "answer": 3,
+                      "explanation": "Hemoglobin Konumu: Omurgalı canlılarda hemoglobin alyuvar hücresinin içinde yer alır; omurgasızlarda ise plazmada bulunabilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q13",
+                      "text": "Solunum gazlarından oksijenin kanda taşınma biçimleri değerlendirildiğinde, oksijenin büyük çoğunluğu (%98) alyuvar içinde hemoglobine bağlanarak taşınır. Oksijenin hemoglobinle birleşmesi sonucu oluşan bileşik aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Oksihemoglobin (HbO2)",
+                        "Karbominohemoglobin (HbCO2)",
+                        "Karbonik asit (H2CO3)",
+                        "Bikarbonat (HCO3-)"
+                      ],
+                      "answer": 0,
+                      "explanation": "Oksijen Taşınması: Oksijen alyuvardaki hemoglobinle birleşerek oksihemoglobin (HbO2) yapısını oluşturur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q14",
+                      "text": "Oksijenin dokulara iletilmesi sırasında gerçekleşen tepkime Hb + O2 -> HbO2 şeklindedir. Bu tepkimenin 'oksihemoglobin oluşumu' yönünde ilerlediği organ kılcal damarı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Karaciğer kılcalları",
+                        "Akciğer (Alveol) kılcalları",
+                        "Çizgili kas kılcalları",
+                        "Böbrek kılcalları"
+                      ],
+                      "answer": 1,
+                      "explanation": "Oksihemoglobin Oluşumu: Oksijen derişiminin yüksek olduğu akciğer kılcal damarlarında hemoglobin oksijeni bağlayarak HbO2 oluşturur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q15",
+                      "text": "Doku kılcal damarlarına ulaşan oksihemoglobin (HbO2) molekülü, buradaki oksijen kısmi basıncının düşük olması nedeniyle HbO2 -> Hb + O2 reaksiyonu ile oksijeni serbest bırakır. Serbest kalan oksijen hücrelere nasıl geçer?",
+                      "options": [
+                        "Aktif taşıma ile ATP harcanarak geçer.",
+                        "Endositoz yöntemiyle koful oluşturarak alınır.",
+                        "Difüzyon kuralı gereğince çok yoğun olduğu kandan az yoğun olduğu doku sıvısına ve hücreye geçer.",
+                        "Silli epitel hücrelerinin hareketiyle itilerek geçer."
+                      ],
+                      "answer": 2,
+                      "explanation": "Oksijenin Dokulara Geçişi: Oksijen, kandan doku sıvısına ve hücrelere difüzyon mekanizması ile geçer.",
+                      "year": null
+                    },
+                    {
+                      "id": "q16",
+                      "text": "Hücresel solunum sonucu dokularda açığa çıkan karbondioksitin (CO2) kanda alveollere taşınması farklı yollarla gerçekleşir. Aşağıdakilerden hangisi karbondioksitin kanda taşınma yollarından biri değildir?",
+                      "options": [
+                        "Kan plazmasında çözünmüş olarak (%5-7)",
+                        "Alyuvarlarda hemoglobine bağlanarak karbominohemoglobin şeklinde (%15-20)",
+                        "Alyuvarda suyla birleşip bikarbonat iyonlarına dönüşerek (%73-80)",
+                        "Soluk borusu kıkırdaklarında depolanarak"
+                      ],
+                      "answer": 3,
+                      "explanation": "CO2 Taşınma Yolları: Karbondioksit kan plazmasında çözünmüş, karbominohemoglobin ve bikarbonat şeklinde taşınır; depolanma yapılmaz.",
+                      "year": null
+                    },
+                    {
+                      "id": "q17",
+                      "text": "Doku kılcallarında karbondioksitin hemoglobine bağlanmasıyla Hb + CO2 -> HbCO2 tepkimesi gerçekleşir. Bu reaksiyon sonucunda meydana gelen molekülün adı nedir?",
+                      "options": [
+                        "Karbominohemoglobin",
+                        "Oksihemoglobin",
+                        "Karbonik anhidraz",
+                        "Bikarbonat iyonu"
+                      ],
+                      "answer": 0,
+                      "explanation": "Karbominohemoglobin: Karbondioksitin alyuvarda hemoglobine bağlanmasıyla karbominohemoglobin (HbCO2) oluşur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q18",
+                      "text": "Karbondioksitin kanda taşınmasında önemli bir rol oynayan ve CO2 + H2O <-> H2CO3 tepkimesini çift yönlü (tersinir) olarak katalizleyen enzim aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Pepsin",
+                        "Karbonik anhidraz",
+                        "Amilaz",
+                        "DNA polimeraz"
+                      ],
+                      "answer": 1,
+                      "explanation": "Karbonik Anhidraz Enzimi: Su ve karbondioksitin birleşerek karbonik asit oluşturmasını ve tekrar ayrışmasını karbonik anhidraz enzimi sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q19",
+                      "text": "Doku kılcallarında karbondioksitin suyla birleşmesi sonucu oluşan karbonik asit (H2CO3) kararsız bir bileşiktir ve hemen H+ ve HCO3- iyonlarına ayrışır. Ayrışan hidrojen (H+) iyonları kanda nasıl taşınır?",
+                      "options": [
+                        "Kan plazmasında serbestçe çözünerek",
+                        "Epiglottis kapağına tutunarak",
+                        "Alyuvar içinde hemoglobine bağlanarak (HbH)",
+                        "Akciğer zarları arasına salgılanarak"
+                      ],
+                      "answer": 2,
+                      "explanation": "Hidrojen Taşınması: Karbonik asidin ayrışmasıyla açığa çıkan hidrojen (H+) iyonları hemoglobin molekülüne bağlanarak (HbH) alveol kılcallarına taşınır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q20",
+                      "text": "Dokularda oluşan bikarbonat iyonları (HCO3-) alyuvardan difüzyonla kan plazmasına geçer ve alveol kılcallarına kadar plazmada taşınır. Akciğer kılcallarına gelindiğinde bikarbonat iyonlarının izlediği yol hangisidir?",
+                      "options": [
+                        "Doğrudan idrar vasıtasıyla vücuttan atılır.",
+                        "Böbreklere taşınarak glukoza dönüştürülür.",
+                        "Hücre duvarına yapışarak orada kalır.",
+                        "Yeniden alyuvara girer, H+ ile birleşip karbonik asidi oluşturur ve enzimle CO2 ile H2O'ya ayrışır."
+                      ],
+                      "answer": 3,
+                      "explanation": "Bikarbonatın Dönüşümü: Akciğer kılcalında bikarbonat alyuvara girip karbonik aside dönüşür, ardından CO2 ve H2O'ya ayrılarak solukla atılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q21",
+                      "text": "Akciğer alveollerinin enfeksiyon kapması ve iltihaplanması sonucunda alveollere sıvı ve kan dolmasıyla karakterize olan, sıklıkla Streptococcus pneumoniae bakterisinin yol açtığı solunum yolu rahatsızlığı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Pnömoni (Zatürre)",
+                        "Gırtlak kanseri",
+                        "Astım",
+                        "Amfizem"
+                      ],
+                      "answer": 0,
+                      "explanation": "Pnömoni (Zatürre): Alveollerin iltihaplanması ve sıvı dolması ile seyreden bakteriyel akciğer hastalığı pnömoni (zatürre) olarak adlandırılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q22",
+                      "text": "Bakteriler vasıtasıyla bulaşan, öksürük yoluyla damlacık enfeksiyonu şeklinde insandan insana geçen, genellikle kalabalık ve havasız ortamlarda yayılım gösteren akciğer hastalığı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "KOAH",
+                        "Tüberküloz (Verem)",
+                        "Astım",
+                        "Pnömoni"
+                      ],
+                      "answer": 1,
+                      "explanation": "Tüberküloz (Verem): Kalabalık ortamlarda öksürükle bulaşan ve bakterilerin neden olduğu enfeksiyon hastalığı tüberküloz (verem) hastalığıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q23",
+                      "text": "Polenler, tozlar, sigara dumanı veya soğuk hava gibi tetikleyicilerin etkisiyle bronşlarda mukoza ödemi oluşması ve hava yollarının kronik iltihaplanarak daralması sonucu nefes darlığı krizlerine yol açan hastalık hangisidir?",
+                      "options": [
+                        "Verem",
+                        "Zatürre",
+                        "Astım",
+                        "Gırtlak kanseri"
+                      ],
+                      "answer": 2,
+                      "explanation": "Astım Rahatsızlığı: Kronik iltihaplanma ve mukoza ödemi nedeniyle bronşların daralması ve nefes darlığı krizleri astım hastalığının belirtisidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q24",
+                      "text": "Uzun süreli sigara kullanımı ve zararlı toz/duman solunması nedeniyle soluk borusundaki sillerin tahrip olması, bronşların tıkanması ve akciğerlerin erken yaşlanması ile gelişen kronik engelleyici hastalık hangisidir?",
+                      "options": [
+                        "Pnömoni",
+                        "Tüberküloz",
+                        "Gırtlak kanseri",
+                        "KOAH (Kronik Obstrüktif Akciğer Hastalığı)"
+                      ],
+                      "answer": 3,
+                      "explanation": "KOAH Hastalığı: Tütün ürünleri ve toz solunması sonucu bronşların uzun süreli tıkanması ve akciğer harabiyeti KOAH olarak bilinir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q25",
+                      "text": "Sigara dumanındaki zararlı maddelerin zamanla hava keseciklerinin (alveollerin) ve bronşların yapısını bozarak doku harabiyete ve esneklik kaybına yol açması sonucu ortaya çıkan özel tablo aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Amfizem",
+                        "Pnömoni",
+                        "Grip",
+                        "Nefrit"
+                      ],
+                      "answer": 0,
+                      "explanation": "Amfizem: Sigara ve zararlı gazların etkisiyle hava keseciklerinin (alveollerin) harabiyete uğraması amfizem hastalığına yol açar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q26",
+                      "text": "Akciğer hücrelerinin anormalleşerek kontrolsüz çoğalması sonucu oluşan akciğer kanseri vakalarının %90'ından fazlasında temel etken tütün kullanımıdır. Ayrıca pasif içicilik de bu riski belirgin oranda artırmaktadır. Ders kaynağına göre pasif içicilik akciğer kanseri riskini yüzde kaç oranında artırır?",
+                      "options": [
+                        "%10",
+                        "%32",
+                        "%50",
+                        "%75"
+                      ],
+                      "answer": 1,
+                      "explanation": "Pasif İçicilik Riski: Tütün dumanına maruz kalma anlamına gelen pasif içicilik akciğer kanseri riskini %32 oranında artırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q27",
+                      "text": "İnşaat, gemi yapımı, otomotiv ve izolasyon gibi sektorlerde kullanılan, bazı toprak ve kayalarda saç gibi ince lifler halinde bulunan ve solunduğunda kanser riskini artıran madde aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Hemoglobin",
+                        "Mukus",
+                        "Asbest",
+                        "Bikarbonat"
+                      ],
+                      "answer": 2,
+                      "explanation": "Asbest Maddesi: Doğada lifli yapıda bulunan asbest, izolasyon ve sanayi alanlarında çalışanlarda kanser riskini artıran tehlikeli bir maddedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q28",
+                      "text": "Gırtlak kanserleri tüm vücut kanserlerinin yaklaşık %3'ünü oluşturmaktadır. Gırtlak kanseri vakalarının yaklaşık %60 gibi büyük bir bölümü gırtlağın hangi bölgesinde gelişim gösterir?",
+                      "options": [
+                        "Soluk borusu kıkırdak halkalarında",
+                        "Alveol duvarlarında",
+                        "Burun mukozasında",
+                        "Ses tellerinin üzerinde"
+                      ],
+                      "answer": 3,
+                      "explanation": "Gırtlak Kanseri Konumu: Gırtlak kanseri en sık ses tellerinin üzerinde (%60 oranında) meydana gelir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q29",
+                      "text": "Tozlu iş ortamlarında çalışan personelin solunum sağlığını korumak ve meslek hastalıklarını önlemek adına uygulanabilecek en etkili yöntemlerden biri aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Çalışma ortamının ıslatılarak veya nemlendirilerek tozun havaya dağılmasını önlemek",
+                        "Ağızdan daha sık nefes alıp verilmesini sağlamak",
+                        "Akciğerlerdeki pleura sıvısını tamamen kurutmak",
+                        "Kan plazmasındaki bikarbonat miktarını azaltmak"
+                      ],
+                      "answer": 0,
+                      "explanation": "İş Sağlığı Önlemleri: Tozlu ortamlarda ortamın ıslatılması veya nemlendirilmesi, tozun havaya yayılarak solunmasını engeller.",
+                      "year": null
+                    },
+                    {
+                      "id": "q30",
+                      "text": "Tüberküloz (verem) hastalığına karşı toplumsal ve bireysel bağışıklık kazanmak amacıyla çocukluk döneminde yaptırılması gereken aşı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Hepatit B aşısı",
+                        "BCG (Verem) aşısı",
+                        "Tetanos aşısı",
+                        "Çiçek aşısı"
+                      ],
+                      "answer": 1,
+                      "explanation": "Verem Aşısı: Tüberküloz hastalığından korunmak için BCG aşısı yaptırılması gerekmektedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q31",
+                      "text": "Bir insan soğuk havalarda dışarıda yürürken soluk alırken ağız yerine burun kullanmayı tercih etmiştir. Bu durumun solunum sağlığına katkısı ile ilgili aşağıdakilerden hangisi söylenebilir?",
+                      "options": [
+                        "Oksijenin doğrudan karaciğerde depolanmasını sağlar.",
+                        "Akciğerdeki alveol sayısını hemen iki katına çıkarır.",
+                        "Soğuk havanın ısıtılıp nemlendirilerek ve süzülerek akciğerlere ulaşmasını sağlar.",
+                        "Soluk borusundaki kıkırdak halkaların kemikleşmesini hızlandırır."
+                      ],
+                      "answer": 2,
+                      "explanation": "Burundan Nefes Alma: Burun, dışarıdan alınan soğuk havayı ısıtır, nemlendirir ve tozları süzerek akciğerleri korur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q32",
+                      "text": "Kanın 100 mililitresinde yaklaşık 15 gram hemoglobin bulunmaktadır. Hemoglobin molekülünde oksijenin bağlandığı demir içeren özel gruba ne ad verilir?",
+                      "options": [
+                        "Epitel",
+                        "Bronşiol",
+                        "Pleura",
+                        "Hem"
+                      ],
+                      "answer": 3,
+                      "explanation": "Hem Grubu: Hemoglobin molekülünde demir atomunun yer aldığı ve oksijen bağlayan bölüme hem molekülü denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q33",
+                      "text": "Doku kılcal damarlarında hücrelerden kana geçen karbondioksit ile ilgili olarak gerçekleşen tepkimelerden biri olan CO2 + H2O -> H2CO3 reaksiyonu alyuvar içerisinde gerçekleşir. Bu reaksiyon sonucunda oluşan H2CO3 molekülü nasıl bir özellik taşır?",
+                      "options": [
+                        "Kararsız bir asit olup hemen H+ ve HCO3- iyonlarına ayrışır.",
+                        "Kararlı bir bileşik olup doğrudan solukla dışarı atılır.",
+                        "Alyuvarın kırmızı rengini veren ana pigmenttir.",
+                        "Akciğer kılcallarında oksijen depolanmasını sağlar."
+                      ],
+                      "answer": 0,
+                      "explanation": "Karbonik Asit Özelliği: Karbonik asit (H2CO3) kararsız bir bileşiktir ve hızla hidrojen ile bikarbonat iyonlarına ayrılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q34",
+                      "text": "Solunum sisteminde havanın geçtiği yollar düşünüldüğünde, hem gıda maddelerinin hem de havanın geçtiği ortak geçit bölgesi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Alveol",
+                        "Yutak (Farinks)",
+                        "Bronşçuk",
+                        "Pleura zarı"
+                      ],
+                      "answer": 1,
+                      "explanation": "Yutak (Farinks): Yutak, ağız ve burun boşluğunun birleştiği, hem hava hem de besin geçişinin olduğu ortak bölgedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q35",
+                      "text": "Gırtlak yapısında bulunan ve sesin oluşmasını sağlayan esnek yapılar aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Alveol keseleri",
+                        "Kıkırdak halkalar",
+                        "Ses telleri",
+                        "Diyafram kası"
+                      ],
+                      "answer": 2,
+                      "explanation": "Ses Telleri: Gırtlak içerisinde kıkırdak doku ile korunan ve konuşmayı sağlayan ses telleri bulunur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q36",
+                      "text": "Akciğer kılcal damarlarında kandan alveollere gaz geçişi gerçekleşirken, maddelerin moleküler hareket mantığı aşağıdakilerden hangisine dayanır?",
+                      "options": [
+                        "Enzimler aracılığıyla aktif taşıma yapılmasına",
+                        "Hücrelerin yutma hareketi olan fagositoza",
+                        "Protein pompalarıyla ATP harcanmasına",
+                        "Gazların yüksek kısmi basınçtan düşük kısmi basınca doğru difüzyonuna"
+                      ],
+                      "answer": 3,
+                      "explanation": "Gaz Değişim Mekanizması: Alveol ve kılcal damarlar arasındaki gaz alışverişi tamamen difüzyon prensibine dayanır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q37",
+                      "text": "Yoğun egzersiz yapan bir sporcuda doku hücrelerinin oksijen tüketimi ve karbondioksit üretimi hızla artmaktadır. Bu süreçte kandaki karbondioksit miktarının artması soluk alıp vermeyi nasıl etkiler?",
+                      "options": [
+                        "Solunum merkezini uyararak soluk alıp verme hızını ve derinliğini artırır.",
+                        "Diyafram kasının tamamen felç olmasına yol açar.",
+                        "Soluk alıp vermeyi tamamen durdurur.",
+                        "Alyuvardaki hemoglobin miktarını anında sıfırlar."
+                      ],
+                      "answer": 0,
+                      "explanation": "Solunum Kontrolü: Kandaki CO2 artışı ortamı asitleştirerek solunum merkezini uyarır ve soluk alıp vermeyi hızlandırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q38",
+                      "text": "İnsan akciğerlerinde bulunan alveollerin duvar yapısı ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+                      "options": [
+                        "Çok katlı çizgili kas dokusundan oluşmuştur.",
+                        "Gaz difüzyonunu kolaylaştıran tek katlı yassı epitel dokudan oluşmuştur.",
+                        "Kalın kıkırdak tabakasıyla kaplıdır.",
+                        "İçinde kan damarı barındırmayan bağ dokudur."
+                      ],
+                      "answer": 1,
+                      "explanation": "Alveol Duvarı Yapısı: Alveoller gaz değişimini kolaylaştırmak amacıyla son derece ince olan tek katlı yassı epitelden oluşmuştur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q39",
+                      "text": "Soluk borusunun yapısında bulunan 'C' şeklindeki kıkırdak halkaların temel işlevi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Besinlerin yutulmasını tamamen engellemek",
+                        "Oksijeni depolayarak kana yavaşça vermek",
+                        "Soluk borusunun kapanmasını önleyerek havanın sürekli açık bir yoldan geçmesini sağlamak",
+                        "Kana kırmızı rengini veren hemoglobini sentezlemek"
+                      ],
+                      "answer": 2,
+                      "explanation": "Kıkırdak Halkaların Görevi: Soluk borusundaki kıkırdak halkalar, borunun esneyip kapanmasını engelleyerek hava yolunu daima açık tutar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q40",
+                      "text": "Tütün ürünlerinde bulunan katran ve zararlı maddelerin solunum sistemine verdiği zararlarla ilgili aşağıdakilerden hangisi yanlıştır?",
+                      "options": [
+                        "Soluk borusundaki epitel hücrelerinin sillerini tahrip eder.",
+                        "Solunum yollarında mikroorganizmaların birikmesini kolaylaştırır.",
+                        "Alveol ve bronşların esnekliğini bozarak harabiyete yol açar.",
+                        "Akciğerlerin yaşlanmasını geciktirerek solunum kapasitesini artırır."
+                      ],
+                      "answer": 3,
+                      "explanation": "Tütünün Zararları: Sigara ve tütün ürünleri akciğerlerin daha erken yaşlanmasına ve kapasitesinin düşmesine neden olur.",
+                      "year": null
+                    }
+                  ]
+                },
+                {
+                  "id": "th5a2no",
+                  "title": "Üriner Sistem",
+                  "objective": "Vücudumuzun sağlıklı bir şekilde işleyişini sürdürebilmesi, hücresel faaliyetler sonucu oluşan atıkların uzaklaştırılmasına ve hayati iç dengemizin (homeostasi) korunmasına bağlıdır . İşte bu önemli görevi üstlenen üriner sistem, böbreklerimiz başta olmak üzere özel organlarıyla kanı süzerek zararlı maddeleri vücuttan uzaklaştıran doğal bir temizleme mekanizmasıdır . Bu derste; boşaltım organlarının yapısını, süzülme, geri emilim ve salgılama gibi temel aşamalarla idrarın nasıl oluştuğunu ve bu sistemin sağlığını korumak için nelere dikkat etmemiz gerektiğini öğreneceksiniz . Hazırsanız, yaşamımız için kritik öneme sahip bu kesintisiz sistemi hep birlikte keşfedelim.",
+                  "summary": {
+                    "type": "html",
+                    "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuKYAih6sjPVWpOc63n2u3AZCyzDcGMkNWVrMZtZ_r3BeSXlD15bfxIWuUz633wWVkIPQoEzuJh37g82I5MB9Iy5QQnoOMb7fNcxCydjHy6CH-stf-FvmmFA1r7FQsbG_0m6U1xNAvtu-OL-G3FLTnwEX5hS96ZPQNY4126M6nFTvkiQ/s1600/secmeli-biyoloji2-2.webp\">"
+                  },
+                  "video": null,
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "text": "Değişen çevre şartlarına rağmen canlı organizmanın kararlı ve sabit bir iç çevre dengesine sahip olması fizyolojide nasıl adlandırılır?",
+                      "options": [
+                        "Homeostasi",
+                        "Metabolizma",
+                        "Ekskresyon",
+                        "Geri emilim"
+                      ],
+                      "answer": 0,
+                      "explanation": "Homeostasi: Canlıların iç çevre dengesini sabit ve kararlı tutma mekanizmasıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q2",
+                      "text": "Proteinlerin enerji elde etmek için parçalanması sonucunda çok zehirli bir metabolik atık olan amonyak (NH3) açığa çıkar. Vücutta amonyağın daha az zehirli maddelere dönüştürülmesinin temel biyolojik amacı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kan basıncını aniden düşürmek",
+                        "Alyuvar üretimini hızlandırmak",
+                        "Zehirli etkiyi azaltıp atılırken su kaybını önlemek",
+                        "Glikoz emilimini tamamen durdurmak"
+                      ],
+                      "answer": 2,
+                      "explanation": "Amonyak Dönüşümü: Amonyak yüksek zehirliliği ve atılırken çok su gerektirmesi nedeniyle üre veya ürik aside dönüştürülür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q3",
+                      "text": "İnsan üriner sistemini oluşturan organların idrar oluşum sırasına göre dizilimi dikkate alındığında; böbreklerde üretilen idrarı mesaneye (idrar kesesi) taşıyan idrar kanalı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Üretra",
+                        "Üreter",
+                        "Nefron",
+                        "Bowman kapsülü"
+                      ],
+                      "answer": 1,
+                      "explanation": "Üreter: Böbrekte oluşan idrarı mesaneye ileten kanaldır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q4",
+                      "text": "Sağlıklı bir bireyde mesanede (idrar kesesi) biriken idrar miktarı yaklaşık kaç mililitreye ulaştığında sinirsel olarak idrara çıkma isteği ve uyarısı oluşur?",
+                      "options": [
+                        "20 ml",
+                        "50 ml",
+                        "500 ml",
+                        "150 ml"
+                      ],
+                      "answer": 3,
+                      "explanation": "Mesane Kapasitesi: İdrar kesesindeki sıvı yaklaşık 150 ml'ye ulaştığında idrara çıkma hissi tetiklenir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q5",
+                      "text": "İnsan anatomisinde sağ böbreğin sol böbreğe kıyasla biraz daha aşağıda konumlanmasının temel nedeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Üzerinde karaciğerin bulunması",
+                        "Midenin sağ tarafa baskı yapması",
+                        "Kalbin sağ karıncığının yer kaplaması",
+                        "Sağ akciğerin sol akciğerden küçük olması"
+                      ],
+                      "answer": 0,
+                      "explanation": "Böbrek Anatomisi: Sağ böbreğin üzerinde karaciğer yer aldığı için sol böbreğe göre biraz daha aşağıda konumlanır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q6",
+                      "text": "Bir insan böbreğinin boyuna kesitinde en dıştan en içe doğru tabakaların sıralanışı aşağıdakilerin hangisinde doğru verilmiştir?",
+                      "options": [
+                        "Havuzcuk – Öz bölgesi – Kabuk – Zar",
+                        "Kabuk – Havuzcuk – Öz bölgesi – Zar",
+                        "Öz bölgesi – Kabuk – Zar – Havuzcuk",
+                        "Zar – Kabuk (Korteks) – Öz bölgesi (Medulla) – Havuzcuk (Pelvis)"
+                      ],
+                      "answer": 3,
+                      "explanation": "Böbrek Tabakaları: Böbrek en dışta koruyucu zar, ardından kabuk, öz bölgesi ve en içte havuzcuk tabakalarından oluşur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q7",
+                      "text": "Böbreğin yapısında bulunan piramit şeklindeki \"Malpighi piramitleri\" böbreğin hangi bölgesinde yer alır ve içerisinde esas olarak hangi yapıları barındırır?",
+                      "options": [
+                        "Kabuk bölgesinde yer alır ve sadece glomerulus yumağı içerir",
+                        "Öz bölgesinde yer alır ve idrar toplama kanallarını içerir",
+                        "Havuzcuk bölgesinde yer alır ve böbrek atardamarını içerir",
+                        "Dış zarda yer alır ve bağ doku liflerini içerir"
+                      ],
+                      "answer": 1,
+                      "explanation": "Malpighi Piramitleri: Böbreğin öz (medulla) bölgesinde bulunur ve idrar toplama kanallarını barındırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q8",
+                      "text": "Böbreğin süzme ve işlevsel en küçük birimi olan bir nefronda, kan kılcallarının oluşturduğu glomerulus yumağı ile onu çevreleyen çift katlı yapı birlikte nasıl adlandırılır?",
+                      "options": [
+                        "Henle kulpu",
+                        "Malpighi piramidi",
+                        "Malpighi cisimciği",
+                        "Distal tüp"
+                      ],
+                      "answer": 2,
+                      "explanation": "Malpighi Cisimciği: Glomerulus kılcal damar yumağı ile Bowman kapsülünün oluşturduğu yapıya denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q9",
+                      "text": "Glomerulus kılcalları, vücuttaki diğer doku kılcallarından belirgin farklara sahiptir. Aşağıdakilerden hangisi glomerulus kılcallarına ait doğru bir özelliktir?",
+                      "options": [
+                        "Kan basıncı diğer kılcallara göre yaklaşık iki kat fazladır ve damar boyunca sabittir",
+                        "Tek katlı epitelle kaplı olduğu için proteinlerin dışarı kaçmasını sağlar",
+                        "Hem süzülme hem geri emilim olmak üzere iki yönlü madde hareketi görülür",
+                        "Kan basıncı atardamar ucundan toplardamar ucuna doğru giderek azalır"
+                      ],
+                      "answer": 0,
+                      "explanation": "Glomerulus Kılcalları: Kan basıncı yüksek (~2 kat) ve sabittir, çift katlı epitel içerir ve yalnızca tek yönlü süzülme yapar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q10",
+                      "text": "Nefronda idrar oluşumunun ilk aşaması olan süzülme (filtrasyon) süreciyle ilgili olarak aşağıda verilen ifadelerden hangisi doğrudur?",
+                      "options": [
+                        "Süzülme olayı sırasında yüksek miktarda ATP enerjisi harcanır",
+                        "Süzülme yüksek kan basıncının etkisiyle pasif bir şekilde (difüzyonla) gerçekleşir",
+                        "Kan proteinleri ve alyuvarlar süzüntüyle Bowman kapsülüne kolayca geçer",
+                        "Süzülme hızı kan basıncının düşmesi durumunda artış gösterir"
+                      ],
+                      "answer": 1,
+                      "explanation": "Süzülme (Filtrasyon): Yüksek kan basıncı etkisiyle difüzyon esaslı gerçekleşen pasif bir süreçtir, ATP harcanmaz.",
+                      "year": null
+                    },
+                    {
+                      "id": "q11",
+                      "text": "Sağlıklı bir insanın nefronunda gerçekleşen süzülme olayı sonucunda Bowman kapsülüne geçen süzüntü sıvısının içeriğinde aşağıdakilerden hangisinin bulunması beklenmez?",
+                      "options": [
+                        "Glikoz ve amino asitler",
+                        "Su ve mineral tuzları",
+                        "Üre ve kreatin",
+                        "Kan proteinleri (Albümin vb.) ve alyuvarlar"
+                      ],
+                      "answer": 3,
+                      "explanation": "Süzüntü İçeriği: Çift katlı epitel zar yapısı nedeniyle kan hücreleri ve büyük kan proteinleri Bowman kapsülüne geçemez.",
+                      "year": null
+                    },
+                    {
+                      "id": "q12",
+                      "text": "Nefron kanalcıklarında gerçekleşen geri emilim (reabsorpsiyon) olayı ve maddelerin emilim oranları ile ilgili aşağıdaki bilgilerden hangisi doğrudur?",
+                      "options": [
+                        "Süzüntüdeki glikoz ve amino asitlerin sadece %50'si geri emilir",
+                        "Kas metabolizması ürünü olan kreatin tamamen kana geri emilir",
+                        "Sağlıklı bir insanda glikoz ve amino asitlerin %100'ü geri emilir",
+                        "Suyun tamamı aktif taşıma ile nefron kanallarından geri emilir"
+                      ],
+                      "answer": 2,
+                      "explanation": "Geri Emilim Oranları: Sağlıklı bireylerde glikoz ve amino asitlerin tamamı geri emilirken, kreatin hiç geri emilmez.",
+                      "year": null
+                    },
+                    {
+                      "id": "q13",
+                      "text": "Nefronun proksimal tüpünde geri emilim ve salgılama süreçleri gerçekleşirken hücresel düzeyde aktif taşıma yapılması gerekmektedir. Proksimal tüp epitel hücreleri aktif taşıma için gerekli olan ATP enerjisini hangi organelden karşılar?",
+                      "options": [
+                        "Mitokondri",
+                        "Ribozom",
+                        "Lizozom",
+                        "Kloroplast"
+                      ],
+                      "answer": 0,
+                      "explanation": "ATP Üretimi: Proksimal tüp epitel hücrelerindeki aktif taşıma enerjisi yoğun şekilde bulunan mitokondrilerden sağlanır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q14",
+                      "text": "Nefronun Henle kulpunun inen ve çıkan kolları madde geçirgenlikleri açısından birbirinden farklı özellik gösterir. Henle kulpunun inen kolu ile ilgili aşağıdakilerden hangisi doğrudur?",
+                      "options": [
+                        "Suya karşı tamamen geçirgensizdir, sadece tuz emilir",
+                        "Suya karşı geçirgendir, doku sıvısına osmozla su çıkar ve süzüntü derişikleşir",
+                        "Aktif taşıma ile glikozun tamamını kana geri kazandırır",
+                        "Ürenin %100 oranında kana geri emilmesini sağlar"
+                      ],
+                      "answer": 1,
+                      "explanation": "Henle Kulpu İnen Kol: Suya geçirgen, tuza dirençlidir; su osmozla dışarı çıktığı için süzüntünün derişimi artar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q15",
+                      "text": "Henle kulpunun çıkan kolunda süzüntü yukarı doğru ilerlerken gerçekleşen değişim aşağıdakilerin hangisinde doğru açıklanmıştır?",
+                      "options": [
+                        "Su geri emilimi maksimum düzeye ulaşır",
+                        "Süzüntüdeki glikoz miktarı artış gösterir",
+                        "Hücre dışına yoğun şekilde su verilerek süzüntü hipertonik hale gelir",
+                        "Suya geçirgen değildir; tuz geri emilerek süzüntü seyreltik hale gelir"
+                      ],
+                      "answer": 3,
+                      "explanation": "Henle Kulpu Çıkan Kol: Suya geçirgen değildir; tuz geri emildiği için süzüntü yukarılara çıktıkça seyreltik hale gelir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q16",
+                      "text": "Vücutta su yetersizliği çekildiğinde kandaki ozmotik basınç artar. Bu durumda hipofiz bezinin arka lobundan salgılanarak böbrek distal tüplerinden suyun geri emilimini artıran hormon aşağıdakilerden hangisidir?",
+                      "options": [
+                        "İnsülin",
+                        "Aldosteron",
+                        "ADH (Antidiüretik Hormon / Vazopressin)",
+                        "Eritropoietin"
+                      ],
+                      "answer": 2,
+                      "explanation": "ADH Hormonu: Hipofizden salgılanan ADH, böbrek tüplerinden suyun geri emilimini artırarak kanın su dengesini korur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q17",
+                      "text": "Böbrek üstü bezinin kabuk bölgesinden salgılanan ve distal tüp hücrelerine etki ederek sodyum (Na+) iyonlarının geri emilimini artırırken potasyum (K+) iyonlarının atılımını sağlayan hormon aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Aldosteron",
+                        "Tiroksin",
+                        "Oksitosin",
+                        "Glukagon"
+                      ],
+                      "answer": 0,
+                      "explanation": "Aldosteron: Böbrek nefronlarından sodyumun geri emilmesini, potasyumun ise atılmasını düzenleyen hormondur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q18",
+                      "text": "Bir maddenin kandaki normal derişim miktarına \"eşik değer\" denir. Şeker hastası olan bir bireyin kanındaki glikoz seviyesi eşik değerin üzerine çıktığında nasıl bir fizyolojik durum gözlenir?",
+                      "options": [
+                        "Glikozun tamamı aktif taşıma ile nefronlarda depolanır",
+                        "Glomerulus kılcallarında süzülme tamamen durur",
+                        "Glikozun fazlası karaciğere gönderilerek üreye dönüştürülür",
+                        "Glikozun nefron kanallarından geri emilimi yetersiz kalır ve fazlası idrarla dışarı atılır"
+                      ],
+                      "answer": 3,
+                      "explanation": "Eşik Değer: Kandaki derişimi eşik değeri aşan maddelerin fazlası geri emilemez ve idrarla atılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q19",
+                      "text": "Süzülme olayı ile Bowman kapsülüne geçemeyen bazı ilaç kalıntıları (penisilin gibi), amonyak, hidrojen iyonları ve gıda boyalarının kılcal damarlardan nefron kanallarına aktif taşıma ile iletilmesi işlemine ne ad verilir?",
+                      "options": [
+                        "Filtrasyon (Süzülme)",
+                        "Salgılama (Aktif boşaltım)",
+                        "Reabsorpsiyon (Geri emilim)",
+                        "Hemodiyaliz"
+                      ],
+                      "answer": 1,
+                      "explanation": "Salgılama (Aktif Boşaltım): Kan kılcallarından nefron kanalcıklarına aktif taşıma ile atık maddelerin iletilmesidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q20",
+                      "text": "Böbrekler kanı süzüp idrar oluşturmanın yanı sıra hormon salgılama görevine de sahiptir. Kırmızı kan hücrelerinin (alyuvar) kemik iliğinde üretilmesini uyaran ve büyük kısmı böbreklerde sentezlenen hormon aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Renin",
+                        "Kalsitonin",
+                        "Eritropoietin (EPO)",
+                        "Parathormon"
+                      ],
+                      "answer": 2,
+                      "explanation": "Eritropoietin (EPO): Böbreklerden salgılanarak kırmızı kan hücrelerinin (alyuvar) yapımını uyaran hormondur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q21",
+                      "text": "Kronik böbrek yetmezliği yaşayan hastalarda böbrek dokusundaki nefron kaybına bağlı olarak eritropoietin hormonu sentezi belirgin şekilde azalır. Bu durum hastada aşağıdakilerden hangisinin ortaya çıkmasına neden olur?",
+                      "options": [
+                        "Renal anemi (kansızlık)",
+                        "Kan şekerinin aşırı yükselmesi",
+                        "Kemik yoğunluğunun aşırı artması",
+                        "İdrar miktarının aşırı çoğalması"
+                      ],
+                      "answer": 0,
+                      "explanation": "Renal Anemi: Böbrek yetmezliğinde eritropoietin eksikliğine bağlı olarak alyuvar üretimi düşer ve anemi gelişir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q22",
+                      "text": "Spor organizasyonlarında bazı sporcuların alyuvar sayılarını yapay olarak artırmak amacıyla dışarıdan eritropoietin (EPO) hormonu enjekte etmeleri spor etiği ve kuralları açısından nasıl değerlendirilir?",
+                      "options": [
+                        "Yan etkisi olmayan doğal bir vitamin desteğidir",
+                        "Sadece idrar yolu enfeksiyonu tedavisidir",
+                        "Kas kütlesini artıran protein takviyesidir",
+                        "Yasaklanmış bir doping uygulamasıdır"
+                      ],
+                      "answer": 3,
+                      "explanation": "Doping: Eritropoietin hormonunun performans artırma amacıyla kullanımı uluslararası spor kurallarınca doping kabul edilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q23",
+                      "text": "Böbreğin havuzcuk (pelvis) kısmında mineral ve tuz birikimiyle oluşan, idrar yollarında ilerlerken şiddetli ağrı ve doku tahribatına bağlı idrarda kan görülmesine yol açan rahatsızlık aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Piyelonefrit",
+                        "Böbrek taşı",
+                        "Sistit",
+                        "Renal anemi"
+                      ],
+                      "answer": 1,
+                      "explanation": "Böbrek Taşı: Genellikle kalsiyum içerikli olup havuzcukta oluşur, şiddetli ağrı ve idrarda kanamaya yol açabilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q24",
+                      "text": "Akut böbrek yetmezliği ile kronik böbrek yetmezliği arasındaki temel fark aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+                      "options": [
+                        "Akut yetmezlik kalıcıdır, kronik yetmezlik ise geçicidir",
+                        "Akut yetmezlikte diyaliz kesin tedavi sağlarken kronikte işe yaramaz",
+                        "Akut böbrek yetmezliği geçici işlev kaybıdır; kronik yetmezlik ise kalıcı böbrek hasarıdır",
+                        "Akut yetmezlik sadece kadınlarda, kronik yetmezlik erkeklerde görülür"
+                      ],
+                      "answer": 2,
+                      "explanation": "Böbrek Yetmezliği Türleri: Akut yetmezlik geçici fonksiyon kaybıyken, kronik böbrek yetmezliği geri dönüşümsüz kalıcı hasardır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q25",
+                      "text": "İdrar yolu enfeksiyonlarının (özellikle E. coli kaynaklı) kadınlarda erkeklere oranla daha sık görülmesinin temel anatomik sebebi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kadınlarda üretra (dış idrar kanalı) uzunluğunun erkeklere göre daha kısa olması",
+                        "Kadın böbreklerinin daha az nefron barındırması",
+                        "Kadınlarda mesane kapasitesinin erkeklerden büyük olması",
+                        "Kadınlarda böbrek atardamarının daha dar olması"
+                      ],
+                      "answer": 0,
+                      "explanation": "İdrar Yolu Enfeksiyonu: Kadınlarda üretranın erkeklere göre daha kısa olması bakterilerin mesaneye ulaşmasını kolaylaştırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q26",
+                      "text": "İdrar yolu enfeksiyonunun sadece mesane ile sınırlı kalmayıp böbreklere ve üst idrar kanallarına kadar yayılması durumunda oluşan tablo fizyolojide nasıl adlandırılır?",
+                      "options": [
+                        "Sistit",
+                        "Piyelonefrit",
+                        "Nefrit",
+                        "Diyaliz"
+                      ],
+                      "answer": 1,
+                      "explanation": "Piyelonefrit: Enfeksiyonun üst idrar yolları ve böbreklere kadar ilerlemesi durumudur; sadece mesanedekine sistit denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q27",
+                      "text": "Böbrek yetmezliği hastalarında kanda biriken zararlı atıkların ve fazla sıvının yarı geçirgen zarlardan oluşan yapay bir makine yardımıyla temizlenmesi işlemine ne ad verilir?",
+                      "options": [
+                        "Filtrasyon",
+                        "Diseksiyon",
+                        "Salgılama",
+                        "Hemodiyaliz (Diyaliz)"
+                      ],
+                      "answer": 3,
+                      "explanation": "Hemodiyaliz: Kanın yapay böbrek makinesi aracılığıyla zararlı maddelerden arındırılması işlemidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q28",
+                      "text": "Diyaliz makinesine bağlanarak yaşamını sürdüren hastalarla ilgili olarak aşağıdaki ifadelerden hangisi doğrudur?",
+                      "options": [
+                        "Diyaliz tedavisi böbrek yetmezliğini tamamen iyileştiren kesin tedavidir",
+                        "Diyaliz hastalarının su içme ve beslenme kısıtlamaları tamamen kalkar",
+                        "Diyaliz kalıcı bir tedavi olmayıp hastanın yaşam süresini ve kalitesini artırır; kesin tedavi böbrek naklidir",
+                        "Diyaliz makinesi haftada bir kez 10 dakika bağlanmakla yeterli olur"
+                      ],
+                      "answer": 2,
+                      "explanation": "Diyaliz İşlemi: Diyaliz kalıcı tedavi sağlamaz, destekleyici bir yöntemdir; kesin tedavi böbrek naklidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q29",
+                      "text": "Tıpta beyin ölümü gerçekleşmiş bireylerden alınan organlarla yapılan nakillere ne ad verilir?",
+                      "options": [
+                        "Kadavra böbrek nakli",
+                        "Canlı böbrek nakli",
+                        "Ototransplantasyon",
+                        "Yapay doku nakli"
+                      ],
+                      "answer": 0,
+                      "explanation": "Kadavra Nakli: Beyin ölümü gerçekleşmiş kişilerden yapılan organ nakillerine kadavra nakli denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q30",
+                      "text": "Böbrek nakli sonrasında alıcının bağışıklık sisteminin nakledilen böbreği yabancı doku olarak algılayıp antikor üreterek organı reddetmesini önlemek amacıyla nakil öncesinde ne yapılmalıdır?",
+                      "options": [
+                        "Hastaya yüksek dozda eritropoietin verilmeli",
+                        "Hasta sürekli diyaliz makinesine bağlanmalı",
+                        "Ayrıntılı kan ve doku uyuşmazlığı testleri yapılmalı",
+                        "Böbreğin sadece öz bölgesi nakledilmeli"
+                      ],
+                      "answer": 2,
+                      "explanation": "Doku Uyuşmazlığı: Organ reddini önlemek için nakil öncesinde kan ve doku uyum testleri eksiksiz uygulanmalıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q31",
+                      "text": "Boğaz enfeksiyonları, bademcik iltihapları veya diş çürüklerinin zamanında tedavi ettirilmemesi üriner sistemde nasıl bir sağlık sorununa yol açabilir?",
+                      "options": [
+                        "Şeker hastalığına (Diyabet)",
+                        "Böbrek iltihaplanmasına (Nefrit)",
+                        "Böbrek taşlarının erimesine",
+                        "Eritropoietin hormonunun aşırı artmasına"
+                      ],
+                      "answer": 1,
+                      "explanation": "Nefrit: Vücuttaki enfeksiyon odaklarının mikroorganizmaları böbreklere ulaşarak iltihaplanmaya (nefrit) sebep olabilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q32",
+                      "text": "Aşağıdakilerden hangisi böbreklerin vücutta üstlendiği temel fizyolojik görevlerden biri değildir?",
+                      "options": [
+                        "Su, elektrolit ve asit-baz dengesini düzenlemek",
+                        "Eritropoietin hormonu salgılayarak alyuvar yapımını uyarmak",
+                        "D vitaminini aktif hale getirmek",
+                        "Sindirim enzimlerini sentezleyip ince bağırsağa salgılamak"
+                      ],
+                      "answer": 3,
+                      "explanation": "Böbreğin Görevleri: Böbrekler boşaltım, homeostasi, hormon üretimi ve vitamin aktifleştirmede görev alır; sindirim enzimi üretmez.",
+                      "year": null
+                    },
+                    {
+                      "id": "q33",
+                      "text": "Sağlıklı bir bireyin idrar analizinde aşağıda verilen maddelerden hangisinin bulunması beklenmez?",
+                      "options": [
+                        "Glikoz (Şeker)",
+                        "Üre ve ürik asit",
+                        "Sodyum ve potasyum iyonları",
+                        "Su ve kreatinin"
+                      ],
+                      "answer": 0,
+                      "explanation": "İdrar Bileşimi: Sağlıklı bireylerde nefronda süzülen glikozun %100'ü geri emildiğinden idrarda glikoz bulunmaz.",
+                      "year": null
+                    },
+                    {
+                      "id": "q34",
+                      "text": "Proksimal tüpteki epitel hücreleri vücut sıvılarının asit-baz (pH) dengesini korumak için hidrojen (H+) iyonları salgılar. Süzüntünün aşırı asidik olmasını engellemek amacıyla hangi madde sentezlenerek H+ iyonları tamponlanır?",
+                      "options": [
+                        "Glikoz",
+                        "Amonyak (NH3)",
+                        "Albümin",
+                        "Eritropoietin"
+                      ],
+                      "answer": 1,
+                      "explanation": "pH Dengesi ve Amonyak: Proksimal tüpte amonyak (NH3) sentezlenerek H+ iyonları tutulur ve amonyum (NH4+) şeklinde tamponlanır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q35",
+                      "text": "Glomerulus kılcallarındaki kan basıncı yükseldiğinde veya vücut sıcaklığı arttığında nefrondaki süzülme (filtrasyon) hızı ve günlük idrar miktarı nasıl etkilenir?",
+                      "options": [
+                        "Süzülme hızı yavaşlar, idrar miktarı azalır",
+                        "Süzülme hızı tamamen durur",
+                        "Süzülme hızı artar, günlük idrar miktarı çoğalır",
+                        "Süzülme hızı değişmez, sadece geri emilim artar"
+                      ],
+                      "answer": 2,
+                      "explanation": "Süzülme Hızı: Kan basıncı ve sıcaklık artışı glomeruler süzülme hızını ve dolayısıyla oluşan günlük idrar miktarını artırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q36",
+                      "text": "Böbrek nefronunda yer alan distal tüp ile ilgili olarak aşağıda verilen ifadelerden hangisi yanlıştır?",
+                      "options": [
+                        "NaCl aktif taşıma ile geri emilir",
+                        "ADH etkisiyle suyun geri emilimi gerçekleşir",
+                        "Aldosteron etkisiyle sodyum emilirken potasyum atılır",
+                        "Glikoz ve amino asitlerin ana geri emilim merkezidir"
+                      ],
+                      "answer": 3,
+                      "explanation": "Distal Tüp: Glikoz ve amino asitlerin %100'ü proksimal tüpte geri emilir; distal tüp glikoz emilim yeri değildir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q37",
+                      "text": "Proksimal tüpten kana madde geri emilimi gerçekleşirken sodyum (Na+) ve suyun taşınma biçimleri aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+                      "options": [
+                        "Na+: Aktif taşıma | Su: Pasif taşıma (Osmoz)",
+                        "Na+: Pasif taşıma | Su: Aktif taşıma",
+                        "Na+: Salgılama | Su: Filtrasyon",
+                        "Na+: Ekzositoz | Su: Fagositoz"
+                      ],
+                      "answer": 0,
+                      "explanation": "Proksimal Tüpte Taşınma: Sodyum (Na+) aktif taşıma ile çekilirken, su onu osmozla (pasif taşıma) takip ederek geri emilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q38",
+                      "text": "İdrar toplama kanallarının öz bölgesindeki Malpighi piramitlerinin tepesinden döküldüğü ve idrarın geçici olarak toplandığı böbrek iç haznesi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Bowman kapsülü",
+                        "Korteks",
+                        "Havuzcuk (Pelvis)",
+                        "Glomerulus"
+                      ],
+                      "answer": 2,
+                      "explanation": "Havuzcuk (Pelvis): Nefron kanallarında oluşan idrarın böbrek içinde toplandığı merkezî haznedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q39",
+                      "text": "Nefron kanallarından süzülen ve geri emilen maddelerin hareketi düşünüldüğünde, pasif taşımayla idrar toplama kanalından doku sıvısına ve kana bir miktar geri emilen azotlu atık aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Amonyak",
+                        "Üre",
+                        "Kreatin",
+                        "Ürik asit"
+                      ],
+                      "answer": 1,
+                      "explanation": "Üre Geri Emilimi: İdrar toplama kanalından ürenin yaklaşık %50'si pasif taşımayla doku sıvısına ve kana geri emilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q40",
+                      "text": "Üriner sistem sağlığını korumak ve böbrek taşı oluşum riskini en aza indirmek isteyen bir bireyin günlük yaşamında dikkat etmesi gereken en temel alışkanlık aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Su tüketimini kısıtlamak",
+                        "Aşırı tuzlu ve baharatlı besinlerle beslenmek",
+                        "Düzenli olarak protein tozu kullanmak",
+                        "Yeterli ve bol miktarda su/sıvı tüketmek"
+                      ],
+                      "answer": 3,
+                      "explanation": "Böbrek Sağlığı: Yeterli ve bol miktarda su tüketimi böbrek taşlarının ve idrar yolu enfeksiyonlarının önlenmesinde en temel kuraldır.",
+                      "year": null
+                    }
+                  ]
+                },
+                {
+                  "id": "tbnxj45",
+                  "title": "Üreme Sistemi ve Embriyonik Gelişim",
+                  "objective": "Canlıların soylarını devam ettirebilmeleri ve kalıtsal bilgiyi yeni nesillere aktarabilmeleri açısından üreme süreci hayati bir yere sahiptir . İnsanda üreme sistemi, neslin sürdürülmesini sağlayan özel üreme hücrelerinin (gametlerin) üretilmesi ve yeni bir yaşamın temellerinin atılması işlevini üstlenir . Ders boyunca dişi ve erkek üreme sistemlerinin yapısını ve işleyişini, menstrual döngüyü, üreme sağlığını koruma ilkelerini ve döllenmeyle başlayan embriyonik gelişim evrelerini genel hatlarıyla inceleyeceğiz . Bu dersi tamamladığınızda, insan fizyolojisinin bu temel sürecini, üreme sisteminin sağlıklı işleyişini ve yaşamın oluşum basamaklarını bütünsel bir şekilde öğrenmiş olacaksınız.",
+                  "summary": {
+                    "type": "html",
+                    "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnX6UoVdPsUtaNTsDoVB23RvcaR6ix7Xr3-YEaACNgh4OZdLlk3aCR2Um9dGX0ye3Wo_lrl63zuUu1FNIiKE-CQyXkNm0R8Yvy2nWHYDVygC_YZcUEaTGuvF_u834l5givi5BF7E9mFG_zxivVXQO8QueF9AjqHrK7HkVwXd-lfk4d7w/s1600/secmeli-biyoloji2-3.webp\">"
+                  },
+                  "video": null,
+                  "questions": []
+                }
+              ]
+            },
+            {
+              "id": "unjzey7",
+              "title": "Komünite Ve Popülasyon Ekolojisi Ders Notları",
+              "single": false,
+              "topics": [
+                {
+                  "id": "ttgryzy",
+                  "title": "Komünite Ekolojisi",
+                  "objective": "Doğada canlılar tek başına yaşamak yerine çevresindeki diğer türlerle sürekli bir etkileşim ve denge içinde bulunurlar . Bu derste inceleyeceğimiz komünite kavramı, belirli bir alanda bir arada yaşayan ve birbirleriyle çeşitli bağlar kuran farklı canlı türlerinin oluşturduğu toplulukları ifade eder . Ders boyunca komünitelerin yapısını şekillendiren çevresel faktörleri , canlılar arasındaki rekabet ve av-avcı ilişkilerini , birlikte yaşamı simgeleyen simbiyotik ilişkileri  ve zamanla yaşanan sıralı tür değişimleri olan süksesyon sürecini  genel hatlarıyla ele alacağız. Bu dersi tamamladığınızda; komünitelerin yapısına etki eden etmenleri, türler arasındaki etkileşimleri ve komünitelerdeki süksesyon süreçlerini kavramış olacaksınız.",
+                  "summary": {
+                    "type": "html",
+                    "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDqt3zcQiL5DOI1n-Pd7sw7p4T94aGEp0tTvNge-tkgat9yvyW67H_RHYjnEMr5pIMHzj9ZtTq7n00QJJwM6o-72K9QdAN-uU_IpLgwOEiVXfDFIZqRseARELgqo15Qu6yXmOSd0yeKr8Yb3f0RkQ2XdKJ39RWipi7Jl0g_ShCaevmdA/s1600/secmeli-biyoloji2-4.webp\">"
+                  },
+                  "video": null,
+                  "questions": []
+                },
+                {
+                  "id": "tzpilu1",
+                  "title": "Popülasyon Ekolojisi",
+                  "objective": "Doğadaki canlı topluluklarının bir arada nasıl yaşayıp çevresiyle etkileştiğini anlamak, hem doğal dengeleri hem de dünyamızın geleceğini kavrayabilmemiz açısından büyük bir önem taşımaktadır . Popülasyon ekolojisi ve demografi dinamikleri dersimiz; belirli bir alanda yaşayan aynı tür canlıların oluşturduğu popülasyonların yapısını, birey sayılarını ve zaman içerisindeki değişim süreçlerini merkeze almaktadır . Ders süresince popülasyonların yoğunluğunu ve alan üzerindeki dağılım tiplerini, yaş piramitleri ile hayatta kalma eğrilerini, çevre direnci ve taşıma kapasitesine bağlı büyüme modellerini, dünyadaki ve ülkemizdeki nüfus değişimlerini genel hatlarıyla keşfedeceğiz . Bu dersi tamamladığınızda, canlı topluluklarının sayısal ve yapısal dinamiklerini grafikler üzerinden analiz etme ve ekolojik ayak izinin çevre üzerindeki etkilerini değerlendirme becerisi kazanacaksınız.",
+                  "summary": {
+                    "type": "html",
+                    "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtOXFugLMTcyybJe_ymAzBbOEMqKXfJyafYGPtSZozpCt1wN8Z3x49ETzC7t8TSynaIgYA9rtmuFTlEUq1w_mBDvL6r4bX7_LPt-_CNWQhehs96j_xvpTHlDHFn7AJqcVxedqGhsH6DxP7vujPD0OuRBDya74MRfOjQp_Vj6kpL7F1GA/s1600/secmeli-biyoloji2-5.webp\"><table><tbody><tr><th>Soru</th><th>Şıklar</th><th>Doğru Şık</th><th>Kısa Açıklama</th></tr><tr><td>İnsanlarda solunum sisteminin temel işlevi, hücresel solunum için gerekli olan oksijeni dış ortamdan almak ve metabolik faaliyetler sonucunda oluşan karbondioksiti vücuttan uzaklaştırmaktır. Bu bilgiye göre, insan solunum sistemini oluşturan organların sırasıyla doğru dizilimi aşağıdakilerden hangisidir?</td><td>A) Burun – Yutak – Gırtlak – Soluk Borusu – AkciğerlerB) Burun – Gırtlak – Yutak – Akciğerler – Soluk BorusuC) Yutak – Burun – Soluk Borusu – Gırtlak – AkciğerlerD) Burun – Soluk Borusu – Gırtlak – Yutak – Akciğerler</td><td><strong>A</strong></td><td>Solunum Organları Sıralaması: Dışarıdan alınan hava sırasıyla <strong>burun, yutak, gırtlak, soluk borusu ve akciğerler</strong> yolunu izler.</td></tr><tr><td>Soluk alma sırasında havanın ağız yerine burundan alınması sağlık açısından daha faydalıdır. Burun iç yüzeyini kaplayan yapılar havayı filtre eder ve uygun koşullara getirir. Aşağıdakilerden hangisi burnun solunan hava üzerindeki temel işlevlerinden biri değildir?</td><td>A) Mukus salgısı sayesinde havayı nemlendirmekB) Oksijeni doğrudan alyuvardaki hemoglobine bağlamakC) İçindeki kıl ve kılcal damarlar yardımıyla havayı ısıtmakD) Solunan havadaki toz ve yabancı maddeleri tutmak</td><td><strong>B</strong></td><td>Burun İşlevleri: Oksijenin hemoglobine bağlanması burunda değil, <strong>akciğer alveol kılcallarında</strong> gerçekleşir.</td></tr><tr><td>Sindirim ve solunum sistemlerinin kesişim noktasında bulunan yutak, alınan besinlerin yemek borusuna, havanın ise soluk borusuna yönlendirilmesinde rol oynar. Yutulma esnasında besinlerin soluk borusuna kaçmasını engelleyen özel kıkırdak yapı aşağıdakilerden hangisidir?</td><td>A) BronşçukB) Pleura zarıC) Epiglottis (Gırtlak kapağı)D) Silli epitel</td><td><strong>C</strong></td><td>Gırtlak Kapağı: Yutkunma sırasında <strong>epiglottis</strong> soluk borusunu kapatarak besinlerin solunum yoluna kaçmasını önler.</td></tr><tr><td>Soluk borusu (trakea); epitel doku, kıkırdak halkalar ve bağ dokudan oluşan tüp şeklinde bir organdır. Soluk borusunun iç yüzeyinde bulunan silli epitel hücrelerin temel görevi aşağıdakilerden hangisidir?</td><td>A) Gaz değişimini doğrudan gerçekleştirmekB) Göğüs içi basıncı düşürerek akciğerleri genişletmekC) Kan hücresi üreterek hemoglobini dolaşıma katmakD) Mukus ile tutulan toz ve yabancı maddeleri sillerin tek yönlü hareketiyle yukarı itip dışarı atmak</td><td><strong>D</strong></td><td>Silli Epitel Görevi: Mukus ile tutulan yabancı maddeler <strong>silli epitel hücrelerinin tek yönlü ve yukarı hareketi</strong> sayesinde dışarı atılır.</td></tr><tr><td>İnsanda sağ ve sol akciğerlerin lop (bölme) sayıları birbirinden farklıdır. Sol akciğerin iki loptan oluşmasının temel anatomik sebebi aşağıdakilerden hangisidir?</td><td>A) Sol akciğerin altında kalbin bulunmasıB) Karaciğerin sağ tarafta büyük yer kaplamasıC) Diyafram kasının yalnızca sol tarafta yükselmesiD) Sol bronşun sağ bronşa göre daha uzun olması</td><td><strong>A</strong></td><td>Akciğer Yapısı: Sol akciğerin altında <strong>kalp</strong> yer aldığı için iki bölmeli, sağ akciğer ise üç bölmelidir.</td></tr><tr><td>Akciğerlerin dış yüzeyini örten iki katlı zar tabakasına 'pleura' denir. Bu iki zar arasında pleura sıvısı yer almaktadır. Pleura sıvısının vücuttaki temel işlevi aşağıdakilerden hangisidir?</td><td>A) Alveollerde gaz alışverişi için enzim salgılamakB) Kaburgaların soluk alıp verme sırasında akciğerlere zarar vermesini önlemek ve hareketi kolaylaştırmakC) Kanda bikarbonat iyonlarının taşınmasını sağlamakD) Solunan havadaki bakterileri kimyasal olarak yok etmek</td><td><strong>B</strong></td><td>Pleura Sıvısı: Zarlar arasındaki <strong>pleura sıvısı</strong>, kaburga hareketlerinin akciğere zarar vermesini önler ve soluk alıp vermede hareketi kolaylaştırır.</td></tr><tr><td>Soluk borusu akciğerlere girmeden önce iki ana kola ayrılır. Bu kollara 'bronş' adı verilir. Bronşlar akciğer dokusu içinde daha küçük dallara ayrılarak hangi yapıları oluşturur?</td><td>A) EpiglottisB) SinüslerC) Bronşçuklar (Bronşiyoller)D) Pleura zarları</td><td><strong>C</strong></td><td>Bronşçuk Yapısı: Akciğer içine giren bronşlar dallanarak daha küçük kılcal havayolları olan <strong>bronşçukları (bronşiyol)</strong> oluşturur.</td></tr><tr><td>Bronşçukların uç kısımlarında yer alan, etrafı yoğun kılcal damar ağıyla kaplı tek katlı yassı epitelden oluşan küçük hava keseciklerine 'alveol' denir. Alveollerin solunum sistemindeki temel işlevi aşağıdakilerden hangisidir?</td><td>A) Soluk borusundaki mukus miktarını düzenlemekB) Ses tellerini titreştirerek konuşmayı sağlamakC) Diyafram kasının kasılma hızını kontrol etmekD) Akciğerlerin solunum yüzeyini artırarak kandaki gaz değişimini gerçekleştirmek</td><td><strong>D</strong></td><td>Alveol İşlevi: <strong>Alveoller</strong>, akciğer solunum yüzeyini genişleterek oksijen ve karbondioksitin difüzyonla değişimini sağlar.</td></tr><tr><td>Diyafram, göğüs boşluğu ile karın boşluğunu birbirinden ayıran çizgili kas yapısında bir tabakadır. Soluk alma (inspirasyon) sırasında diyafram kasında ve göğüs boşluğunda gerçekleşen değişim aşağıdakilerden hangisinde doğru verilmiştir?</td><td>A) Diyafram kasılır ve düzleşir, göğüs boşluğu genişler.B) Diyafram gevşer ve kubbeleşir, göğüs boşluğu daralır.C) Diyafram gevşer, göğüs iç basıncı artar.D) Diyafram kasılır ve kubbeleşir, akciğer hacmi küçülür.</td><td><strong>A</strong></td><td>Soluk Alma Mekanizması: Soluk alma esnasında <strong>diyafram kası kasılarak düzleşir</strong> ve göğüs boşluğu genişler.</td></tr><tr><td>Soluk verme (ekspirasyon) sürecinde göğüs ve akciğer iç basıncında meydana gelen değişimlerle ilgili aşağıdakilerden hangisi doğrudur?</td><td>A) Diyafram düzleşir, akciğer hava basıncı düşer.B) Kaburgalar arası kaslar gevşer, göğüs boşluğu daralır ve akciğer içi basınç artar.C) Göğüs hacmi büyür ve dışarıdaki hava akciğere emilir.D) Akciğer kasları kasılarak havayı dışarı itinir.</td><td><strong>B</strong></td><td>Soluk Verme Mekanizması: Soluk verirken kaslar gevşer, göğüs boşluğu daralır ve <strong>akciğer iç hava basıncı artarak</strong> hava dışarı atılır.</td></tr><tr><td>Sağlıklı bir yetişkinde dinlenme halindeki soluk alıp verme sayısı dakikada ortalama 12-18 kezdir. Soluk alıp verme hızı ile ilgili olarak verilen aşağıdaki ifadelerden hangisi doğrudur?</td><td>A) Egzersiz sırasında vücudun oksijen ihtiyacı azaldığı için soluk alma yavaşlar.B) Çocuklarda soluk alıp verme hızı yetişkinlere göre daha yavaştır.C) Yaş ve metabolizma hızına bağlı olarak çocuklarda soluk alıp verme hızı yetişkinlerden daha hızlıdır.D) Soluk alıp verme hızı yalnızca akciğerdeki pleura sıvısı miktarına bağlıdır.</td><td><strong>C</strong></td><td>Solunum Hızı: Yaş grupları kıyaslandığında <strong>çocuklarda soluk alıp verme hızı</strong> yetişkinlere oranla daha yüksektir.</td></tr><tr><td>Hemoglobin, kırmızı kan hücrelerinde (alyuvarlarda) bulunan ve solunum gazlarını taşıyan kırmızı renkli bir pigmenttir. Hemoglobin molekülünün yapısı ve özellikleri ile ilgili hangisi yanlıştır?</td><td>A) Protein yapılıdır ve demir atomu içerir.B) Yapısında dört adet hem grubu bulundurur.C) Her bir hem grubu bir molekül oksijen bağlayabilir.D) İnsan ve diğer omurgalılarda alyuvarda değil, sadece kan plazmasında çözünmüş olarak bulunur.</td><td><strong>D</strong></td><td>Hemoglobin Konumu: Omurgalı canlılarda hemoglobin <strong>alyuvar hücresinin içinde</strong> yer alır; omurgasızlarda ise plazmada bulunabilir.</td></tr><tr><td>Solunum gazlarından oksijenin kanda taşınma biçimleri değerlendirildiğinde, oksijenin büyük çoğunluğu (%98) alyuvar içinde hemoglobine bağlanarak taşınır. Oksijenin hemoglobinle birleşmesi sonucu oluşan bileşik aşağıdakilerden hangisidir?</td><td>A) Oksihemoglobin (HbO2)B) Karbominohemoglobin (HbCO2)C) Karbonik asit (H2CO3)D) Bikarbonat (HCO3-)</td><td><strong>A</strong></td><td>Oksijen Taşınması: Oksijen alyuvardaki hemoglobinle birleşerek <strong>oksihemoglobin (HbO2)</strong> yapısını oluşturur.</td></tr><tr><td>Oksijenin dokulara iletilmesi sırasında gerçekleşen tepkime Hb + O2 -&gt; HbO2 şeklindedir. Bu tepkimenin 'oksihemoglobin oluşumu' yönünde ilerlediği organ kılcal damarı aşağıdakilerden hangisidir?</td><td>A) Karaciğer kılcallarıB) Akciğer (Alveol) kılcallarıC) Çizgili kas kılcallarıD) Böbrek kılcalları</td><td><strong>B</strong></td><td>Oksihemoglobin Oluşumu: Oksijen derişiminin yüksek olduğu <strong>akciğer kılcal damarlarında</strong> hemoglobin oksijeni bağlayarak HbO2 oluşturur.</td></tr><tr><td>Doku kılcal damarlarına ulaşan oksihemoglobin (HbO2) molekülü, buradaki oksijen kısmi basıncının düşük olması nedeniyle HbO2 -&gt; Hb + O2 reaksiyonu ile oksijeni serbest bırakır. Serbest kalan oksijen hücrelere nasıl geçer?</td><td>A) Aktif taşıma ile ATP harcanarak geçer.B) Endositoz yöntemiyle koful oluşturarak alınır.C) Difüzyon kuralı gereğince çok yoğun olduğu kandan az yoğun olduğu doku sıvısına ve hücreye geçer.D) Silli epitel hücrelerinin hareketiyle itilerek geçer.</td><td><strong>C</strong></td><td>Oksijenin Dokulara Geçişi: Oksijen, kandan doku sıvısına ve hücrelere <strong>difüzyon</strong> mekanizması ile geçer.</td></tr><tr><td>Hücresel solunum sonucu dokularda açığa çıkan karbondioksitin (CO2) kanda alveollere taşınması farklı yollarla gerçekleşir. Aşağıdakilerden hangisi karbondioksitin kanda taşınma yollarından biri değildir?</td><td>A) Kan plazmasında çözünmüş olarak (%5-7)B) Alyuvarlarda hemoglobine bağlanarak karbominohemoglobin şeklinde (%15-20)C) Alyuvarda suyla birleşip bikarbonat iyonlarına dönüşerek (%73-80)D) Soluk borusu kıkırdaklarında depolanarak</td><td><strong>D</strong></td><td>CO2 Taşınma Yolları: Karbondioksit kan plazmasında <strong>çözünmüş, karbominohemoglobin ve bikarbonat</strong> şeklinde taşınır; depolanma yapılmaz.</td></tr><tr><td>Doku kılcallarında karbondioksitin hemoglobine bağlanmasıyla Hb + CO2 -&gt; HbCO2 tepkimesi gerçekleşir. Bu reaksiyon sonucunda meydana gelen molekülün adı nedir?</td><td>A) KarbominohemoglobinB) OksihemoglobinC) Karbonik anhidrazD) Bikarbonat iyonu</td><td><strong>A</strong></td><td>Karbominohemoglobin: Karbondioksitin alyuvarda hemoglobine bağlanmasıyla <strong>karbominohemoglobin (HbCO2)</strong> oluşur.</td></tr><tr><td>Karbondioksitin kanda taşınmasında önemli bir rol oynayan ve CO2 + H2O &lt;-&gt; H2CO3 tepkimesini çift yönlü (tersinir) olarak katalizleyen enzim aşağıdakilerden hangisidir?</td><td>A) PepsinB) Karbonik anhidrazC) AmilazD) DNA polimeraz</td><td><strong>B</strong></td><td>Karbonik Anhidraz Enzimi: Su ve karbondioksitin birleşerek <strong>karbonik asit</strong> oluşturmasını ve tekrar ayrışmasını <strong>karbonik anhidraz</strong> enzimi sağlar.</td></tr><tr><td>Doku kılcallarında karbondioksitin suyla birleşmesi sonucu oluşan karbonik asit (H2CO3) kararsız bir bileşiktir ve hemen H+ ve HCO3- iyonlarına ayrışır. Ayrışan hidrojen (H+) iyonları kanda nasıl taşınır?</td><td>A) Kan plazmasında serbestçe çözünerekB) Epiglottis kapağına tutunarakC) Alyuvar içinde hemoglobine bağlanarak (HbH)D) Akciğer zarları arasına salgılanarak</td><td><strong>C</strong></td><td>Hidrojen Taşınması: Karbonik asidin ayrışmasıyla açığa çıkan hidrojen (H+) iyonları <strong>hemoglobin molekülüne bağlanarak (HbH)</strong> alveol kılcallarına taşınır.</td></tr><tr><td>Dokularda oluşan bikarbonat iyonları (HCO3-) alyuvardan difüzyonla kan plazmasına geçer ve alveol kılcallarına kadar plazmada taşınır. Akciğer kılcallarına gelindiğinde bikarbonat iyonlarının izlediği yol hangisidir?</td><td>A) Doğrudan idrar vasıtasıyla vücuttan atılır.B) Böbreklere taşınarak glukoza dönüştürülür.C) Hücre duvarına yapışarak orada kalır.D) Yeniden alyuvara girer, H+ ile birleşip karbonik asidi oluşturur ve enzimle CO2 ile H2O'ya ayrışır.</td><td><strong>D</strong></td><td>Bikarbonatın Dönüşümü: Akciğer kılcalında bikarbonat alyuvara girip <strong>karbonik aside</strong> dönüşür, ardından CO2 ve H2O'ya ayrılarak solukla atılır.</td></tr><tr><td>Akciğer alveollerinin enfeksiyon kapması ve iltihaplanması sonucunda alveollere sıvı ve kan dolmasıyla karakterize olan, sıklıkla Streptococcus pneumoniae bakterisinin yol açtığı solunum yolu rahatsızlığı aşağıdakilerden hangisidir?</td><td>A) Pnömoni (Zatürre)B) Gırtlak kanseriC) AstımD) Amfizem</td><td><strong>A</strong></td><td>Pnömoni (Zatürre): Alveollerin iltihaplanması ve sıvı dolması ile seyreden bakteriyel akciğer hastalığı <strong>pnömoni (zatürre)</strong> olarak adlandırılır.</td></tr><tr><td>Bakteriler vasıtasıyla bulaşan, öksürük yoluyla damlacık enfeksiyonu şeklinde insandan insana geçen, genellikle kalabalık ve havasız ortamlarda yayılım gösteren akciğer hastalığı aşağıdakilerden hangisidir?</td><td>A) KOAHB) Tüberküloz (Verem)C) AstımD) Pnömoni</td><td><strong>B</strong></td><td>Tüberküloz (Verem): Kalabalık ortamlarda öksürükle bulaşan ve bakterilerin neden olduğu enfeksiyon hastalığı <strong>tüberküloz (verem)</strong> hastalığıdır.</td></tr><tr><td>Polenler, tozlar, sigara dumanı veya soğuk hava gibi tetikleyicilerin etkisiyle bronşlarda mukoza ödemi oluşması ve hava yollarının kronik iltihaplanarak daralması sonucu nefes darlığı krizlerine yol açan hastalık hangisidir?</td><td>A) VeremB) ZatürreC) AstımD) Gırtlak kanseri</td><td><strong>C</strong></td><td>Astım Rahatsızlığı: Kronik iltihaplanma ve mukoza ödemi nedeniyle <strong>bronşların daralması ve nefes darlığı krizleri</strong> astım hastalığının belirtisidir.</td></tr><tr><td>Uzun süreli sigara kullanımı ve zararlı toz/duman solunması nedeniyle soluk borusundaki sillerin tahrip olması, bronşların tıkanması ve akciğerlerin erken yaşlanması ile gelişen kronik engelleyici hastalık hangisidir?</td><td>A) PnömoniB) TüberkülozC) Gırtlak kanseriD) KOAH (Kronik Obstrüktif Akciğer Hastalığı)</td><td><strong>D</strong></td><td>KOAH Hastalığı: Tütün ürünleri ve toz solunması sonucu bronşların uzun süreli tıkanması ve akciğer harabiyeti <strong>KOAH</strong> olarak bilinir.</td></tr><tr><td>Sigara dumanındaki zararlı maddelerin zamanla hava keseciklerinin (alveollerin) ve bronşların yapısını bozarak doku harabiyete ve esneklik kaybına yol açması sonucu ortaya çıkan özel tablo aşağıdakilerden hangisidir?</td><td>A) AmfizemB) PnömoniC) GripD) Nefrit</td><td><strong>A</strong></td><td>Amfizem: Sigara ve zararlı gazların etkisiyle <strong>hava keseciklerinin (alveollerin) harabiyete uğraması</strong> amfizem hastalığına yol açar.</td></tr><tr><td>Akciğer hücrelerinin anormalleşerek kontrolsüz çoğalması sonucu oluşan akciğer kanseri vakalarının %90'ından fazlasında temel etken tütün kullanımıdır. Ayrıca pasif içicilik de bu riski belirgin oranda artırmaktadır. Ders kaynağına göre pasif içicilik akciğer kanseri riskini yüzde kaç oranında artırır?</td><td>A) %10B) %32C) %50D) %75</td><td><strong>B</strong></td><td>Pasif İçicilik Riski: Tütün dumanına maruz kalma anlamına gelen <strong>pasif içicilik akciğer kanseri riskini %32</strong> oranında artırır.</td></tr><tr><td>İnşaat, gemi yapımı, otomotiv ve izolasyon gibi sektorlerde kullanılan, bazı toprak ve kayalarda saç gibi ince lifler halinde bulunan ve solunduğunda kanser riskini artıran madde aşağıdakilerden hangisidir?</td><td>A) HemoglobinB) MukusC) AsbestD) Bikarbonat</td><td><strong>C</strong></td><td>Asbest Maddesi: Doğada lifli yapıda bulunan <strong>asbest</strong>, izolasyon ve sanayi alanlarında çalışanlarda kanser riskini artıran tehlikeli bir maddedir.</td></tr><tr><td>Gırtlak kanserleri tüm vücut kanserlerinin yaklaşık %3'ünü oluşturmaktadır. Gırtlak kanseri vakalarının yaklaşık %60 gibi büyük bir bölümü gırtlağın hangi bölgesinde gelişim gösterir?</td><td>A) Soluk borusu kıkırdak halkalarındaB) Alveol duvarlarındaC) Burun mukozasındaD) Ses tellerinin üzerinde</td><td><strong>D</strong></td><td>Gırtlak Kanseri Konumu: Gırtlak kanseri en sık <strong>ses tellerinin üzerinde (%60 oranında)</strong> meydana gelir.</td></tr><tr><td>Tozlu iş ortamlarında çalışan personelin solunum sağlığını korumak ve meslek hastalıklarını önlemek adına uygulanabilecek en etkili yöntemlerden biri aşağıdakilerden hangisidir?</td><td>A) Çalışma ortamının ıslatılarak veya nemlendirilerek tozun havaya dağılmasını önlemekB) Ağızdan daha sık nefes alıp verilmesini sağlamakC) Akciğerlerdeki pleura sıvısını tamamen kurutmakD) Kan plazmasındaki bikarbonat miktarını azaltmak</td><td><strong>A</strong></td><td>İş Sağlığı Önlemleri: Tozlu ortamlarda <strong>ortamın ıslatılması veya nemlendirilmesi</strong>, tozun havaya yayılarak solunmasını engeller.</td></tr><tr><td>Tüberküloz (verem) hastalığına karşı toplumsal ve bireysel bağışıklık kazanmak amacıyla çocukluk döneminde yaptırılması gereken aşı aşağıdakilerden hangisidir?</td><td>A) Hepatit B aşısıB) BCG (Verem) aşısıC) Tetanos aşısıD) Çiçek aşısı</td><td><strong>B</strong></td><td>Verem Aşısı: Tüberküloz hastalığından korunmak için <strong>BCG aşısı</strong> yaptırılması gerekmektedir.</td></tr><tr><td>Bir insan soğuk havalarda dışarıda yürürken soluk alırken ağız yerine burun kullanmayı tercih etmiştir. Bu durumun solunum sağlığına katkısı ile ilgili aşağıdakilerden hangisi söylenebilir?</td><td>A) Oksijenin doğrudan karaciğerde depolanmasını sağlar.B) Akciğerdeki alveol sayısını hemen iki katına çıkarır.C) Soğuk havanın ısıtılıp nemlendirilerek ve süzülerek akciğerlere ulaşmasını sağlar.D) Soluk borusundaki kıkırdak halkaların kemikleşmesini hızlandırır.</td><td><strong>C</strong></td><td>Burundan Nefes Alma: Burun, dışarıdan alınan <strong>soğuk havayı ısıtır, nemlendirir ve tozları süzerek</strong> akciğerleri korur.</td></tr><tr><td>Kanın 100 mililitresinde yaklaşık 15 gram hemoglobin bulunmaktadır. Hemoglobin molekülünde oksijenin bağlandığı demir içeren özel gruba ne ad verilir?</td><td>A) EpitelB) BronşiolC) PleuraD) Hem</td><td><strong>D</strong></td><td>Hem Grubu: Hemoglobin molekülünde demir atomunun yer aldığı ve oksijen bağlayan bölüme <strong>hem</strong> molekülü denir.</td></tr><tr><td>Doku kılcal damarlarında hücrelerden kana geçen karbondioksit ile ilgili olarak gerçekleşen tepkimelerden biri olan CO2 + H2O -&gt; H2CO3 reaksiyonu alyuvar içerisinde gerçekleşir. Bu reaksiyon sonucunda oluşan H2CO3 molekülü nasıl bir özellik taşır?</td><td>A) Kararsız bir asit olup hemen H+ ve HCO3- iyonlarına ayrışır.B) Kararlı bir bileşik olup doğrudan solukla dışarı atılır.C) Alyuvarın kırmızı rengini veren ana pigmenttir.D) Akciğer kılcallarında oksijen depolanmasını sağlar.</td><td><strong>A</strong></td><td>Karbonik Asit Özelliği: Karbonik asit (H2CO3) <strong>kararsız bir bileşiktir</strong> ve hızla hidrojen ile bikarbonat iyonlarına ayrılır.</td></tr><tr><td>Solunum sisteminde havanın geçtiği yollar düşünüldüğünde, hem gıda maddelerinin hem de havanın geçtiği ortak geçit bölgesi aşağıdakilerden hangisidir?</td><td>A) AlveolB) Yutak (Farinks)C) BronşçukD) Pleura zarı</td><td><strong>B</strong></td><td>Yutak (Farinks): <strong>Yutak</strong>, ağız ve burun boşluğunun birleştiği, hem hava hem de besin geçişinin olduğu ortak bölgedir.</td></tr><tr><td>Gırtlak yapısında bulunan ve sesin oluşmasını sağlayan esnek yapılar aşağıdakilerden hangisidir?</td><td>A) Alveol keseleriB) Kıkırdak halkalarC) Ses telleriD) Diyafram kası</td><td><strong>C</strong></td><td>Ses Telleri: Gırtlak içerisinde kıkırdak doku ile korunan ve konuşmayı sağlayan <strong>ses telleri</strong> bulunur.</td></tr><tr><td>Akciğer kılcal damarlarında kandan alveollere gaz geçişi gerçekleşirken, maddelerin moleküler hareket mantığı aşağıdakilerden hangisine dayanır?</td><td>A) Enzimler aracılığıyla aktif taşıma yapılmasınaB) Hücrelerin yutma hareketi olan fagositozaC) Protein pompalarıyla ATP harcanmasınaD) Gazların yüksek kısmi basınçtan düşük kısmi basınca doğru difüzyonuna</td><td><strong>D</strong></td><td>Gaz Değişim Mekanizması: Alveol ve kılcal damarlar arasındaki gaz alışverişi tamamen <strong>difüzyon</strong> prensibine dayanır.</td></tr><tr><td>Yoğun egzersiz yapan bir sporcuda doku hücrelerinin oksijen tüketimi ve karbondioksit üretimi hızla artmaktadır. Bu süreçte kandaki karbondioksit miktarının artması soluk alıp vermeyi nasıl etkiler?</td><td>A) Solunum merkezini uyararak soluk alıp verme hızını ve derinliğini artırır.B) Diyafram kasının tamamen felç olmasına yol açar.C) Soluk alıp vermeyi tamamen durdurur.D) Alyuvardaki hemoglobin miktarını anında sıfırlar.</td><td><strong>A</strong></td><td>Solunum Kontrolü: Kandaki CO2 artışı ortamı asitleştirerek <strong>solunum merkezini uyarır ve soluk alıp vermeyi hızlandırır</strong>.</td></tr><tr><td>İnsan akciğerlerinde bulunan alveollerin duvar yapısı ile ilgili olarak aşağıdakilerden hangisi doğrudur?</td><td>A) Çok katlı çizgili kas dokusundan oluşmuştur.B) Gaz difüzyonunu kolaylaştıran tek katlı yassı epitel dokudan oluşmuştur.C) Kalın kıkırdak tabakasıyla kaplıdır.D) İçinde kan damarı barındırmayan bağ dokudur.</td><td><strong>B</strong></td><td>Alveol Duvarı Yapısı: Alveoller gaz değişimini kolaylaştırmak amacıyla son derece ince olan <strong>tek katlı yassı epitelden</strong> oluşmuştur.</td></tr><tr><td>Soluk borusunun yapısında bulunan 'C' şeklindeki kıkırdak halkaların temel işlevi aşağıdakilerden hangisidir?</td><td>A) Besinlerin yutulmasını tamamen engellemekB) Oksijeni depolayarak kana yavaşça vermekC) Soluk borusunun kapanmasını önleyerek havanın sürekli açık bir yoldan geçmesini sağlamakD) Kana kırmızı rengini veren hemoglobini sentezlemek</td><td><strong>C</strong></td><td>Kıkırdak Halkaların Görevi: Soluk borusundaki <strong>kıkırdak halkalar</strong>, borunun esneyip kapanmasını engelleyerek hava yolunu daima açık tutar.</td></tr><tr><td>Tütün ürünlerinde bulunan katran ve zararlı maddelerin solunum sistemine verdiği zararlarla ilgili aşağıdakilerden hangisi yanlıştır?</td><td>A) Soluk borusundaki epitel hücrelerinin sillerini tahrip eder.B) Solunum yollarında mikroorganizmaların birikmesini kolaylaştırır.C) Alveol ve bronşların esnekliğini bozarak harabiyete yol açar.D) Akciğerlerin yaşlanmasını geciktirerek solunum kapasitesini artırır.</td><td><strong>D</strong></td><td>Tütünün Zararları: Sigara ve tütün ürünleri <strong>akciğerlerin daha erken yaşlanmasına</strong> ve kapasitesinin düşmesine neden olur.</td></tr></tbody></table>"
+                  },
+                  "video": null,
+                  "questions": []
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "secmeli-biyoloji-3",
