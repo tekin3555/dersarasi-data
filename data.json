@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-07T19:40:38.110Z",
+  "updatedAt": "2026-12-07T19:48:42.424Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -23263,7 +23263,528 @@
                     "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnX6UoVdPsUtaNTsDoVB23RvcaR6ix7Xr3-YEaACNgh4OZdLlk3aCR2Um9dGX0ye3Wo_lrl63zuUu1FNIiKE-CQyXkNm0R8Yvy2nWHYDVygC_YZcUEaTGuvF_u834l5givi5BF7E9mFG_zxivVXQO8QueF9AjqHrK7HkVwXd-lfk4d7w/s1600/secmeli-biyoloji2-3.webp\">"
                   },
                   "video": null,
-                  "questions": []
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "text": "İnsanda eşeyli üreme sürecinde dişi ve erkek üreme hücreleri (gametler) farklı yapısal özelliklere sahiptir. Dişi ve erkek üreme hücrelerinin karşılaştırılmasıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+                      "options": [
+                        "Yumurta hücresi bol sitoplazmalı ve hareketsizken, sperm hücresi küçük, az sitoplazmalı ve kamçılıdır.",
+                        "Sperm hücresi yumurta hücresine göre daha büyük ve bol miktarda besin deposuna sahiptir.",
+                        "Yumurta hücresi kamçısı sayesinde aktif hareket ederken, sperm hücresi pasif olarak taşınır.",
+                        "Spermler yumurtaya göre çok daha az sayıda üretilir ve sitoplazma miktarı daha fazladır."
+                      ],
+                      "answer": 0,
+                      "explanation": "Üreme Hücreleri: Dişi gameti olan yumurta hücresi büyük, bol sitoplazmalı ve hareketsiz; erkek gameti olan sperm hücresi ise küçük, kamçılı ve hareketlidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q2",
+                      "text": "Dişi üreme sistemi; üreme hücrelerinin üretilmesi, hormon salgılanması ve embriyonun gelişimi gibi hayati işlevleri yerine getiren organlardan oluşur. Aşağıdakilerden hangisi dişi üreme sistemine ait yapılardan biri değildir?",
+                      "options": [
+                        "Ovaryum (Yumurtalık)",
+                        "Epididimis kanalı",
+                        "Fallop tüpü (Yumurtalık kanalı)",
+                        "Uterus (Döl yatağı)"
+                      ],
+                      "answer": 1,
+                      "explanation": "Dişi Üreme Organları: Epididimis erkek üreme sistemine ait bir kanal olup spermlerin olgunlaştığı yerdir; dişi üreme sisteminde yer almaz.",
+                      "year": null
+                    },
+                    {
+                      "id": "q3",
+                      "text": "Bir kız çocuğunun doğum anındaki yumurtalık potansiyeli ve ergenlik dönemiyle başlayan süreçle ilgili verilen bilgilerden hangisi doğrudur?",
+                      "options": [
+                        "Yeni doğan kız çocuğunda hiç yumurta taslağı bulunmaz, tüm yumurtalar ergenlikte sıfırdan üretilir.",
+                        "Doğumda bulunan yaklaşık 300.000 birincil oositin tamamı menopoza kadar olgunlaşarak dışarı atılır.",
+                        "Yeni doğan bir kız çocuğunda yaklaşık 300.000 birincil oosit bulunur ve ergenlikten menopoza kadar bunlardan yaklaşık 300-500 tanesi olgunlaşır.",
+                        "Yumurtalıklardaki folikül keseleri sadece progesteron hormonu salgılar."
+                      ],
+                      "answer": 2,
+                      "explanation": "Birincil Oosit ve Folikül: Kız çocukları doğduklarında yumurtalıklarında yaklaşık 300.000 birincil oosit bulunur; ancak ergenlikten menopoza kadar bunlardan sadece 300-500 tanesi olgunlaşarak kullanılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q4",
+                      "text": "Döllenme olayının gerçekleştiği ve döllenmiş yumurtanın ilk mitoz bölünmelerini geçirdiği dişi üreme sistemi bölümü aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Serviks (Rahim ağzı)",
+                        "Ovaryum (Yumurtalık)",
+                        "Vajina",
+                        "Fallop tüpü (Yumurtalık kanalı)"
+                      ],
+                      "answer": 3,
+                      "explanation": "Döllenme Yeri: Yumurtanın spermle karşılaşıp döllendiği ve ilk mitoz bölünmelerin gerçekleştiği yer Fallop tüpüdür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q5",
+                      "text": "Uterus (döl yatağı) iç yüzeyini kaplayan, mukus salgılayan ve bol kan damarı içeren tabakaya ne ad verilir?",
+                      "options": [
+                        "Müyometriyum",
+                        "Endometriyum",
+                        "Epitelium",
+                        "Periton"
+                      ],
+                      "answer": 1,
+                      "explanation": "Endometriyum: Uterusun iç kısmını kaplayan, bol kan damarlı ve mukus salgılayan tabakaya endometriyum denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q6",
+                      "text": "Dişi anatomisiyle ilgili aşağıdaki ifadelerden hangisi üretra ve vajina ilişkisini doğru açıklar?",
+                      "options": [
+                        "Üretra ve vajina aynı kanaldır ve idrar ile yumurta aynı açıklıktan atılır.",
+                        "Vajinanın üretra ile doğrudan bağlantısı olup döllenmemiş yumurta üretradan atılır.",
+                        "Vajinanın üretra (idrar kanalı) ile bağlantısı yoktur; dişilerde üreme kanalı ile boşaltım kanalı ayrı açıklıklara sahiptir.",
+                        "Serviks, üretrayı doğrudan dış ortama bağlayan organdır."
+                      ],
+                      "answer": 2,
+                      "explanation": "Dişi Anatomisi: Kadınlarda üreme sistemi (vajina) ile idrar sistemi (üretra) birbirinden tamamen bağımsız ayrı açıklıklardır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q7",
+                      "text": "İdrar torbasından çıkan idrar kanalına üretra denir. Kadınlarda üretranın erkeğe göre daha kısa olması ve anüs ile vajinaya yakın konumlanması aşağıdaki durumlardan hangisine neden olmaktadır?",
+                      "options": [
+                        "Kadınların erkeklere oranla daha sık idrar yolu enfeksiyonu geçirmesine",
+                        "Menstrual döngünün düzensizleşmesine",
+                        "Yumurta üretiminin durmasına",
+                        "Gebelik süresinin uzamasına"
+                      ],
+                      "answer": 0,
+                      "explanation": "İdrar Yolu Enfeksiyonu: Kadınlarda üretranın kısa olması ve çevresel organlara yakınlığı nedeniyle bakterilerin ulaşması kolaylaşır, bu da idrar yolu enfeksiyonu riskini artırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q8",
+                      "text": "Dişilerde ortalama 28 gün süren menstrual döngünün kalıcı olarak sona ermesi ve yumurtlamanın bitmesi durumuna ne ad verilir?",
+                      "options": [
+                        "Ovulasyon",
+                        "Menstruasyon",
+                        "Puberte",
+                        "Menopoz"
+                      ],
+                      "answer": 3,
+                      "explanation": "Menopoz: Yumurtlama ve menstrual döngünün kalıcı olarak sonlanması durumuna menopoz denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q9",
+                      "text": "Menstrual döngünün hormonal kontrolünde hipotalamustan salgılanarak ön hipofizi uyaran ve FSH ile LH salgılanmasını sağlayan hormon aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Östrojen",
+                        "Progesteron",
+                        "Salgılatıcı Hormon (RF / GnRH)",
+                        "Oksitosin"
+                      ],
+                      "answer": 2,
+                      "explanation": "Salgılatıcı Hormon (RF): Hipotalamustan salgılanan RF (releasing hormon), ön hipofizi uyararak FSH ve LH hormonlarının salgılanmasını düzenler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q10",
+                      "text": "Menstrual döngünün folikül evresinde gelişen folikülden salgılanan ve uterus duvarında mitozu hızlandırarak kan miktarını artıran hormon aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Östrojen",
+                        "Progesteron",
+                        "LH",
+                        "Testosteron"
+                      ],
+                      "answer": 0,
+                      "explanation": "Östrojen Hormonu: Folikül evresinde gelişen folikülden salgılanan östrojen, rahim duvarında mitozu hızlandırarak endometriyumu kalınlaştırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q11",
+                      "text": "Olgunlaşan folikülün çatlaması ve yumurtanın serbest kalarak fallop tüpüne geçmesi (ovulasyon) hangi hormonun kandaki seviyesinin tepe noktasına ulaşmasıyla gerçekleşir?",
+                      "options": [
+                        "FSH",
+                        "LH (Lüteinleştiren Hormon)",
+                        "Progesteron",
+                        "Testosteron"
+                      ],
+                      "answer": 1,
+                      "explanation": "LH ve Ovulasyon: Hipofizden salgılanan LH hormonunun ani artışı folikülün çatlamasını ve ovulasyonun (yumurtlamanın) gerçekleşmesini sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q12",
+                      "text": "Ovulasyon sonrasında çatlayan folikülün sarı renkli yağ damlacıkları ile dolmasıyla oluşan yapının (korpus luteum) temel işlevi nedir?",
+                      "options": [
+                        "Yalnızca FSH salgılayarak yeni folikül gelişimini başlatmak",
+                        "Yumurta hücresinin kamçı kazanmasını sağlamak",
+                        "Sadece androjen hormonları üreterek ikincil cinsiyet özelliklerini geliştirmek",
+                        "Çok miktarda progesteron ve az miktarda östrojen salgılayarak rahim iç duvarını embriyoya hazırlamak"
+                      ],
+                      "answer": 3,
+                      "explanation": "Korpus Luteum: Çatlayan folikülden oluşan korpus luteum (sarı cisim), yoğun miktarda progesteron salgılayarak rahim duvarını embriyonun tutunması için süngerimsi ve zengin yapıda tutar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q13",
+                      "text": "Menstrual döngü sırasında atılan yumurta döllenmezse gerçekleşen fizyolojik süreçlerle ilgili aşağıdakilerden hangisi doğrudur?",
+                      "options": [
+                        "Korpus luteum büyümeye devam eder ve progesteron salgısı zirve yapar.",
+                        "Endometriyum tabakası kalıcı olarak kemikleşir.",
+                        "Progesteron miktarı aşırı artarak gebeliği başlatır.",
+                        "Korpus luteumun yapısı bozulur, progesteron azalır ve rahim iç duvarı parçalanarak kanamayla (menstruasyon) dışarı atılır."
+                      ],
+                      "answer": 3,
+                      "explanation": "Menstruasyon Evresi: Döllenme gerçekleşmediğinde korpus luteum bozulur, progesteron düşer ve endometriyum dokusu kanamayla dışarı atılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q14",
+                      "text": "Erkek eşey bezleri olan testislerin vücut dışında skrotum (testis torbası) içinde yer almasının temel biyolojik nedeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Sperm oluşumu (spermatogenez) için vücut sıcaklığından daha düşük bir sıcaklığın gerekli olması",
+                        "Testislerin karın organlarına fiziksel baskı yapmasını engellemek",
+                        "Testosteron hormonunun vücut sıcaklığında parçalanmasını önlemek",
+                        "İdrar kesesinin hacmini genişletmek"
+                      ],
+                      "answer": 0,
+                      "explanation": "Skrotum ve Sıcaklık: Normal vücut sıcaklığı (37°C) sperm üretimi için uygun değildir; skrotum testisleri vücut sıcaklığından daha düşük tutarak sperm yapımını sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q15",
+                      "text": "Testislerde yer alan seminifer tüpçüklerde bulunan ve gelişmekte olan spermlerin beslenmesini, desteklenmesini ve korunmasını sağlayan hücreler hangisidir?",
+                      "options": [
+                        "Leydig hücreleri",
+                        "Spermatogonyumlar",
+                        "Sertoli hücreleri",
+                        "Folikül hücreleri"
+                      ],
+                      "answer": 2,
+                      "explanation": "Sertoli Hücreleri: Seminifer tüpçüklerdeki Sertoli hücreleri, sperm hücrelerinin beslenmesini, korunmasını ve desteklenmesini sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q16",
+                      "text": "Testislerdeki seminifer tüpçüklerin arasında yer alan ve erkek cinsiyet hormonu olan testosteronu salgılayan hücre grubu aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Sertoli hücreleri",
+                        "Leydig hücreleri",
+                        "Korpus luteum hücreleri",
+                        "Blastomerler"
+                      ],
+                      "answer": 1,
+                      "explanation": "Leydig Hücreleri: Testislerde tüpçükler arasında bulunan Leydig hücreleri, LH etkisiyle testosteron hormonu salgılar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q17",
+                      "text": "Seminifer tüpçüklerde oluşan spermlerin başlangıçta hareket ve döllenme yetenekleri yoktur. Spermlerin olgunlaşarak hareket ve döllenme yeteneği kazandığı kanal aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Epididimis kanalı",
+                        "Vas deferens",
+                        "Fallop tüpü",
+                        "Seminal kese"
+                      ],
+                      "answer": 0,
+                      "explanation": "Epididimis: Seminifer tüpçüklerde oluşan spermler epididimis kanalına geçerek burada yaklaşık 20 günde hareket ve döllenme yeteneği kazanır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q18",
+                      "text": "Erkek üreme ve boşaltım sisteminin ortak özellikleri ve yapılarıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+                      "options": [
+                        "Spermler ve idrar tamamen farklı iki dış açıklıktan vücudu terk eder.",
+                        "Vas deferens kanalı spermleri doğrudan böbreklere taşır.",
+                        "Testislerde sperm üretimi ergenlikte başlayıp menopozla sonlanır.",
+                        "Erkeklerde idrar ve sperm hücreleri üretradan dışarı atılır."
+                      ],
+                      "answer": 3,
+                      "explanation": "Erkek Üretrası: Erkeklerde dişilere farklı olarak üreme hücresi (sperm) ve boşaltım maddesi (idrar) tek bir kanaldan, yani üretradan atılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q19",
+                      "text": "Erkek üreme sisteminde hipofizden salgılanan FSH ve LH hormonlarının temel görevleri aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+                      "options": [
+                        "FSH: Testosteron salgılatır | LH: Yumurtlamayı engeller",
+                        "FSH: Sadece idrar oluşumunu hızlandırır | LH: Sperm hareketini durdurur",
+                        "FSH: Testislerde spermatogenezi uyarır | LH: Leydig hücrelerinden testosteron salgılanmasını sağlar",
+                        "FSH: Prostat bezini küçültür | LH: Sertoli hücrelerini yok eder"
+                      ],
+                      "answer": 2,
+                      "explanation": "Erkekte FSH ve LH: FSH testislerde sperm oluşumunu (spermatogenez) uyarırken, LH Leydig hücrelerini uyararak testosteron salgılatır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q20",
+                      "text": "Erkek üreme sisteminde yer alan yardımcı bezlerin (seminal kesecik, prostat bezi, cowper bezi) ürettiği seminal sıvının temel işlevi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Spermlerin DNA yapısını değiştirmek",
+                        "Spermlerin beslenmesini, korunmasını ve hareketini kolaylaştırmak",
+                        "Testislerin sıcaklığını artırmak",
+                        "Spermatogenezi tamamen durdurmak"
+                      ],
+                      "answer": 1,
+                      "explanation": "Seminal Sıvı: Yardımcı bezlerin salgıladığı sıvı, spermlere kaygan bir ortam sağlayarak hareketlerini kolaylaştırır ve beslenmelerini destekler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q21",
+                      "text": "Prostat bezinin idrar kesesinin hemen altında üretrayı saracak şekilde konumlanmasının sağladığı önemli fizyolojik işlev aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Spermlerin depo süresini sonsuz yapmak",
+                        "Testosteron hormonunu parçalamak",
+                        "Kas kasılmalarıyla spermin atılışı sırasında idrarın üretraya geçişini engelleyerek ikisinin aynı anda çıkışını önlemek",
+                        "Kan basıncını düşürmek"
+                      ],
+                      "answer": 2,
+                      "explanation": "Prostat Bezi İşlevi: Prostat bezi kasılarak boşalma esnasında idrar torbası boynunu kapatır; böylece sperm ve idrarın aynı anda çıkışını engeller.",
+                      "year": null
+                    },
+                    {
+                      "id": "q22",
+                      "text": "Sperm hücreleri ile yardımcı bezlerin salgıladığı seminal sıvının karışımına verilen ad ve normal 1 ml'deki ortalama sperm sayısı aşağıdakilerin hangisinde doğru verilmiştir?",
+                      "options": [
+                        "Semen — 50-150 milyon arası",
+                        "Zigot — 1-5 bin arası",
+                        "Plazma — 10-20 milyon arası",
+                        "Blastosit — 1-2 milyar arası"
+                      ],
+                      "answer": 0,
+                      "explanation": "Semen: Sperm ve seminal sıvı karışımına semen denir ve 1 ml semen içerisinde yaklaşık 50 ile 150 milyon arası sperm bulunur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q23",
+                      "text": "Laboratuvar ortamında yumurta ve sperm hücrelerinin vücut dışında birleştirilmesi ve oluşan embriyonun rahme yerleştirilmesi işlemine ne ad verilir?",
+                      "options": [
+                        "Oogenez",
+                        "Menstrüasyon",
+                        "Gastrulasyon",
+                        "İn Vitro Fertilizasyon (IVF / Tüp Bebek)"
+                      ],
+                      "answer": 3,
+                      "explanation": "İn Vitro Fertilizasyon (IVF): Vücut dışında (laboratuvarda) döllenme sağlanıp embriyonun anne rahmine transfer edilmesi işlemine tüp bebek (IVF) denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q24",
+                      "text": "Gebelik döneminde anne adayının sigara ve alkol tüketmesinin bebek üzerindeki olumsuz etkileriyle ilgili verilen bilgilerden hangisi doğrudur?",
+                      "options": [
+                        "Sigara ve alkol kullanımının anne karnındaki bebeğin gelişimine hiçbir etkisi yoktur.",
+                        "Sigara ve alkol bebekte gelişim geriliğine, düşük riskine ve sağlık sorunlarına yol açar.",
+                        "Alkol kullanımı bebeğin zeka gelişimini hızlandırır.",
+                        "Sigara kullanımı erken doğumu kesin olarak engeller."
+                      ],
+                      "answer": 1,
+                      "explanation": "Zararlı Alışkanlıklar ve Gebelik: Sigara ve alkol kullanımı, anne karnındaki bebekte gelişim geriliği, düşük ve çeşitli gelişimsel anomalilere sebep olur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q25",
+                      "text": "Aşağıdakilerden hangisi erkek üreme sisteminde görülebilen rahatsızlık veya hastalıklardan biridir?",
+                      "options": [
+                        "İnmemiş testis ve bel soğukluğu",
+                        "Erken menopoz ve rahim kanseri",
+                        "Yumurtalık kisti ve vajinal mantar",
+                        "Endometriyozis ve polikistik over"
+                      ],
+                      "answer": 0,
+                      "explanation": "Erkek Üreme Hastalıkları: İnmemiş testis, bel soğukluğu, frengi ve prostat sorunları erkek üreme sistemi rahatsızlıklarındandır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q26",
+                      "text": "Kürtaj işlemi ve aile planlamasıyla ilgili tıbbi ve etik ilkeler açısından aşağıdaki ifadelerden hangisi doğrudur?",
+                      "options": [
+                        "Kürtaj rutin ve standart bir doğum kontrol yöntemidir.",
+                        "Kürtaj yapılınca kadının üreme sistemi tamamen yenilenir.",
+                        "Kürtaj bir doğum kontrol yöntemi olmayıp, zorunlu tıbbi durumlarda hekim kontrolünde yapılan tıbbi bir müdahaledir.",
+                        "Aile planlaması sadece gebelik sonrasında uygulanan bir tedavidir."
+                      ],
+                      "answer": 2,
+                      "explanation": "Kürtaj İlkesi: Kürtaj bir korunma yöntemi değildir; gebeliğin zorunlu/tıbbi nedenlerle hekim tarafından sonlandırılması işlemidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q27",
+                      "text": "Dişi üreme kanalında yumurta ve sperm çekirdeklerinin kaynaşması olayına ve oluşan 2n kromozomlu ilk hücreye verilen isimler sırasıyla hangisidir?",
+                      "options": [
+                        "Oogenez — Folikül",
+                        "Döllenme — Zigot",
+                        "Segmentasyon — Morula",
+                        "Ovulasyon — Blastosit"
+                      ],
+                      "answer": 1,
+                      "explanation": "Döllenme ve Zigot: Yumurta ve spermin birleşmesine döllenme, bu birleşme sonucu oluşan diploit hücreye zigot denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q28",
+                      "text": "Zigotun oluşumunu, bölünmelerini, büyümesini ve doku/organ gelişim evrelerini inceleyen biyoloji alt bilim dalı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Histoloji",
+                        "Genetik",
+                        "Fizyoloji",
+                        "Embriyoloji"
+                      ],
+                      "answer": 3,
+                      "explanation": "Embriyoloji: Zigotun oluşumundan yeni bireyin meydana gelişine kadar olan gelişim süreçlerini inceleyen bilim dalı embriyolojidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q29",
+                      "text": "Zigot oluştuktan sonra başlayan hızlı ve birbirini takip eden mitoz bölünmelere ve bu bölünmeler sonucu oluşan her bir hücreye ne ad verilir?",
+                      "options": [
+                        "Gastrulasyon — Gastrula",
+                        "Organogenez — Fetüs",
+                        "Farklılaşma — Doku",
+                        "Segmentasyon — Blastomer"
+                      ],
+                      "answer": 3,
+                      "explanation": "Segmentasyon ve Blastomer: Zigotun hızlı mitoz bölünmelerine segmentasyon, bu bölünmelerle oluşan her bir hücreye blastomer denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q30",
+                      "text": "Segmentasyon evresinde hücre sayısı katlanarak artmasına ve çok sayıda blastomer oluşmasına rağmen, morula evresindeki embriyonun toplam kütlesinin zigottan daha hafif olmasının nedeni nedir?",
+                      "options": [
+                        "Dışarıya sürekli hücre atılması",
+                        "Hücrelerin çekirdeklerini kaybetmesi",
+                        "Hücrelerin büyümeden bölünmesi ve depolanmış besinin (vitellus) hücresel solunumda harcanması",
+                        "Hücrelerin içine su alarak büzüşmesi"
+                      ],
+                      "answer": 2,
+                      "explanation": "Morula ve Kütle Değişimi: Segmentasyon sırasında hücreler büyümeden bölünür ve yapısındaki vitellus enerji için harcandığından kütle başlangıçtaki zigottan azdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q31",
+                      "text": "Moruladaki hücrelerin dışa doğru göç etmesiyle oluşan içi sıvı dolu küre şeklindeki embriyonik yapıya ve ortasındaki geçici boşluğa ne ad verilir?",
+                      "options": [
+                        "Blastula — Blastosöl (Blastula boşluğu)",
+                        "Gastrula — Sindirim kanalı",
+                        "Morula — Plasenta",
+                        "Zigot — Sitoplazma"
+                      ],
+                      "answer": 0,
+                      "explanation": "Blastula ve Blastosöl: Hücrelerin dışa göçüyle içi sıvı dolu top şeklinde blastula yapısı ve ortasındaki blastosöl boşluğu oluşur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q32",
+                      "text": "Blastula evresindeki hücrelerin gelişimsel avantajı ve gaz alışverişini kolayca yapabilmelerinin temel nedeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Hücrelerin sert bir kabukla kaplanmış olması",
+                        "Tüm hücrelerin dış çevre veya sıvı dolu boşlukla temas halinde olması",
+                        "Hücrelerin plasentaya doğrudan damarlarla bağlı olması",
+                        "Göbek kordonunun bu evrede tam gelişmiş olması"
+                      ],
+                      "answer": 1,
+                      "explanation": "Blastula Hücre Yapısı: Blastulada hücreler tek tabakalı bir küre şeklinde dizildiği için çevresiyle temas halindedir ve gaz alışverişini doğrudan yapabilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q33",
+                      "text": "Blastula evresinden sonra hücrelerin içeri doğru çökmesiyle başlayan, ektoderm, endoderm ve mezoderm olmak üzere üç embriyonik tabakanın oluştuğu evre aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Segmentasyon",
+                        "Morula safhası",
+                        "Gastrulasyon (Tabakalaşma)",
+                        "Ovulasyon"
+                      ],
+                      "answer": 2,
+                      "explanation": "Gastrulasyon Evresi: Hücre göçleriyle ektoderm, endoderm ve mezoderm adı verilen üç temel embriyonik tabakanın oluştuğu evreye gastrulasyon denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q34",
+                      "text": "Gastrulasyon evresinde hücrelerin içeri doğru çökmesiyle embriyoda oluşan ilk boşluk aşağıdaki sistemlerden hangisinin taslağını oluşturur?",
+                      "options": [
+                        "Sinir sistemi boşluğu",
+                        "Dolaşım sistemi damarları",
+                        "İdrar torbası boşluğu",
+                        "İlk sindirim boşluğu"
+                      ],
+                      "answer": 3,
+                      "explanation": "Gastrula ve Sindirim Boşluğu: Gastrulasyonda içe doğru gerçekleşen hücre çöküntüsü, embriyonun ilk sindirim boşluğunu meydana getirir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q35",
+                      "text": "Embriyonik tabakaların (ektoderm, mezoderm, endoderm) genetik kontrol altında farklılaşarak organ taslaklarını oluşturması olayına ne ad verilir?",
+                      "options": [
+                        "Segmentasyon",
+                        "Organogenez",
+                        "Döllenme",
+                        "Menopoz"
+                      ],
+                      "answer": 1,
+                      "explanation": "Organogenez: Embriyonik tabakaların farklılaşarak doku ve organ taslaklarını oluşturması sürecine organogenez denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q36",
+                      "text": "Embriyoyu dıştan saran, içindeki sıvı sayesinde embriyoyu mekanik darbelere karşı koruyan ve sıcaklığın sabit kalmasını sağlayan embriyonik zar aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Amniyon zarı",
+                        "Vitellus kesesi",
+                        "Allantoyis",
+                        "Epitel zarı"
+                      ],
+                      "answer": 0,
+                      "explanation": "Amniyon Zarı ve Sıvısı: Amniyon zarı içindeki amniyon sıvısı, embriyoyu sarsıntılara karşı korur, kurumasını önler ve sıcaklığı sabit tutar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q37",
+                      "text": "İnsan gibi plasentalı memelilerde vitellus kesesinin kuş veya sürüngenlere göre çok küçük ve az gelişmiş olmasının nedeni nedir?",
+                      "options": [
+                        "Embriyonun hiç besine ihtiyaç duymaması",
+                        "Yumurtanın kabuklu olması",
+                        "Embriyonun oksijenini sudan karşılaması",
+                        "Embriyonun besin ve madde ihtiyacını anadan (plasenta aracılığıyla) karşılaması"
+                      ],
+                      "answer": 3,
+                      "explanation": "Vitellus Kesesi: Plasentalı memelilerde embriyo besinini anne kanından plasenta yoluyla aldığı için vitellus deposu küçülmüş ve işlevi azalmıştır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q38",
+                      "text": "Embriyonun gelişimi sürecinde gaz alışverişine katkı sağlayan ve ilerleyen dönemde göbek kordonunun yapısına katılarak körelen embriyonik zar aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Plasenta",
+                        "Sertoli zarı",
+                        "Allantoyis",
+                        "Endometriyum"
+                      ],
+                      "answer": 2,
+                      "explanation": "Allantoyis: Allantoyis metabolik atıkları toplar, gaz alışverişine katılır ve insan embriyosunda göbek bağı oluşumuna katılarak zamanla körelir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q39",
+                      "text": "Embriyonun en dışta kalan koruyucu zarı olan ve uterus iç duvarına doğru uzantılar oluşturarak plasentanın yapısına katılan zar aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Koriyon",
+                        "Amniyon",
+                        "Vitellus",
+                        "Miyezil"
+                      ],
+                      "answer": 0,
+                      "explanation": "Koriyon Zarı: Koriyon, embriyoyu en dıştan saran zardır ve rahim duvarına girintiler yaparak plasentanın oluşumuna katılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q40",
+                      "text": "Gebelik döneminde antibiyotik veya diğer ilaçların kullanımıyla ilgili sağlık kuralları açısından aşağıdakilerden hangisi kesinlikle uygulanmalıdır?",
+                      "options": [
+                        "Rastgele komşu tavsiyesiyle antibiyotik kullanılmalıdır.",
+                        "Zorunlu enfeksiyon durumlarında dahi ilaç kullanımının türü ve dozu mutlaka doktor kontrolünde belirlenmelidir.",
+                        "Gebelikte doktor reçetesi olsa dahi hiçbir ilaç kullanılmamalıdır.",
+                        "Antibiyotikler bebek gelişimini hızlandırdığı için yüksek dozda alınmalıdır."
+                      ],
+                      "answer": 1,
+                      "explanation": "Gebelikte İlaç Kullanımı: Gebelikte doktor bilgisi dışında ilaç/antibiyotik kullanılmamalı; gerek görüldüğünde türü ve dozu kesinlikle uzman doktor tarafından reçete edilmelidir.",
+                      "year": null
+                    }
+                  ]
                 }
               ]
             },
@@ -23281,7 +23802,528 @@
                     "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDqt3zcQiL5DOI1n-Pd7sw7p4T94aGEp0tTvNge-tkgat9yvyW67H_RHYjnEMr5pIMHzj9ZtTq7n00QJJwM6o-72K9QdAN-uU_IpLgwOEiVXfDFIZqRseARELgqo15Qu6yXmOSd0yeKr8Yb3f0RkQ2XdKJ39RWipi7Jl0g_ShCaevmdA/s1600/secmeli-biyoloji2-4.webp\">"
                   },
                   "video": null,
-                  "questions": []
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "text": "Belirli bir alanda karşılıklı ilişkiler içinde yaşayan farklı popülasyonların oluşturduğu canlı topluluğuna ne ad verilir?",
+                      "options": [
+                        "Komünite",
+                        "Popülasyon",
+                        "Ekolojik niş",
+                        "Ekoton"
+                      ],
+                      "answer": 0,
+                      "explanation": "Komünite, belirli bir alanda bir arada yaşayan ve etkileşim halinde olan farklı türlere ait popülasyonların oluşturduğu topluluktur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q2",
+                      "text": "Belli bir bölgede, belli bir zaman diliminde yaşayan ve kendi aralarında gen alışverişi yapabilen aynı türe ait bireyler topluluğu aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Ekosistem",
+                        "Komünite",
+                        "Popülasyon",
+                        "Klimaks"
+                      ],
+                      "answer": 2,
+                      "explanation": "Popülasyon, belirli bir alanda ve zamanda yaşayan, gen alışverişinde bulunabilen aynı tür canlıların oluşturduğu gruptur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q3",
+                      "text": "Karasal ekosistemlerde ekvatordan kutuplara doğru gidildikçe güneş ışınlarının geliş açısı değişir. Buna bağlı olarak tür çeşitliliğinde değişimler gözlenir. Karasal ortamlarda tür çeşitliliğini etkileyen en önemli temel faktör aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Suyun derinliği",
+                        "Enlem derecelerindeki farklılıklar",
+                        "Topraktaki humus oranı",
+                        "Parazit türlerin sayısı"
+                      ],
+                      "answer": 1,
+                      "explanation": "Tür çeşitliliği, karasal ortamlarda güneş ışınlarının geliş açısını ve iklimi değiştiren enlem derecelerine bağlı olarak şekillenir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q4",
+                      "text": "Sucul komünitelerde ışığın suyun derinliklerine ulaşabilme oranı fotosentez yapan üretici canlıların sayısını ve buna bağlı olarak canlı çeşitliliğini doğrudan etkiler. Buna göre sucul ekosistemlerde tür çeşitliliğini belirleyen en önemli iki faktör aşağıdakilerden hangisinde birlikte verilmiştir?",
+                      "options": [
+                        "Sıcaklık ve rüzgar hızı",
+                        "Enlem derecesi ve toprak yapısı",
+                        "Avcı sayısı ve karla kaplı olma süresi",
+                        "Suyun derinliği ve temizliği"
+                      ],
+                      "answer": 3,
+                      "explanation": "Sucul komüniteler, tür çeşitliliği açısından temel olarak suyun derinliği (ışık geçirgenliği) ve suyun temizliğinden etkilenir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q5",
+                      "text": "Bir ekolog farklı coğrafi bölgelerdeki canlı çeşitliliğini incelemektedir. Yapılan araştırmalarda sıcaklık, nem ve ışık gibi elverişli koşullar nedeniyle bir bölgedeki tür çeşitliliğinin diğer bölgelerden belirgin şekilde fazla olduğu tespit edilmiştir. Kaynaktaki bilgilere göre tür çeşitliliğinin en fazla olduğu bölge aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kutuplar",
+                        "Ekvator bölgeleri",
+                        "Yüksek dağ zirveleri",
+                        "Derin sualtı kanyonları"
+                      ],
+                      "answer": 1,
+                      "explanation": "Biyolojik çeşitlilik, güneş ışığı, nem ve sıcaklığın yüksek olduğu ekvator bölgelerinde kutuplara kıyasla çok daha fazladır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q6",
+                      "text": "Çayırlık bir alan ile ormanlık alan gibi iki komşu komünitenin birbiriyle kesiştiği ve dere kademeli olarak değiştiği geçiş bölgesine ne ad verilir?",
+                      "options": [
+                        "Ekoton",
+                        "Klimaks",
+                        "Niş",
+                        "Habitat"
+                      ],
+                      "answer": 0,
+                      "explanation": "Ekoton, komşu iki farklı komünitenin çakıştığı veya çalı gibi geçiş canlılarının bulunduğu kesişim bölgesidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q7",
+                      "text": "Geçiş bölgeleri olan ekotonlarda her iki komüniteye ait canlı türleri bir arada barınabilmektedir. Buna göre ekoton bölgelerinde yaşayan canlıların popülasyon ve çevre özellikleriyle ilgili aşağıdakilerden hangisi doğrudur?",
+                      "options": [
+                        "Tür çeşitliliği azdır.",
+                        "Birey sayıları son derece fazladır.",
+                        "Çevre koşullarına toleransları düşüktür.",
+                        "Tür çeşitliliği fazla, birey sayıları az ve çevre toleransları yüksektir."
+                      ],
+                      "answer": 3,
+                      "explanation": "Ekoton özellikleri, her iki komüniteden tür barındırdığı için yüksek tür çeşitliliği, az birey sayısı ve değişen koşullara yüksek tolerans içermesidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q8",
+                      "text": "Canlıların besin, yaşama alanı ve çiftleşme gibi sınırlı kaynakları elde etmek amacıyla birbirleriyle mücadele etmesine rekabet denir. Aynı türe ait bireyler arasındaki rekabete tür içi rekabet, farklı türler arasındaki rekabete ise türler arası rekabet adı verilir. Buna göre aşağıdakilerden hangisi tür içi rekabete örnektir?",
+                      "options": [
+                        "Aslan ile kaplanın tavşan avlamak için yarışması",
+                        "Aynı tohumla beslenen farklı kuş türlerinin rekabeti",
+                        "Bir tarlada yan yana ekilmiş buğdayların su ve mineraller için yarışması",
+                        "Köpek balığı ile Echeneis balığının birlikte yaşaması"
+                      ],
+                      "answer": 2,
+                      "explanation": "Tür içi rekabet, aynı türe mensup buğday bireylerinin topraktaki su ve mineral gibi sınırlı kaynaklar için yarışması durumudur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q9",
+                      "text": "Bir çiftçi tarlasına buğday tohumları ekmektedir. Tohumların bir kısmını çok yakın aralıklarla, bir kısmını ise geniş aralıklarla toprağa dikmiştir. Tohumların ekim mesafesinin tür içi rekabete etkisiyle ilgili aşağıdakilerden hangisi doğrudur?",
+                      "options": [
+                        "Yakın aralıklarla ekildiğinde su ve mineral rekabeti artar.",
+                        "Uzak aralıklarla ekildiğinde türler arası rekabet başlar.",
+                        "Ekim aralığının rekabet şiddetine hiçbir etkisi yoktur.",
+                        "Yakın ekim yapıldığında rekabet tamamen ortadan kalkar."
+                      ],
+                      "answer": 0,
+                      "explanation": "Rekabet şiddeti, aynı tür bireyleri birbirine yakın ekildiğinde sınırlı kaynaklar için artar, uzak ekildiğinde azalır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q10",
+                      "text": "Farklı canlı türleri benzer besin kaynaklarını veya yaşam alanlarını kullanmak istediklerinde türler arası rekabet meydana gelir. Aşağıdaki ilişkilerden hangisi türler arası rekabete örnek verilebilir?",
+                      "options": [
+                        "Bir kovan dolusu bal arısının çiçek nektarı toplaması",
+                        "Timsahın dişleri arasındaki besin atıklarını kuşların yemesi",
+                        "Ökse otunun konak bitkiden su alması",
+                        "Aynı bölgede tavşan avlayan aslan ve kaplanın mücadelesi"
+                      ],
+                      "answer": 3,
+                      "explanation": "Türler arası rekabet, aslan ve kaplan gibi iki farklı yırtıcı türün aynı otçul av kaynağı için mücadele etmesidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q11",
+                      "text": "Rus ekolog G.F. Gause 1934 yılında Paramesyum aurelia ve Paramesyum caudatum türleriyle deney yapmıştır. İki türü aynı kültür ortamına koyup sabit besin verdiğinde P. aurelia kaynakları daha iyi kullanarak çoğalmış, P. caudatum ise rekabeti kaybederek yok olmuştur. Gause’un bu deney sonucunda ulaştığı temel ilke aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Amensalizm İlkesi",
+                        "Rekabette Elenme İlkesi (Gause İlkesi)",
+                        "Zorunlu Mutualizm İlkesi",
+                        "Süksesyon İlkesi"
+                      ],
+                      "answer": 1,
+                      "explanation": "Rekabette Elenme İlkesi, aynı sınırlı kaynaklar için rekabet eden benzer iki türün aynı ortamda birlikte bulunamayacağını ifade eder.",
+                      "year": null
+                    },
+                    {
+                      "id": "q12",
+                      "text": "Gause deneyinde Paramesyum aurelia ve Paramesyum caudatum türleri ayrı ortamlarda yetiştirildiklerinde her iki popülasyonun da birey sayısı hızla artmış ve bir süre sonra dengeye ulaştmıştır. Ancak iki tür aynı ortama konulduğunda P. caudatum elenmiştir. P. aurelia'nın rekabeti kazanmasının temel sebebi nedir?",
+                      "options": [
+                        "Fotosentez yaparak kendi besinini üretmesi",
+                        "Parazit beslenerek diğer türü enfekte etmesi",
+                        "Ortamdaki sınırlı kaynakları diğer türe göre daha iyi kullanması",
+                        "Dış parazit organları geliştirmesi"
+                      ],
+                      "answer": 2,
+                      "explanation": "Kaynak kullanımı, rekabette avantaj sağlayan temel etkendir; P. aurelia besini daha etkin kullandığı için rekabeti kazanmıştır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q13",
+                      "text": "Bir canlının beslenmek, korunmak, barınmak, üremek ve diğer canlılarla etkileşimde bulunmak için gerçekleştirdiği tüm faaliyetler ile ekosistemdeki rolüne ne ad verilir?",
+                      "options": [
+                        "Komünite",
+                        "Popülasyon yoğunluğu",
+                        "Klimaks",
+                        "Ekolojik niş"
+                      ],
+                      "answer": 3,
+                      "explanation": "Ekolojik niş, bir canlının yaşadığı ortamdaki işi, işlevi, beslenme ve yaşamla ilgili gösterdiği tüm faaliyetler bütünüdür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q14",
+                      "text": "Bir komünitede bulunan farklı türler arasındaki rekabet şiddeti ekolojik nişlerinin benzerliğine bağlıdır. Buna göre ekolojik nişleri son derece benzer olan iki tür arasında nasıl bir ekolojik süreç yaşanır?",
+                      "options": [
+                        "Türler arası rekabet şiddetleşir.",
+                        "Canlılar arasında zorunlu mutualizm gelişir.",
+                        "Tür çeşitliliği sıfıra iner.",
+                        "Amensalizm ilişkisi kurularak her iki canlı zarar görür."
+                      ],
+                      "answer": 0,
+                      "explanation": "Ekolojik niş benzerliği, türlerin aynı kaynaklara ihtiyaç duymasına ve dolayısıyla aralarındaki rekabetin artmasına neden olur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q15",
+                      "text": "Aynı komünitede yaşayan ve ekolojik nişleri birbirine benzer olan canlılar doğrudan rekabet edip elenmek yerine farklı kaynakları kullanmaya başlar veya zamanla değişime uğrayarak aynı alanda birlikte yaşamayı başarırlar. Bu duruma ne ad verilir?",
+                      "options": [
+                        "Parazitizm",
+                        "Süksesyon",
+                        "Kaynak paylaşımı",
+                        "Kommensalizm"
+                      ],
+                      "answer": 2,
+                      "explanation": "Kaynak paylaşımı, ekolojik nişleri benzer olan türlerin nişlerinde kayma oluşması veya farklı besinleri tercih ederek birlikte yaşamasıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q16",
+                      "text": "Bir canlının başka bir canlıyı beslenme amacıyla yakalamasına avlanma denir. Bu ilişkide yakalanıp yenilen canlıya av, avlayan canlıya ise avcı adı verilir. Buna göre bir ekosistemde yılanın fareyi yemesi ve yılanın da şahin tarafından avlanması olayıyla ilgili aşağıdakilerden hangisi söylenebilir?",
+                      "options": [
+                        "Yılan sadece av konumundadır.",
+                        "Yılan fareye göre avcı, şahine göre ise av durumundadır.",
+                        "Yılan ile şahin arasında mutualizm vardır.",
+                        "Şahin fare için avcı durumundadır ama yılanla etkileşimi yoktur."
+                      ],
+                      "answer": 1,
+                      "explanation": "Av-avcı rolü, sabit değildir; yılan avladığı fare karşısında avcı iken, kendisini avlayan şahin karşısında av konumundadır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q17",
+                      "text": "Av ve avcı ilişkisinde canlılar hayatta kalabilmek için çeşitli yapısal ve davranışsal adaptasyonlar geliştirirler. Örneğin ağaçkakanların ağaç içindeki böcekleri çıkarabilecek sivri gaga yapısına sahip olması veya bazı kertenkelelerin yaşadığı ortamın rengini alması bu duruma örnektir. Canlıların ortam rengi ve deseniyle bütünleşerek gizlenmesine ne ad verilir?",
+                      "options": [
+                        "Kamuflaj",
+                        "Amensalizm",
+                        "Süksesyon",
+                        "Ekolojik niş"
+                      ],
+                      "answer": 0,
+                      "explanation": "Kamuflaj, avın avcıdan saklanmasını veya avcının avına fark ettirmeden yaklaşmasını sağlayan renk ve desen uyumu adaptasyonudur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q18",
+                      "text": "Ders kaynağındaki bilgi kutusunda tanıtılan Vaşak; kedigiller ailesinden etçil bir hayvandır. İri yapısı, kulak uçlarındaki uzun tüyleri ve kısa kuyruğu ile dikkat çeker. Kaynaktaki bilgilere göre Vaşak canlısı ile ilgili aşağıdakilerden hangisi yanlıştır?",
+                      "options": [
+                        "Çok çevik olup hızlı koşar ve iyi tırmanır.",
+                        "Türkiye'de Bolu, Kars, Erzurum gibi illerde dağlık alanlarda yaşar.",
+                        "İyi bir yüzücü olma özelliğine sahiptir.",
+                        "Otçul beslenen bir sürüngen türüdür."
+                      ],
+                      "answer": 3,
+                      "explanation": "Vaşak, kedigiller familyasına mensup, etçil ve yabani bir memeli hayvandır; otçul bir sürüngen değildir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q19",
+                      "text": "Tüketici canlılar besin ihtiyaçlarını dış ortamdan karşılarlar. Besin maddelerini büyük katı parçalar halinde alan ve sindirim sistemlerinde parçalayarak tüketen canlılara holozoik canlılar denir. Holozoik beslenen canlılar besin kaynaklarına göre otçul (herbivor), etçil (karnivor) ve karışık (omnivor) olarak sınıflandırılır. Buna göre ölü organik atıkları parçalayarak beslenen tüketici grubu aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Herbivorlar",
+                        "Karnivorlar",
+                        "Saprofitler (ayrıştırıcılar)",
+                        "Parazit bitkiler"
+                      ],
+                      "answer": 2,
+                      "explanation": "Saprofit beslenme, ölü bitki ve hayvan atıklarını ayrıştırarak organik maddeleri inorganik maddelere dönüştüren çürükçül yaşam şeklidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q20",
+                      "text": "Bir komünitede aynı ortamı paylaşan farklı iki türün bir arada yaşam sürdürmesine genel olarak ne ad verilir?",
+                      "options": [
+                        "Rekabet",
+                        "Simbiyoz (birlikte yaşam)",
+                        "Klimaks",
+                        "Süksesyon"
+                      ],
+                      "answer": 1,
+                      "explanation": "Simbiyoz, farklı türlerin olumlu, olumsuz ya da nötr etkileşimler içerisinde bir arada yaşamasıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q21",
+                      "text": "İki veya daha fazla türün bir arada yaşayarak bu birliktelikten karşılıklı yarar sağladığı simbiyotik yaşam şekline mutualizm denir. Birbirlerinin eksikliğini tamamlayan canlılar ayrıldıklarında yaşayamıyorlarsa buna zorunlu mutualizm, ayrıldıklarında da tek başlarına yaşayabiliyorlarsa gevşek mutualizm denir. Buna göre timsah ile ağzındaki besin artıklarını yiyen kuş arasındaki ilişki hangisine örnektir?",
+                      "options": [
+                        "Zorunlu mutualizm",
+                        "Parazitizm",
+                        "Gevşek (zorunlu olmayan) mutualizm",
+                        "Amensalizm"
+                      ],
+                      "answer": 2,
+                      "explanation": "Gevşek mutualizm, timsah ve diş temizleyen kuş örneğinde olduğu gibi ayrıldıklarında iki canlının da hayatta kalabildiği karşılıklı yarar ilişkisidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q22",
+                      "text": "Heterotrof bir mantar ile ototrof bir su yosununun (alg) oluşturduğu liken birliği zorunlu mutualizmin en belirgin örneğidir. Liken birliğindeki mantar ve algin birbirine sağladığı faydalarla ilgili aşağıdakilerden hangisi doğrudur?",
+                      "options": [
+                        "Mantar solunum ürünü su ve CO2 verir; alg fotosentezle besin ve O2 üretir.",
+                        "Mantar fotosentez yaparken alg mantarı parazitlerden korur.",
+                        "Alg mantarın odun borularından su emer.",
+                        "Mantar algi avlayarak beslenir."
+                      ],
+                      "answer": 0,
+                      "explanation": "Liken birliği, mantarın alge su, CO2 ve koruma; algin ise mantara organik besin ve oksijen sağladığı mutualist bir yaşamdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q23",
+                      "text": "Baklegil bitkilerinin köklerindeki nodüllerde yaşayan bazı bakteriler havadaki serbest azot gazını bağlayarak bitkinin kullanımına sunar. Bitki ise bu bakterilere organik besin sağlar. Baklagil ile azot bağlayıcı bakteri arasındaki bu etkileşim türü aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Amensalizm",
+                        "Kommensalizm",
+                        "Parazitizm",
+                        "Mutualizm"
+                      ],
+                      "answer": 3,
+                      "explanation": "Mutualist etkileşim, baklagilin besin vermesi ve bakterinin azotu bağlamasıyla her iki tarafın yarar gördüğü birlikteliktir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q24",
+                      "text": "Anemon adı verilen deniz mercanı yakıcı tentakülleri sayesinde palyaço balığını düşmanlarından korur. Palyaço balığı ise özel mukus tabakalı derisi sayesinde anemonun yakıcı hücrelerinden etkilenmez ve anemonu onunla beslenen diğer balıklardan uzak tutar. Bu canlılar arasındaki ilişki aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kommensalizm",
+                        "Mutualizm",
+                        "Parazitizm",
+                        "Amensalizm"
+                      ],
+                      "answer": 1,
+                      "explanation": "Mutualizm, anemon ile palyaço balığı arasında savunma ve koruma esasına dayanan karşılıklı yarar ilişkisidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q25",
+                      "text": "İnsan sindirim sisteminde yaşayan faydalı mikroorganizmalar (bağırsak florası) B ve K vitaminlerini üreterek bağışıklığı güçlendirir. Uzun süreli antibiyotik kullanımı floraya zarar verir. Ders kaynağında bağırsak florasını korumak ve desteklemek için tüketilmesi önerilen canlı mikroorganizma içeren gıdalar aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Yoğurt ve kefir (probiyotik gıdalar)",
+                        "Sirkeli su ve tuzlu turşular",
+                        "Ceviz ve meşe yaprakları",
+                        "Sığır eti kistleri"
+                      ],
+                      "answer": 0,
+                      "explanation": "Bağırsak florası, yoğurt ve kefir gibi canlı yararlı mikroorganizmalar barındıran probiyotik besinlerle desteklenir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q26",
+                      "text": "Birlikte yaşayan iki türden birinin bu birliktelikten fayda sağladığı, diğer türün ise ne yarar ne de zarar gördüğü (+, 0) simbiyotik ilişkiye kommensalizm denir. Buna göre aşağıdakilerden hangisi kommensalizme örnektir?",
+                      "options": [
+                        "Baklagil ile kökündeki azot bakterisi",
+                        "Mantar ile algin oluşturduğu liken",
+                        "Köpek balığı ile onun av artıklarını yiyen Echeneis naucrates balığı",
+                        "İnsan ile vücudundaki tenya paraziti"
+                      ],
+                      "answer": 2,
+                      "explanation": "Kommensalizm, Echeneis balığının köpek balığının artıklarından yararlanması ancak köpek balığının bundan etkilenmemesidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q27",
+                      "text": "Bir organizmanın başka bir canlı üzerinde veya içinde yaşayarak ona zarar vermesi esasına dayanan yaşam şekline parazitizm denir. Bu ilişkide zarar gören canlıya \"konak\", yarar sağlayan zarar verici canlıya ise \"konakçı (parazit)\" denir. Parazit canlılarla ilgili aşağıdakilerden hangisi doğrudur?",
+                      "options": [
+                        "Konağa yerleştiklerinde konağın savunma sistemini güçlendirirler.",
+                        "Konağın hastalanmasına ve hatta ölmesine neden olabilirler.",
+                        "Fotosentez yaparak konağa organik besin sağlarlar.",
+                        "Yalnızca çok hücreli omurgalı hayvanlardan oluşurlar."
+                      ],
+                      "answer": 1,
+                      "explanation": "Parazitizm, parazit organizmanın konak canlıdan beslenerek ona zarar vermesi, hastalık oluşturması veya ölümüne yol açması durumudur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q28",
+                      "text": "Konak canlının vücut içinde (örneğin bağırsaklarda) yaşayan tenya, karaciğer kelebeği ve kıl kurdu gibi iç parazitlerin (endoparazit) biyolojik özellikleriyle ilgili aşağıdakilerden hangisi doğrudur?",
+                      "options": [
+                        "Sindirim, sinir ve duyu organları çok gelişmiştir.",
+                        "Ağız yapılarında doku parçalayan gelişmiş çeneler bulunur.",
+                        "Kloroplast organeli taşırlar.",
+                        "Sindirim sistemleri gelişmemiştir ancak üreme sistemleri çok gelişmiştir."
+                      ],
+                      "answer": 3,
+                      "explanation": "İç parazitler, konağın önceden sindirilmiş besinlerini emdikleri için sindirim sistemleri gelişmemiş, buna karşın üreme kapasiteleri yüksek canlılardır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q29",
+                      "text": "Konak canlının vücut yüzeyine, deri, kıl veya tüylerine tutunarak yaşayan bit, pire ve kene gibi ektoparazitlerin iç parazitlerden farkı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Doku delmeye yarayan ağız üyeleri, sindirim ve duyu organları gelişmiştir.",
+                        "Sindirim sistemleri tamamen yok olmuştur.",
+                        "Konağın hücrelerinde fotosentez yaparlar.",
+                        "Konak canlıya hiçbir şekilde zarar vermezler."
+                      ],
+                      "answer": 0,
+                      "explanation": "Dış parazitler, deri yüzeyinden kan emmek veya doku parçalamak için gelişmiş ağız parçalarına, sindirim ve hareket organlarına sahiptir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q30",
+                      "text": "Ders kaynağındaki bilgi kutusunda Kırım-Kongo Kanamalı Ateşi (KKKA) hastalığı anlatılmaktadır. Bu hastalık otlak ve çalılıklarda yaşayan bir ektoparazit tarafından taşınan Nairovirüs etkeniyle bulaşır. Hastalığı insanlara bulaştıran bu dış parazit aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Tenya",
+                        "Ökse otu",
+                        "Kene",
+                        "Echeneis balığı"
+                      ],
+                      "answer": 2,
+                      "explanation": "Kene, kan emerek beslenen ve Nairovirüs taşıyarak insanlarda ölümcül olabilen KKKA hastalığını bulaştıran dış parazittir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q31",
+                      "text": "Yarı parazit bir bitki olan Ökse otu, üzerinde yaşadığı konak bitkiye emeçlerini (sömürge kök) uzatır. Ökse otunun kloroplastları vardır ve fotosentez yapabilir. Buna göre Ökse otu konak bitkiden sadece hangi maddeleri alır?",
+                      "options": [
+                        "Nişasta ve amino asit",
+                        "Glikoz ve vitamin",
+                        "Oksijen ve karbondioksit",
+                        "Odun borularından su ve mineraller"
+                      ],
+                      "answer": 3,
+                      "explanation": "Yarı parazit bitki, kendisi fotosentez yapabildiği için konak bitkinin odun borularından yalnızca su ve mineral çeker.",
+                      "year": null
+                    },
+                    {
+                      "id": "q32",
+                      "text": "Tam parazit bitkiler (küsküt otu, canavar otu) kloroplast taşımadıkları için fotosentez yapamazlar. Bu nedenle konak bitkinin dokularına emeçlerini salarak ihtiyaçlarını karşılarlar. Tam parazit bitkiler konak bitkinin hangi yapılarından besin emerler?",
+                      "options": [
+                        "Sadece yaprak hücrelerinden CO2 alırlar.",
+                        "Hem odun borularından su-mineral hem soymuk borularından organik besin alırlar.",
+                        "Yalnızca kök şapkasından su alırlar.",
+                        "Sadece taç yapraklarındaki nektarı emerler."
+                      ],
+                      "answer": 1,
+                      "explanation": "Tam parazit bitki, fotosentez yapamadığından konak bitkinin odun borularından su ve mineral, soymuk borularından ise organik besin alır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q33",
+                      "text": "Birlikte yaşayan türlerden birinin bu etkileşimden zarar gördüğü, diğer türün ise hiç etkilenmediği (-, 0) simbiyotik ilişkiye amensalizm denir. Ceviz ağacının salgıladığı \"juglon\" adlı madde etrafındaki diğer bitkilerin büyümesini engellerken ceviz ağacı bu durumdan etkilenmez. Ceviz ağacı ile altındaki bitkiler arasındaki bu ilişki aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Amensalizm",
+                        "Mutualizm",
+                        "Kommensalizm",
+                        "Parazitizm"
+                      ],
+                      "answer": 0,
+                      "explanation": "Amensalizm, ceviz ağacının ürettiği juglon kimyasalı ile diğer bitkilere zarar vermesi ancak kendisinin zarar veya yarar görmemesi olayıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q34",
+                      "text": "Belli bir bölgede yaşayan canlı türlerinin uzun zaman dilimi içerisinde yerini kademeli olarak farklı canlı türlerine bırakmasına süksesyon (ardıllık veya sıralı değişim) denir. Süksesyon tanımı aşağıdakilerden hangisinde doğru ifade edilmiştir?",
+                      "options": [
+                        "Bir popülasyondaki birey sayısının aniden iki katına çıkması",
+                        "İki farklı türün karşılıklı yarar sağlayarak birleşmesi",
+                        "Belli bir bölgedeki baskın türlerin zamanla değişmesi",
+                        "Bir canlının yaşadığı ortamda tam kamuflaj sağlaması"
+                      ],
+                      "answer": 2,
+                      "explanation": "Süksesyon, ekosistemde zaman içinde baskın olan türlerin değişerek yerlerini yeni tür gruplarına bırakması sürecidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q35",
+                      "text": "Bir komünitede sayıca ve vücut büyüklüğü bakımından en belirgin olan, ortama damgasını vuran ve komüniteye adını veren canlı türüne ne ad verilir?",
+                      "options": [
+                        "Parazit tür",
+                        "Baskın tür",
+                        "Avcı tür",
+                        "Endemik tür"
+                      ],
+                      "answer": 1,
+                      "explanation": "Baskın tür, köknar veya sarıçam ormanında olduğu gibi komünitede en fazla göze çarpan ve komüniteyi adlandıran türdür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q36",
+                      "text": "Süksesyon süreci sonucunda baskın türlerin değişmesi tamamlandığında komünite kararlı, dengeli ve olgun bir yapıya ulaşır. Baskın türün oluşturduğu bu dengeli ve kararlı komünite durumuna klimaks denir. Ders kaynağına göre Türkiye'de Doğu Karadeniz bölgesindeki hangi ormanlar klimaks durumuna örnektir?",
+                      "options": [
+                        "Çalı ve ot toplulukları",
+                        "Ökse otu popülasyonları",
+                        "Buğday tarlaları",
+                        "Ladin ormanları"
+                      ],
+                      "answer": 3,
+                      "explanation": "Klimaks, komünitenin kararlı duruma ulaşmasıdır; Doğu Karadeniz'deki ladin ormanları ülkemizdeki en belirgin klimaks örneğidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q37",
+                      "text": "Komünitenin doğal yapısının bozulması ve süksesyon sürecinin başlamasında hem doğal afetler hem de insan faaliyetleri etkili olabilir. Aşağıdakilerden hangisi komünitenin bozulmasına neden olan faktörlerden biri değildir?",
+                      "options": [
+                        "Kararlı bir klimaks dengesinin korunması",
+                        "Baraj yapımı ve yoğun ağaç kesimi",
+                        "Büyük orman yangınları ve sel afetleri",
+                        "Aşırı otlatma, kuraklık ve volkanik patlamalar"
+                      ],
+                      "answer": 0,
+                      "explanation": "Süksesyon nedenleri, yangın, sel, baraj ve ağaç kesimi gibi yıkıcı etmenlerdir; klimaksın korunması bozulmaya yol açmaz.",
+                      "year": null
+                    },
+                    {
+                      "id": "q38",
+                      "text": "\"Zombi Karıncalar\" okuma metninde tropikal yağmur ormanlarında yaşayan marangoz karıncalar ile Ophiocordyceps unilateralis mantarı arasındaki parazit ilişki anlatılmaktadır. Parazit mantar karıncayı enfekte ettiğinde karıncanın davranışlarında nasıl bir değişim gözlenir?",
+                      "options": [
+                        "Karınca kolonisine daha çok yiyecek taşımaya başlar.",
+                        "Karınca koloniden ayrılır, düzensiz yürür, yaprak damarını ısırarak ölür ve kafasından mantar sporları yayılır.",
+                        "Karınca mantara fotosentez ürünleri salgılar.",
+                        "Karınca vücudundaki bakterileri temizler."
+                      ],
+                      "answer": 1,
+                      "explanation": "Zombi karınca, parazit fungusun sinir sistemini kontrol etmesi sonucu koloniden ayrılıp yaprağı ısırarak ölür ve fungus üremesini sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q39",
+                      "text": "Zombi karınca vakasında parazit fungus karıncanın ölüm ısırığını gerçekleştirmesini sağladıktan birkaç gün sonra karıncanın kafasında aşağıdakilerden hangisi oluşur?",
+                      "options": [
+                        "Bakteriyel nodül yapısı",
+                        "Yeşil renkli kloroplast organelleri",
+                        "Dış parazit ağız organları",
+                        "Yüzlerce sporun yer aldığı üreme kesesi"
+                      ],
+                      "answer": 3,
+                      "explanation": "Fungus üreme kesesi, ölen karıncanın başında gelişir ve sporlarını dışarı fırlatarak diğer karıncalara yayılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q40",
+                      "text": "Komünite ekolojisi ünitesinde öğretilen kavramlarla ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+                      "options": [
+                        "Ekoton - Komüniteler arası geçiş bölgesi",
+                        "Süksesyon - Zamanla baskın türlerin sıralı değişimi",
+                        "Tam Parazit Bitki - Kloroplastı olan ve fotosentez yapabilen bitki",
+                        "Mutualizm - Her iki türün de yarar sağladığı simbiyotik yaşam"
+                      ],
+                      "answer": 2,
+                      "explanation": "Tam parazit bitkiler, kloroplast bulundurmazlar ve fotosentez yapamazlar; fotosentez yapabilenler yarı parazit bitkilerdir (ökse otu).",
+                      "year": null
+                    }
+                  ]
                 },
                 {
                   "id": "tzpilu1",
@@ -23289,10 +24331,531 @@
                   "objective": "Doğadaki canlı topluluklarının bir arada nasıl yaşayıp çevresiyle etkileştiğini anlamak, hem doğal dengeleri hem de dünyamızın geleceğini kavrayabilmemiz açısından büyük bir önem taşımaktadır . Popülasyon ekolojisi ve demografi dinamikleri dersimiz; belirli bir alanda yaşayan aynı tür canlıların oluşturduğu popülasyonların yapısını, birey sayılarını ve zaman içerisindeki değişim süreçlerini merkeze almaktadır . Ders süresince popülasyonların yoğunluğunu ve alan üzerindeki dağılım tiplerini, yaş piramitleri ile hayatta kalma eğrilerini, çevre direnci ve taşıma kapasitesine bağlı büyüme modellerini, dünyadaki ve ülkemizdeki nüfus değişimlerini genel hatlarıyla keşfedeceğiz . Bu dersi tamamladığınızda, canlı topluluklarının sayısal ve yapısal dinamiklerini grafikler üzerinden analiz etme ve ekolojik ayak izinin çevre üzerindeki etkilerini değerlendirme becerisi kazanacaksınız.",
                   "summary": {
                     "type": "html",
-                    "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtOXFugLMTcyybJe_ymAzBbOEMqKXfJyafYGPtSZozpCt1wN8Z3x49ETzC7t8TSynaIgYA9rtmuFTlEUq1w_mBDvL6r4bX7_LPt-_CNWQhehs96j_xvpTHlDHFn7AJqcVxedqGhsH6DxP7vujPD0OuRBDya74MRfOjQp_Vj6kpL7F1GA/s1600/secmeli-biyoloji2-5.webp\"><table><tbody><tr><th>Soru</th><th>Şıklar</th><th>Doğru Şık</th><th>Kısa Açıklama</th></tr><tr><td>İnsanlarda solunum sisteminin temel işlevi, hücresel solunum için gerekli olan oksijeni dış ortamdan almak ve metabolik faaliyetler sonucunda oluşan karbondioksiti vücuttan uzaklaştırmaktır. Bu bilgiye göre, insan solunum sistemini oluşturan organların sırasıyla doğru dizilimi aşağıdakilerden hangisidir?</td><td>A) Burun – Yutak – Gırtlak – Soluk Borusu – AkciğerlerB) Burun – Gırtlak – Yutak – Akciğerler – Soluk BorusuC) Yutak – Burun – Soluk Borusu – Gırtlak – AkciğerlerD) Burun – Soluk Borusu – Gırtlak – Yutak – Akciğerler</td><td><strong>A</strong></td><td>Solunum Organları Sıralaması: Dışarıdan alınan hava sırasıyla <strong>burun, yutak, gırtlak, soluk borusu ve akciğerler</strong> yolunu izler.</td></tr><tr><td>Soluk alma sırasında havanın ağız yerine burundan alınması sağlık açısından daha faydalıdır. Burun iç yüzeyini kaplayan yapılar havayı filtre eder ve uygun koşullara getirir. Aşağıdakilerden hangisi burnun solunan hava üzerindeki temel işlevlerinden biri değildir?</td><td>A) Mukus salgısı sayesinde havayı nemlendirmekB) Oksijeni doğrudan alyuvardaki hemoglobine bağlamakC) İçindeki kıl ve kılcal damarlar yardımıyla havayı ısıtmakD) Solunan havadaki toz ve yabancı maddeleri tutmak</td><td><strong>B</strong></td><td>Burun İşlevleri: Oksijenin hemoglobine bağlanması burunda değil, <strong>akciğer alveol kılcallarında</strong> gerçekleşir.</td></tr><tr><td>Sindirim ve solunum sistemlerinin kesişim noktasında bulunan yutak, alınan besinlerin yemek borusuna, havanın ise soluk borusuna yönlendirilmesinde rol oynar. Yutulma esnasında besinlerin soluk borusuna kaçmasını engelleyen özel kıkırdak yapı aşağıdakilerden hangisidir?</td><td>A) BronşçukB) Pleura zarıC) Epiglottis (Gırtlak kapağı)D) Silli epitel</td><td><strong>C</strong></td><td>Gırtlak Kapağı: Yutkunma sırasında <strong>epiglottis</strong> soluk borusunu kapatarak besinlerin solunum yoluna kaçmasını önler.</td></tr><tr><td>Soluk borusu (trakea); epitel doku, kıkırdak halkalar ve bağ dokudan oluşan tüp şeklinde bir organdır. Soluk borusunun iç yüzeyinde bulunan silli epitel hücrelerin temel görevi aşağıdakilerden hangisidir?</td><td>A) Gaz değişimini doğrudan gerçekleştirmekB) Göğüs içi basıncı düşürerek akciğerleri genişletmekC) Kan hücresi üreterek hemoglobini dolaşıma katmakD) Mukus ile tutulan toz ve yabancı maddeleri sillerin tek yönlü hareketiyle yukarı itip dışarı atmak</td><td><strong>D</strong></td><td>Silli Epitel Görevi: Mukus ile tutulan yabancı maddeler <strong>silli epitel hücrelerinin tek yönlü ve yukarı hareketi</strong> sayesinde dışarı atılır.</td></tr><tr><td>İnsanda sağ ve sol akciğerlerin lop (bölme) sayıları birbirinden farklıdır. Sol akciğerin iki loptan oluşmasının temel anatomik sebebi aşağıdakilerden hangisidir?</td><td>A) Sol akciğerin altında kalbin bulunmasıB) Karaciğerin sağ tarafta büyük yer kaplamasıC) Diyafram kasının yalnızca sol tarafta yükselmesiD) Sol bronşun sağ bronşa göre daha uzun olması</td><td><strong>A</strong></td><td>Akciğer Yapısı: Sol akciğerin altında <strong>kalp</strong> yer aldığı için iki bölmeli, sağ akciğer ise üç bölmelidir.</td></tr><tr><td>Akciğerlerin dış yüzeyini örten iki katlı zar tabakasına 'pleura' denir. Bu iki zar arasında pleura sıvısı yer almaktadır. Pleura sıvısının vücuttaki temel işlevi aşağıdakilerden hangisidir?</td><td>A) Alveollerde gaz alışverişi için enzim salgılamakB) Kaburgaların soluk alıp verme sırasında akciğerlere zarar vermesini önlemek ve hareketi kolaylaştırmakC) Kanda bikarbonat iyonlarının taşınmasını sağlamakD) Solunan havadaki bakterileri kimyasal olarak yok etmek</td><td><strong>B</strong></td><td>Pleura Sıvısı: Zarlar arasındaki <strong>pleura sıvısı</strong>, kaburga hareketlerinin akciğere zarar vermesini önler ve soluk alıp vermede hareketi kolaylaştırır.</td></tr><tr><td>Soluk borusu akciğerlere girmeden önce iki ana kola ayrılır. Bu kollara 'bronş' adı verilir. Bronşlar akciğer dokusu içinde daha küçük dallara ayrılarak hangi yapıları oluşturur?</td><td>A) EpiglottisB) SinüslerC) Bronşçuklar (Bronşiyoller)D) Pleura zarları</td><td><strong>C</strong></td><td>Bronşçuk Yapısı: Akciğer içine giren bronşlar dallanarak daha küçük kılcal havayolları olan <strong>bronşçukları (bronşiyol)</strong> oluşturur.</td></tr><tr><td>Bronşçukların uç kısımlarında yer alan, etrafı yoğun kılcal damar ağıyla kaplı tek katlı yassı epitelden oluşan küçük hava keseciklerine 'alveol' denir. Alveollerin solunum sistemindeki temel işlevi aşağıdakilerden hangisidir?</td><td>A) Soluk borusundaki mukus miktarını düzenlemekB) Ses tellerini titreştirerek konuşmayı sağlamakC) Diyafram kasının kasılma hızını kontrol etmekD) Akciğerlerin solunum yüzeyini artırarak kandaki gaz değişimini gerçekleştirmek</td><td><strong>D</strong></td><td>Alveol İşlevi: <strong>Alveoller</strong>, akciğer solunum yüzeyini genişleterek oksijen ve karbondioksitin difüzyonla değişimini sağlar.</td></tr><tr><td>Diyafram, göğüs boşluğu ile karın boşluğunu birbirinden ayıran çizgili kas yapısında bir tabakadır. Soluk alma (inspirasyon) sırasında diyafram kasında ve göğüs boşluğunda gerçekleşen değişim aşağıdakilerden hangisinde doğru verilmiştir?</td><td>A) Diyafram kasılır ve düzleşir, göğüs boşluğu genişler.B) Diyafram gevşer ve kubbeleşir, göğüs boşluğu daralır.C) Diyafram gevşer, göğüs iç basıncı artar.D) Diyafram kasılır ve kubbeleşir, akciğer hacmi küçülür.</td><td><strong>A</strong></td><td>Soluk Alma Mekanizması: Soluk alma esnasında <strong>diyafram kası kasılarak düzleşir</strong> ve göğüs boşluğu genişler.</td></tr><tr><td>Soluk verme (ekspirasyon) sürecinde göğüs ve akciğer iç basıncında meydana gelen değişimlerle ilgili aşağıdakilerden hangisi doğrudur?</td><td>A) Diyafram düzleşir, akciğer hava basıncı düşer.B) Kaburgalar arası kaslar gevşer, göğüs boşluğu daralır ve akciğer içi basınç artar.C) Göğüs hacmi büyür ve dışarıdaki hava akciğere emilir.D) Akciğer kasları kasılarak havayı dışarı itinir.</td><td><strong>B</strong></td><td>Soluk Verme Mekanizması: Soluk verirken kaslar gevşer, göğüs boşluğu daralır ve <strong>akciğer iç hava basıncı artarak</strong> hava dışarı atılır.</td></tr><tr><td>Sağlıklı bir yetişkinde dinlenme halindeki soluk alıp verme sayısı dakikada ortalama 12-18 kezdir. Soluk alıp verme hızı ile ilgili olarak verilen aşağıdaki ifadelerden hangisi doğrudur?</td><td>A) Egzersiz sırasında vücudun oksijen ihtiyacı azaldığı için soluk alma yavaşlar.B) Çocuklarda soluk alıp verme hızı yetişkinlere göre daha yavaştır.C) Yaş ve metabolizma hızına bağlı olarak çocuklarda soluk alıp verme hızı yetişkinlerden daha hızlıdır.D) Soluk alıp verme hızı yalnızca akciğerdeki pleura sıvısı miktarına bağlıdır.</td><td><strong>C</strong></td><td>Solunum Hızı: Yaş grupları kıyaslandığında <strong>çocuklarda soluk alıp verme hızı</strong> yetişkinlere oranla daha yüksektir.</td></tr><tr><td>Hemoglobin, kırmızı kan hücrelerinde (alyuvarlarda) bulunan ve solunum gazlarını taşıyan kırmızı renkli bir pigmenttir. Hemoglobin molekülünün yapısı ve özellikleri ile ilgili hangisi yanlıştır?</td><td>A) Protein yapılıdır ve demir atomu içerir.B) Yapısında dört adet hem grubu bulundurur.C) Her bir hem grubu bir molekül oksijen bağlayabilir.D) İnsan ve diğer omurgalılarda alyuvarda değil, sadece kan plazmasında çözünmüş olarak bulunur.</td><td><strong>D</strong></td><td>Hemoglobin Konumu: Omurgalı canlılarda hemoglobin <strong>alyuvar hücresinin içinde</strong> yer alır; omurgasızlarda ise plazmada bulunabilir.</td></tr><tr><td>Solunum gazlarından oksijenin kanda taşınma biçimleri değerlendirildiğinde, oksijenin büyük çoğunluğu (%98) alyuvar içinde hemoglobine bağlanarak taşınır. Oksijenin hemoglobinle birleşmesi sonucu oluşan bileşik aşağıdakilerden hangisidir?</td><td>A) Oksihemoglobin (HbO2)B) Karbominohemoglobin (HbCO2)C) Karbonik asit (H2CO3)D) Bikarbonat (HCO3-)</td><td><strong>A</strong></td><td>Oksijen Taşınması: Oksijen alyuvardaki hemoglobinle birleşerek <strong>oksihemoglobin (HbO2)</strong> yapısını oluşturur.</td></tr><tr><td>Oksijenin dokulara iletilmesi sırasında gerçekleşen tepkime Hb + O2 -&gt; HbO2 şeklindedir. Bu tepkimenin 'oksihemoglobin oluşumu' yönünde ilerlediği organ kılcal damarı aşağıdakilerden hangisidir?</td><td>A) Karaciğer kılcallarıB) Akciğer (Alveol) kılcallarıC) Çizgili kas kılcallarıD) Böbrek kılcalları</td><td><strong>B</strong></td><td>Oksihemoglobin Oluşumu: Oksijen derişiminin yüksek olduğu <strong>akciğer kılcal damarlarında</strong> hemoglobin oksijeni bağlayarak HbO2 oluşturur.</td></tr><tr><td>Doku kılcal damarlarına ulaşan oksihemoglobin (HbO2) molekülü, buradaki oksijen kısmi basıncının düşük olması nedeniyle HbO2 -&gt; Hb + O2 reaksiyonu ile oksijeni serbest bırakır. Serbest kalan oksijen hücrelere nasıl geçer?</td><td>A) Aktif taşıma ile ATP harcanarak geçer.B) Endositoz yöntemiyle koful oluşturarak alınır.C) Difüzyon kuralı gereğince çok yoğun olduğu kandan az yoğun olduğu doku sıvısına ve hücreye geçer.D) Silli epitel hücrelerinin hareketiyle itilerek geçer.</td><td><strong>C</strong></td><td>Oksijenin Dokulara Geçişi: Oksijen, kandan doku sıvısına ve hücrelere <strong>difüzyon</strong> mekanizması ile geçer.</td></tr><tr><td>Hücresel solunum sonucu dokularda açığa çıkan karbondioksitin (CO2) kanda alveollere taşınması farklı yollarla gerçekleşir. Aşağıdakilerden hangisi karbondioksitin kanda taşınma yollarından biri değildir?</td><td>A) Kan plazmasında çözünmüş olarak (%5-7)B) Alyuvarlarda hemoglobine bağlanarak karbominohemoglobin şeklinde (%15-20)C) Alyuvarda suyla birleşip bikarbonat iyonlarına dönüşerek (%73-80)D) Soluk borusu kıkırdaklarında depolanarak</td><td><strong>D</strong></td><td>CO2 Taşınma Yolları: Karbondioksit kan plazmasında <strong>çözünmüş, karbominohemoglobin ve bikarbonat</strong> şeklinde taşınır; depolanma yapılmaz.</td></tr><tr><td>Doku kılcallarında karbondioksitin hemoglobine bağlanmasıyla Hb + CO2 -&gt; HbCO2 tepkimesi gerçekleşir. Bu reaksiyon sonucunda meydana gelen molekülün adı nedir?</td><td>A) KarbominohemoglobinB) OksihemoglobinC) Karbonik anhidrazD) Bikarbonat iyonu</td><td><strong>A</strong></td><td>Karbominohemoglobin: Karbondioksitin alyuvarda hemoglobine bağlanmasıyla <strong>karbominohemoglobin (HbCO2)</strong> oluşur.</td></tr><tr><td>Karbondioksitin kanda taşınmasında önemli bir rol oynayan ve CO2 + H2O &lt;-&gt; H2CO3 tepkimesini çift yönlü (tersinir) olarak katalizleyen enzim aşağıdakilerden hangisidir?</td><td>A) PepsinB) Karbonik anhidrazC) AmilazD) DNA polimeraz</td><td><strong>B</strong></td><td>Karbonik Anhidraz Enzimi: Su ve karbondioksitin birleşerek <strong>karbonik asit</strong> oluşturmasını ve tekrar ayrışmasını <strong>karbonik anhidraz</strong> enzimi sağlar.</td></tr><tr><td>Doku kılcallarında karbondioksitin suyla birleşmesi sonucu oluşan karbonik asit (H2CO3) kararsız bir bileşiktir ve hemen H+ ve HCO3- iyonlarına ayrışır. Ayrışan hidrojen (H+) iyonları kanda nasıl taşınır?</td><td>A) Kan plazmasında serbestçe çözünerekB) Epiglottis kapağına tutunarakC) Alyuvar içinde hemoglobine bağlanarak (HbH)D) Akciğer zarları arasına salgılanarak</td><td><strong>C</strong></td><td>Hidrojen Taşınması: Karbonik asidin ayrışmasıyla açığa çıkan hidrojen (H+) iyonları <strong>hemoglobin molekülüne bağlanarak (HbH)</strong> alveol kılcallarına taşınır.</td></tr><tr><td>Dokularda oluşan bikarbonat iyonları (HCO3-) alyuvardan difüzyonla kan plazmasına geçer ve alveol kılcallarına kadar plazmada taşınır. Akciğer kılcallarına gelindiğinde bikarbonat iyonlarının izlediği yol hangisidir?</td><td>A) Doğrudan idrar vasıtasıyla vücuttan atılır.B) Böbreklere taşınarak glukoza dönüştürülür.C) Hücre duvarına yapışarak orada kalır.D) Yeniden alyuvara girer, H+ ile birleşip karbonik asidi oluşturur ve enzimle CO2 ile H2O'ya ayrışır.</td><td><strong>D</strong></td><td>Bikarbonatın Dönüşümü: Akciğer kılcalında bikarbonat alyuvara girip <strong>karbonik aside</strong> dönüşür, ardından CO2 ve H2O'ya ayrılarak solukla atılır.</td></tr><tr><td>Akciğer alveollerinin enfeksiyon kapması ve iltihaplanması sonucunda alveollere sıvı ve kan dolmasıyla karakterize olan, sıklıkla Streptococcus pneumoniae bakterisinin yol açtığı solunum yolu rahatsızlığı aşağıdakilerden hangisidir?</td><td>A) Pnömoni (Zatürre)B) Gırtlak kanseriC) AstımD) Amfizem</td><td><strong>A</strong></td><td>Pnömoni (Zatürre): Alveollerin iltihaplanması ve sıvı dolması ile seyreden bakteriyel akciğer hastalığı <strong>pnömoni (zatürre)</strong> olarak adlandırılır.</td></tr><tr><td>Bakteriler vasıtasıyla bulaşan, öksürük yoluyla damlacık enfeksiyonu şeklinde insandan insana geçen, genellikle kalabalık ve havasız ortamlarda yayılım gösteren akciğer hastalığı aşağıdakilerden hangisidir?</td><td>A) KOAHB) Tüberküloz (Verem)C) AstımD) Pnömoni</td><td><strong>B</strong></td><td>Tüberküloz (Verem): Kalabalık ortamlarda öksürükle bulaşan ve bakterilerin neden olduğu enfeksiyon hastalığı <strong>tüberküloz (verem)</strong> hastalığıdır.</td></tr><tr><td>Polenler, tozlar, sigara dumanı veya soğuk hava gibi tetikleyicilerin etkisiyle bronşlarda mukoza ödemi oluşması ve hava yollarının kronik iltihaplanarak daralması sonucu nefes darlığı krizlerine yol açan hastalık hangisidir?</td><td>A) VeremB) ZatürreC) AstımD) Gırtlak kanseri</td><td><strong>C</strong></td><td>Astım Rahatsızlığı: Kronik iltihaplanma ve mukoza ödemi nedeniyle <strong>bronşların daralması ve nefes darlığı krizleri</strong> astım hastalığının belirtisidir.</td></tr><tr><td>Uzun süreli sigara kullanımı ve zararlı toz/duman solunması nedeniyle soluk borusundaki sillerin tahrip olması, bronşların tıkanması ve akciğerlerin erken yaşlanması ile gelişen kronik engelleyici hastalık hangisidir?</td><td>A) PnömoniB) TüberkülozC) Gırtlak kanseriD) KOAH (Kronik Obstrüktif Akciğer Hastalığı)</td><td><strong>D</strong></td><td>KOAH Hastalığı: Tütün ürünleri ve toz solunması sonucu bronşların uzun süreli tıkanması ve akciğer harabiyeti <strong>KOAH</strong> olarak bilinir.</td></tr><tr><td>Sigara dumanındaki zararlı maddelerin zamanla hava keseciklerinin (alveollerin) ve bronşların yapısını bozarak doku harabiyete ve esneklik kaybına yol açması sonucu ortaya çıkan özel tablo aşağıdakilerden hangisidir?</td><td>A) AmfizemB) PnömoniC) GripD) Nefrit</td><td><strong>A</strong></td><td>Amfizem: Sigara ve zararlı gazların etkisiyle <strong>hava keseciklerinin (alveollerin) harabiyete uğraması</strong> amfizem hastalığına yol açar.</td></tr><tr><td>Akciğer hücrelerinin anormalleşerek kontrolsüz çoğalması sonucu oluşan akciğer kanseri vakalarının %90'ından fazlasında temel etken tütün kullanımıdır. Ayrıca pasif içicilik de bu riski belirgin oranda artırmaktadır. Ders kaynağına göre pasif içicilik akciğer kanseri riskini yüzde kaç oranında artırır?</td><td>A) %10B) %32C) %50D) %75</td><td><strong>B</strong></td><td>Pasif İçicilik Riski: Tütün dumanına maruz kalma anlamına gelen <strong>pasif içicilik akciğer kanseri riskini %32</strong> oranında artırır.</td></tr><tr><td>İnşaat, gemi yapımı, otomotiv ve izolasyon gibi sektorlerde kullanılan, bazı toprak ve kayalarda saç gibi ince lifler halinde bulunan ve solunduğunda kanser riskini artıran madde aşağıdakilerden hangisidir?</td><td>A) HemoglobinB) MukusC) AsbestD) Bikarbonat</td><td><strong>C</strong></td><td>Asbest Maddesi: Doğada lifli yapıda bulunan <strong>asbest</strong>, izolasyon ve sanayi alanlarında çalışanlarda kanser riskini artıran tehlikeli bir maddedir.</td></tr><tr><td>Gırtlak kanserleri tüm vücut kanserlerinin yaklaşık %3'ünü oluşturmaktadır. Gırtlak kanseri vakalarının yaklaşık %60 gibi büyük bir bölümü gırtlağın hangi bölgesinde gelişim gösterir?</td><td>A) Soluk borusu kıkırdak halkalarındaB) Alveol duvarlarındaC) Burun mukozasındaD) Ses tellerinin üzerinde</td><td><strong>D</strong></td><td>Gırtlak Kanseri Konumu: Gırtlak kanseri en sık <strong>ses tellerinin üzerinde (%60 oranında)</strong> meydana gelir.</td></tr><tr><td>Tozlu iş ortamlarında çalışan personelin solunum sağlığını korumak ve meslek hastalıklarını önlemek adına uygulanabilecek en etkili yöntemlerden biri aşağıdakilerden hangisidir?</td><td>A) Çalışma ortamının ıslatılarak veya nemlendirilerek tozun havaya dağılmasını önlemekB) Ağızdan daha sık nefes alıp verilmesini sağlamakC) Akciğerlerdeki pleura sıvısını tamamen kurutmakD) Kan plazmasındaki bikarbonat miktarını azaltmak</td><td><strong>A</strong></td><td>İş Sağlığı Önlemleri: Tozlu ortamlarda <strong>ortamın ıslatılması veya nemlendirilmesi</strong>, tozun havaya yayılarak solunmasını engeller.</td></tr><tr><td>Tüberküloz (verem) hastalığına karşı toplumsal ve bireysel bağışıklık kazanmak amacıyla çocukluk döneminde yaptırılması gereken aşı aşağıdakilerden hangisidir?</td><td>A) Hepatit B aşısıB) BCG (Verem) aşısıC) Tetanos aşısıD) Çiçek aşısı</td><td><strong>B</strong></td><td>Verem Aşısı: Tüberküloz hastalığından korunmak için <strong>BCG aşısı</strong> yaptırılması gerekmektedir.</td></tr><tr><td>Bir insan soğuk havalarda dışarıda yürürken soluk alırken ağız yerine burun kullanmayı tercih etmiştir. Bu durumun solunum sağlığına katkısı ile ilgili aşağıdakilerden hangisi söylenebilir?</td><td>A) Oksijenin doğrudan karaciğerde depolanmasını sağlar.B) Akciğerdeki alveol sayısını hemen iki katına çıkarır.C) Soğuk havanın ısıtılıp nemlendirilerek ve süzülerek akciğerlere ulaşmasını sağlar.D) Soluk borusundaki kıkırdak halkaların kemikleşmesini hızlandırır.</td><td><strong>C</strong></td><td>Burundan Nefes Alma: Burun, dışarıdan alınan <strong>soğuk havayı ısıtır, nemlendirir ve tozları süzerek</strong> akciğerleri korur.</td></tr><tr><td>Kanın 100 mililitresinde yaklaşık 15 gram hemoglobin bulunmaktadır. Hemoglobin molekülünde oksijenin bağlandığı demir içeren özel gruba ne ad verilir?</td><td>A) EpitelB) BronşiolC) PleuraD) Hem</td><td><strong>D</strong></td><td>Hem Grubu: Hemoglobin molekülünde demir atomunun yer aldığı ve oksijen bağlayan bölüme <strong>hem</strong> molekülü denir.</td></tr><tr><td>Doku kılcal damarlarında hücrelerden kana geçen karbondioksit ile ilgili olarak gerçekleşen tepkimelerden biri olan CO2 + H2O -&gt; H2CO3 reaksiyonu alyuvar içerisinde gerçekleşir. Bu reaksiyon sonucunda oluşan H2CO3 molekülü nasıl bir özellik taşır?</td><td>A) Kararsız bir asit olup hemen H+ ve HCO3- iyonlarına ayrışır.B) Kararlı bir bileşik olup doğrudan solukla dışarı atılır.C) Alyuvarın kırmızı rengini veren ana pigmenttir.D) Akciğer kılcallarında oksijen depolanmasını sağlar.</td><td><strong>A</strong></td><td>Karbonik Asit Özelliği: Karbonik asit (H2CO3) <strong>kararsız bir bileşiktir</strong> ve hızla hidrojen ile bikarbonat iyonlarına ayrılır.</td></tr><tr><td>Solunum sisteminde havanın geçtiği yollar düşünüldüğünde, hem gıda maddelerinin hem de havanın geçtiği ortak geçit bölgesi aşağıdakilerden hangisidir?</td><td>A) AlveolB) Yutak (Farinks)C) BronşçukD) Pleura zarı</td><td><strong>B</strong></td><td>Yutak (Farinks): <strong>Yutak</strong>, ağız ve burun boşluğunun birleştiği, hem hava hem de besin geçişinin olduğu ortak bölgedir.</td></tr><tr><td>Gırtlak yapısında bulunan ve sesin oluşmasını sağlayan esnek yapılar aşağıdakilerden hangisidir?</td><td>A) Alveol keseleriB) Kıkırdak halkalarC) Ses telleriD) Diyafram kası</td><td><strong>C</strong></td><td>Ses Telleri: Gırtlak içerisinde kıkırdak doku ile korunan ve konuşmayı sağlayan <strong>ses telleri</strong> bulunur.</td></tr><tr><td>Akciğer kılcal damarlarında kandan alveollere gaz geçişi gerçekleşirken, maddelerin moleküler hareket mantığı aşağıdakilerden hangisine dayanır?</td><td>A) Enzimler aracılığıyla aktif taşıma yapılmasınaB) Hücrelerin yutma hareketi olan fagositozaC) Protein pompalarıyla ATP harcanmasınaD) Gazların yüksek kısmi basınçtan düşük kısmi basınca doğru difüzyonuna</td><td><strong>D</strong></td><td>Gaz Değişim Mekanizması: Alveol ve kılcal damarlar arasındaki gaz alışverişi tamamen <strong>difüzyon</strong> prensibine dayanır.</td></tr><tr><td>Yoğun egzersiz yapan bir sporcuda doku hücrelerinin oksijen tüketimi ve karbondioksit üretimi hızla artmaktadır. Bu süreçte kandaki karbondioksit miktarının artması soluk alıp vermeyi nasıl etkiler?</td><td>A) Solunum merkezini uyararak soluk alıp verme hızını ve derinliğini artırır.B) Diyafram kasının tamamen felç olmasına yol açar.C) Soluk alıp vermeyi tamamen durdurur.D) Alyuvardaki hemoglobin miktarını anında sıfırlar.</td><td><strong>A</strong></td><td>Solunum Kontrolü: Kandaki CO2 artışı ortamı asitleştirerek <strong>solunum merkezini uyarır ve soluk alıp vermeyi hızlandırır</strong>.</td></tr><tr><td>İnsan akciğerlerinde bulunan alveollerin duvar yapısı ile ilgili olarak aşağıdakilerden hangisi doğrudur?</td><td>A) Çok katlı çizgili kas dokusundan oluşmuştur.B) Gaz difüzyonunu kolaylaştıran tek katlı yassı epitel dokudan oluşmuştur.C) Kalın kıkırdak tabakasıyla kaplıdır.D) İçinde kan damarı barındırmayan bağ dokudur.</td><td><strong>B</strong></td><td>Alveol Duvarı Yapısı: Alveoller gaz değişimini kolaylaştırmak amacıyla son derece ince olan <strong>tek katlı yassı epitelden</strong> oluşmuştur.</td></tr><tr><td>Soluk borusunun yapısında bulunan 'C' şeklindeki kıkırdak halkaların temel işlevi aşağıdakilerden hangisidir?</td><td>A) Besinlerin yutulmasını tamamen engellemekB) Oksijeni depolayarak kana yavaşça vermekC) Soluk borusunun kapanmasını önleyerek havanın sürekli açık bir yoldan geçmesini sağlamakD) Kana kırmızı rengini veren hemoglobini sentezlemek</td><td><strong>C</strong></td><td>Kıkırdak Halkaların Görevi: Soluk borusundaki <strong>kıkırdak halkalar</strong>, borunun esneyip kapanmasını engelleyerek hava yolunu daima açık tutar.</td></tr><tr><td>Tütün ürünlerinde bulunan katran ve zararlı maddelerin solunum sistemine verdiği zararlarla ilgili aşağıdakilerden hangisi yanlıştır?</td><td>A) Soluk borusundaki epitel hücrelerinin sillerini tahrip eder.B) Solunum yollarında mikroorganizmaların birikmesini kolaylaştırır.C) Alveol ve bronşların esnekliğini bozarak harabiyete yol açar.D) Akciğerlerin yaşlanmasını geciktirerek solunum kapasitesini artırır.</td><td><strong>D</strong></td><td>Tütünün Zararları: Sigara ve tütün ürünleri <strong>akciğerlerin daha erken yaşlanmasına</strong> ve kapasitesinin düşmesine neden olur.</td></tr></tbody></table>"
+                    "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgu-yBW8UHAu32dt3WFrT0UhYl1gvEWtE7PDyUojEuCp7mTA9Uj6Z7z2rR7vlLdrWOy-W9pDGKPiXf7PzKcTKbrLn2fDse_1WJj1yyK09eVQFTOUFfZXlqKBd2xbUUJQWkrkBTu2gDUcqsPPCNe3IjMJUWSCEUGLcZ_3YGEbDBVzjhEBg/s1600/secmeli-biyoloji2-5.webp\">"
                   },
                   "video": null,
-                  "questions": []
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "text": "Belli bir yerde ve belli bir zamanda bulunan, birbirleriyle çiftleşip üreyebilen ve aynı tür içinde yer alan canlıların oluşturduğu bireyler topluluğuna ne ad verilir?",
+                      "options": [
+                        "Popülasyon",
+                        "Komünite",
+                        "Ekosistem",
+                        "Biyosfer"
+                      ],
+                      "answer": 0,
+                      "explanation": "Popülasyon, aynı türe ait bireylerin belirli bir zaman ve alanda oluşturduğu topluluktur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q2",
+                      "text": "Bir popülasyonun birey sayısı, yoğunluğu, taşıma kapasitesi ve yaş dağılımı gibi özelliklerinin zaman içerisindeki değişimlerini ve bu değişimlerin nedenlerini inceleyen bilim dalı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Taksonomi",
+                        "Demografi",
+                        "Anatomi",
+                        "Fizyoloji"
+                      ],
+                      "answer": 1,
+                      "explanation": "Demografi, popülasyon dinamiklerinin zaman içindeki değişimlerini ve nedenlerini inceleyen bilim dalıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q3",
+                      "text": "Popülasyon ekolojisinde birim alana veya birim hacme düşen birey sayısı \"popülasyon yoğunluğu\" olarak tanımlanır. Buna göre, karada ve suda yaşayan popülasyonların yoğunluğu saptanırken temel alınan ölçütler aşağıdakilerin hangisinde sırasıyla verilmiştir?",
+                      "options": [
+                        "Hacim – Yükseklik",
+                        "Derinlik – Alan",
+                        "Alan – Hacim",
+                        "Yüzölçümü – Ağırlık"
+                      ],
+                      "answer": 2,
+                      "explanation": "Popülasyon yoğunluğu belirlenirken karada yaşayan canlılar için alan, suda yaşayan canlılar için suyun hacmi belirleyicidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q4",
+                      "text": "Bir göldeki sazan balıklarının popülasyon yoğunluğunu araştıran bir ekolog, ölçüm yaparken hangi birimi temel almalıdır?",
+                      "options": [
+                        "Birim alandaki kütle",
+                        "Birim alandaki birey sayısı",
+                        "Birim uzunluktaki balık miktarını",
+                        "Birim hacimdeki birey sayısını"
+                      ],
+                      "answer": 3,
+                      "explanation": "Suda yaşayan canlılarda popülasyon yoğunluğu su hacmi temel alınarak belirlenir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q5",
+                      "text": "Bir ormanlık alanda şehirleşme faaliyetlerinin artması sebebiyle yaşam alanı daralan bir yaban hayatı popülasyonunda birey sayısı sabit kalmıştır. Bu durum popülasyon yoğunluğunu ve bireyler arası etkileşimi nasıl etkiler?",
+                      "options": [
+                        "Yoğunluk artar, besin rekabeti ortaya çıkar.",
+                        "Yoğunluk azalır, rekabet ortadan kalkar.",
+                        "Yoğunluk değişmez, içe göç başlar.",
+                        "Yoğunluk sıfırlanır, taşıma kapasitesi artar."
+                      ],
+                      "answer": 0,
+                      "explanation": "Popülasyon yoğunluğu, alan daraldığında birey sayısı sabit kalsa bile artar ve bu durum rekabete dayalı besin yetersizliğine yol açar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q6",
+                      "text": "Popülasyondaki bireylerin popülasyonun kapladığı alan içerisindeki yerleşim biçimlerine \"dağılım\" denir. Doğada en sık rastlanan dağılım şekli aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Düzenli dağılım",
+                        "Rastgele dağılım",
+                        "Kümeli dağılım",
+                        "Lineer dağılım"
+                      ],
+                      "answer": 2,
+                      "explanation": "Kümeli dağılım, bireylerin grup veya sürü oluşturarak bir arada bulunduğu doğada en sık görülen dağılım şeklidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q7",
+                      "text": "Bir bölgedeki toprak minerallerinin belirli noktalarda yoğunlaşması nedeniyle bitkilerin bu bölgelerde toplanması veya kurtların avlanmak ve korunmak amacıyla sürüler oluşturması hangi dağılım tipine örnektir?",
+                      "options": [
+                        "Düzenli dağılım",
+                        "Kümeli dağılım",
+                        "Rastgele dağılım",
+                        "Düzensiz dağılım"
+                      ],
+                      "answer": 1,
+                      "explanation": "Kümeli dağılım, kaynakların yoğun olduğu alanlarda bitkilerin toplanması veya hayvanların grup/sürü oluşturması ile karakterizedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q8",
+                      "text": "Bireyler arasındaki mesafenin yaklaşık olarak aynı olduğu ve bireyler arası etkileşimin kuvvetli olduğu popülasyon dağılım tipi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Rastgele dağılım",
+                        "Kümeli dağılım",
+                        "Parçalı dağılım",
+                        "Düzenli dağılım"
+                      ],
+                      "answer": 3,
+                      "explanation": "Düzenli dağılım, bireyler arasındaki mesafenin eşit veya yaklaşık aynı olduğu, etkileşimin kuvvetli olduğu dağılım tipidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q9",
+                      "text": "Ağaçların güneşten en iyi şekilde yararlanabilmek için aralarında belirli mesafeler bırakarak büyüdüğü çam ormanları veya alan savunması yapan kum martıları hangi popülasyon dağılım modelini sergiler?",
+                      "options": [
+                        "Düzenli dağılım",
+                        "Kümeli dağılım",
+                        "Rastgele dağılım",
+                        "Bölgesiz dağılım"
+                      ],
+                      "answer": 0,
+                      "explanation": "Düzenli dağılım, bitkilerde güneşten yararlanma veya hayvanlarda alan savunması gibi kuvvetli etkileşimler sonucu ortaya çıkar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q10",
+                      "text": "Popülasyonlarda en az görülen ve bireyler arasındaki etkileşimin son derece az olduğu dağılım şekli aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kümeli dağılım",
+                        "Rastgele dağılım",
+                        "Düzenli dağılım",
+                        "Küresel dağılım"
+                      ],
+                      "answer": 1,
+                      "explanation": "Rastgele dağılım, bireyler arasındaki etkileşimin az olduğu ve doğada en az rastlanan dağılım biçimidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q11",
+                      "text": "Tohumları rüzgârla taşınan karahindiba veya bahar aylarında tarlalarda kendiliğinden yetişen papatya gibi kır çiçekleri hangi popülasyon dağılım tipine örnek oluşturur?",
+                      "options": [
+                        "Kümeli dağılım",
+                        "Düzenli dağılım",
+                        "Sürü dağılımı",
+                        "Rastgele dağılım"
+                      ],
+                      "answer": 3,
+                      "explanation": "Rastgele dağılım, rüzgârla taşınan karahindiba tohumları ve papatya gibi kır çiçeklerinde görülen dağılım biçimidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q12",
+                      "text": "İnsan popülasyonlarında yaş grupları incelenirken 0-14 yaş grubu (genç), 15-44 yaş grubu (ergin) ve 45 yaş ve üzeri grubu (yaşlı) şeklinde sınıflandırma yapılmaktadır. Bu grupların biyolojik işlevsel karşılıkları sırasıyla aşağıdakilerin hangisinde doğru verilmiştir?",
+                      "options": [
+                        "Üreme dönemi – Üreme öncesi dönem – Üreme sonrası dönem",
+                        "Üreme sonrası dönem – Üreme dönemi – Üreme öncesi dönem",
+                        "Üreme öncesi dönem – Üreme dönemi – Üreme sonrası dönem",
+                        "Üreme dönemi – Üreme sonrası dönem – Üreme öncesi dönem"
+                      ],
+                      "answer": 2,
+                      "explanation": "Popülasyonda yaş grupları biyolojik olarak üreme öncesi (genç), üreme dönemi (ergin) ve üreme sonrası (yaşlı) dönem olarak üç sınıfa ayrılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q13",
+                      "text": "Ortalama yaşam süresi 15 yıl olan bir canlı türünde, 0-1 yaş dönemi üreme öncesi, 1-12 yaş dönemi üreme dönemi olarak tanımlanmıştır. Buna göre bu türde üreme sonrası dönem hangi yaş aralığını kapsar?",
+                      "options": [
+                        "12 yaş ve üzeri",
+                        "5-10 yaş arası",
+                        "0-5 yaş arası",
+                        "1-3 yaş arası"
+                      ],
+                      "answer": 0,
+                      "explanation": "Yaşam süresi 15 yıl olan türlerde üreme sonrası dönem, 12 yaş ve üzerindeki bireyleri kapsar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q14",
+                      "text": "Genç birey sayısının (üreme öncesi dönem) yaşlı birey sayısına göre belirgin şekilde fazla olduğu ve yaş piramidinin tabanının geniş olduğu bir popülasyon için aşağıdakilerden hangisi söylenebilir?",
+                      "options": [
+                        "Popülasyon küçülmektedir.",
+                        "Popülasyon büyümektedir.",
+                        "Popülasyon dengededir.",
+                        "Popülasyonun taşıma kapasitesi dolmuştur."
+                      ],
+                      "answer": 1,
+                      "explanation": "Geniş tabanlı yaş piramidi, genç birey oranının yüksek olduğunu ve popülasyonun büyümekte olduğunu gösterir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q15",
+                      "text": "Bir ülkeye ait yaş piramidinde yaşlı birey sayısının fazla, üreme öncesi genç birey sayısının ise az olduğu (dar tabanlı) tespit edilmiştir. Bu durum popülasyonun geleceği hakkında nasıl bir bilgi verir?",
+                      "options": [
+                        "Popülasyonun hızlı büyüdüğünü gösterir.",
+                        "Popülasyonun taşıma kapasitesinin arttığını gösterir.",
+                        "Popülasyonun küçülmekte olduğunu gösterir.",
+                        "Popülasyonun dengede kaldığını gösterir."
+                      ],
+                      "answer": 2,
+                      "explanation": "Dar tabanlı yaş piramidi, genç nüfusun azaldığını ve popülasyonun küçülmekte olduğunu gösterir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q16",
+                      "text": "Tüm yaş gruplarındaki (genç, ergin, yaşlı) birey oranlarının birbirine yakın olduğu bir insan popülasyonunun yaş piramidi ve büyüme durumu aşağıdakilerin hangisinde doğru tanımlanmıştır?",
+                      "options": [
+                        "Üçgen tabanlı – Hızlı büyüyen popülasyon",
+                        "Ters üçgen – Küçülen popülasyon",
+                        "Dar tabanlı – Üstel büyüyen popülasyon",
+                        "Düzgün/Dengeli form – Dengede popülasyon"
+                      ],
+                      "answer": 3,
+                      "explanation": "Her yaş grubunun oranının birbirine yakın olduğu popülasyonlar dengede popülasyon yapısına sahiptir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q17",
+                      "text": "Bir popülasyondaki birey sayısı değişim denklemi X = Y - Z olarak ifade edilmiştir. Denkleme göre Y kümesi (Doğum + İçe göçler), Z kümesi (Ölüm + Dışa göçler) olduğuna göre, Y'nin Z'den büyük olması (Y > Z) popülasyonda nasıl bir değişime yol açar?",
+                      "options": [
+                        "Popülasyon büyüklüğü artar.",
+                        "Popülasyon büyüklüğü azalır.",
+                        "Popülasyon büyüklüğü sabit kalır.",
+                        "Popülasyonun çevre direnci sıfırlanır."
+                      ],
+                      "answer": 0,
+                      "explanation": "Doğum ve içe göçlerin (Y), ölüm ve dışa göçlerden (Z) fazla olması durumunda popülasyon büyüklüğü artar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q18",
+                      "text": "Popülasyondaki bir grup bireyin doğumlarından ölümlerine kadar takip edilmesiyle elde edilen verilere dayanarak oluşturulan ve yaşa bağlı hayatta kalma durumunu gösteren tablolara ne ad verilir?",
+                      "options": [
+                        "Yaş piramidi",
+                        "Hayat tablosu",
+                        "Besin zinciri",
+                        "Ekolojik tolerans tablosu"
+                      ],
+                      "answer": 1,
+                      "explanation": "Hayat tablosu, bireylerin doğumdan ölüme kadar takip edilerek yaşa bağlı hayatta kalma verilerinin işlendiği tablodur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q19",
+                      "text": "Tip 1 hayatta kalma eğrisine sahip canlı türleri ile ilgili olarak aşağıda verilen ifadelerden hangisi doğrudur?",
+                      "options": [
+                        "Gençlik döneminde ölüm oranı çok yüksektir.",
+                        "Bireylerin ölüm oranı her yaş grubunda sabittir.",
+                        "Genç ve ergin dönemlerde hayatta kalma oranı yüksektir, ebeveyn bakımı görülür.",
+                        "Yavru sayısı çok fazla olup ebeveyn bakımı yoktur."
+                      ],
+                      "answer": 2,
+                      "explanation": "Tip 1 hayatta kalma eğrisi (insan ve memeliler), genç ve erginlerde yüksek hayatta kalma oranı ve ebeveyn bakımı ile karakterizedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q20",
+                      "text": "Yaşla ilişkisi olmaksızın, her yaş döneminde sabit bir ölüm oranına sahip olan ve hayatta kalma grafiğinde doğru şeklinde (Tip 2) bir eğri sergileyen canlı grubu aşağıdakilerden hangisidir?",
+                      "options": [
+                        "İnsanlar ve iri memeliler",
+                        "Tek yıllık bitkiler",
+                        "Çoğu böcek türü",
+                        "Çoğu ötücü kuş türü"
+                      ],
+                      "answer": 3,
+                      "explanation": "Tip 2 hayatta kalma eğrisi, yaştan bağımsız sabit ölüm oranına sahip ötücü kuşlarda görülür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q21",
+                      "text": "Çok sayıda yavru üretmelerine rağmen ebeveyn bakımı sağlamayan, gençlik döneminde ölüm oranı çok yüksek olan böcekler ve tek yıllık bitkiler hangi hayatta kalma eğrisi tipini gösterir?",
+                      "options": [
+                        "Tip 3 hayatta kalma eğrisi",
+                        "Tip 1 hayatta kalma eğrisi",
+                        "Tip 2 hayatta kalma eğrisi",
+                        "J tipi büyüme eğrisi"
+                      ],
+                      "answer": 0,
+                      "explanation": "Tip 3 hayatta kalma eğrisi, gençlik döneminde ölüm oranının çok yüksek olduğu böcek ve tek yıllık bitkilerde görülür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q22",
+                      "text": "Bir popülasyondaki bireylerin üreme ve yaşama şansını sınırlayan besin yetersizliği, avcılar, hastalıklar, alan daralması ve olumsuz iklim şartları gibi tüm çevresel faktörlere ne ad verilir?",
+                      "options": [
+                        "Taşıma kapasitesi",
+                        "Çevre direnci",
+                        "Ekolojik ayak izi",
+                        "Biyotik potansiyel"
+                      ],
+                      "answer": 1,
+                      "explanation": "Çevre direnci, popülasyonun büyümesini ve bireylerin yaşama şansını sınırlayan olumsuz çevresel etkenlerin bütünüdür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q23",
+                      "text": "Hiçbir çevresel sınırlamanın (çevre direncinin) bulunmadığı ideal koşullarda popülasyonun geometrik olarak (2, 4, 8, 16...) çoğalmasıyla ortaya çıkan büyüme modeli ve bu modelin grafik eğrisi aşağıdakilerin hangisinde doğru verilmiştir?",
+                      "options": [
+                        "Lojistik büyüme – S tipi eğri",
+                        "Dengeli büyüme – Doğrusal eğri",
+                        "Üstel büyüme – J tipi eğri",
+                        "Azalan büyüme – U tipi eğri"
+                      ],
+                      "answer": 2,
+                      "explanation": "Çevre direnci olmadığında görülen geometrik artış Üstel büyüme olarak adlandırılır ve J tipi büyüme eğrisi oluşturur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q24",
+                      "text": "Uygun laboratuvar koşullarında 20 dakikada bir bölünerek çoğalan bakterilerin, engelsiz bir ortamda 36 saat sonra tüm dünya yüzeyini örtecek sayıya ulaşabilmesi hangi büyüme modelinin bir sonucudur?",
+                      "options": [
+                        "Lojistik büyüme",
+                        "Tip 1 büyüme",
+                        "Kararlı nüfus büyümesi",
+                        "Üstel (J tipi) büyüme"
+                      ],
+                      "answer": 3,
+                      "explanation": "Bakterilerin kısıtlamasız ortamdaki hızlı geometrik artışı üstel büyüme örneğidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q25",
+                      "text": "Bir habitatın bozulma olmaksızın barındırabileceği ve ihtiyaçlarını karşılayabileceği maksimum birey sayısına ne ad verilir?",
+                      "options": [
+                        "Taşıma kapasitesi",
+                        "Popülasyon yoğunluğu",
+                        "Çevre direnci",
+                        "Biyolojik verimlilik"
+                      ],
+                      "answer": 0,
+                      "explanation": "Taşıma kapasitesi, bir habitatın bozulma olmadan destekleyebileceği en fazla birey sayısıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q26",
+                      "text": "Doğal ortamlarda popülasyonun birey sayısı taşıma kapasitesine yaklaştıkça artan çevre direnci nedeniyle büyüme hızı yavaşlar, doğum ve ölüm oranları eşitlenerek popülasyon dengeye ulaşır. Bu şekilde grafik üzerinde \"S\" harfi oluşturan büyüme modeli aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Geometrik büyüme",
+                        "Üstel büyüme",
+                        "Lojistik büyüme",
+                        "Sınırsız büyüme"
+                      ],
+                      "answer": 2,
+                      "explanation": "Çevre direncinin etkisiyle taşıma kapasitesinde dengelenen büyüme lojistik büyümedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q27",
+                      "text": "Bireyin veya bir toplumun tükettiği kaynakların yeniden üretilmesi ve oluşan atıkların ortadan kaldırılması için ihtiyaç duyulan biyolojik olarak verimli toprak ve su alanı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Taşıma kapasitesi",
+                        "Ekolojik ayak izi",
+                        "Popülasyon dinamiği",
+                        "Hayat tablosu"
+                      ],
+                      "answer": 1,
+                      "explanation": "Ekolojik ayak izi, tüketilen kaynakların üretimi ve atıkların giderilmesi için gerekli biyolojik verimli alandır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q28",
+                      "text": "Ekolojik ayak izini hesaplamak ve uluslararası standartlarda ifade etmek için kullanılan birim aşağıdakilerden hangisidir?",
+                      "options": [
+                        "m³/sn (Metreküp/saniye)",
+                        "kg/m² (Kilogram/metrekare)",
+                        "ppm (Part per million)",
+                        "kha (Küresel hektar)"
+                      ],
+                      "answer": 3,
+                      "explanation": "Ekolojik ayak izi büyüklüğü küresel hektar (kha) birimi ile ifade edilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q29",
+                      "text": "Türkiye’nin kişi başına düşen ekolojik ayak izi miktarı ile ilgili kaynakta verilen değer aşağıdakilerden hangisidir?",
+                      "options": [
+                        "2,7 kha",
+                        "10,2 kha",
+                        "0,5 kha",
+                        "8,9 kha"
+                      ],
+                      "answer": 0,
+                      "explanation": "Türkiye'nin kişi başına düşen ekolojik ayak izi dünya ortalamasına yakın olup 2,7 kha seviyesindedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q30",
+                      "text": "1945-1960 yılları arasında ABD'de meydana gelen doğum oranlarındaki büyük artış (bebek patlaması) daha sonraki yıllarda yaş piramidini nasıl etkilemiştir?",
+                      "options": [
+                        "Piramit sürekli daralarak nüfusun küçülmesine yol açmıştır.",
+                        "Bu nesil 1980'li yıllarda anne-baba olduğunda doğumlarda yeniden ikinci bir artış dalgası yaşanmıştır.",
+                        "ABD nüfusu 1980'lerde tamamen duraklama dönemine girmiştir.",
+                        "Üreme dönemi birey sayısı sıfırlanmıştır."
+                      ],
+                      "answer": 1,
+                      "explanation": "1945-1960 bebek patlaması nesli 1980'lerde ebeveyn olunca doğum oranlarında yeniden artış gerçekleşmiştir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q31",
+                      "text": "Kenya’nın 2017 yılına ait yaş piramidinde üreme öncesi genç birey oranının son derece yüksek olduğu görülmektedir. Bu durum Kenya popülasyonu için gelecekte hangi sonucun kaçınılmaz olacağını gösterir?",
+                      "options": [
+                        "Nüfusun hızla azalacağını",
+                        "Yaşlı nüfus oranının gençleri geçeceğini",
+                        "Popülasyon büyümesini ve işsizlik sorununu",
+                        "Ekolojik ayak izinin sıfırlanacağını"
+                      ],
+                      "answer": 2,
+                      "explanation": "Genç nüfusun yüksek olduğu piramitler (Kenya örneği), hızlı popülasyon büyümesi ve işsizlik sorununa işaret eder.",
+                      "year": null
+                    },
+                    {
+                      "id": "q32",
+                      "text": "İtalya’nın yaş piramidi incelendiğinde yaş gruplarının oranlarının birbirine yakın ve kararlı bir yapıda olduğu görülmektedir. İtalya'daki bu nüfus yapısı nasıl adlandırılır?",
+                      "options": [
+                        "Hızlı büyüyen nüfus",
+                        "Üstel büyüyen nüfus",
+                        "Kontrolsüz genişleyen nüfus",
+                        "Dengede (kararlı) nüfus"
+                      ],
+                      "answer": 3,
+                      "explanation": "İtalya gibi genç ve yaşlı oranlarının yakın olduğu ülkeler dengede (kararlı) nüfus yapısına sahiptir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q33",
+                      "text": "Türkiye’de resmi olarak gerçekleştirilen ilk nüfus sayımı hangi yılda yapılmıştır ve tespit edilen nüfus miktarı nedir?",
+                      "options": [
+                        "1927 yılı – 13,6 milyon",
+                        "1950 yılı – 28,5 milyon",
+                        "1940 yılı – 17,8 milyon",
+                        "1960 yılı – 35,6 milyon"
+                      ],
+                      "answer": 0,
+                      "explanation": "Türkiye'de ilk nüfus sayımı 1927 yılında yapılmış ve nüfus 13,6 milyon olarak saptanmıştır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q34",
+                      "text": "Cumhuriyet tarihi boyunca Türkiye nüfusunun en yüksek yıllık büyüme hızına (binde 28,5) ulaştığı dönem aşağıdakilerden hangisidir?",
+                      "options": [
+                        "1927-1935 arası",
+                        "1950'li yıllar",
+                        "1980'li yıllar",
+                        "2010-2020 arası"
+                      ],
+                      "answer": 1,
+                      "explanation": "Türkiye'de en yüksek nüfus artış hızı 1950'li yıllarda binde 28,5 olarak kaydedilmiştir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q35",
+                      "text": "Türkiye'de artan nüfusun besin ihtiyacını karşılamak için ekili tarım arazilerinin artması beklenirken aksine azaldığı gözlemlenmiştir. Bu durumun yol açacağı olası sonuç aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Tarımsal gıda ihracatının artması",
+                        "Yapay gübre ve ilaç kullanımının tamamen bitmesi",
+                        "Yurt dışından gıda ithalatının ve yapay gübre/ilaç kullanımının artması",
+                        "Ekolojik ayak izinin azalması"
+                      ],
+                      "answer": 2,
+                      "explanation": "Ekili alanların azalması nüfus artışıyla birleştiğinde gıda ithalatı artar ve üretimi artırmak için yapay gübre/ilaç kullanımı yoğunlaşır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q36",
+                      "text": "İnsan popülasyonunun diğer canlı türlerinden farklı olarak katlanarak artmasında ve taşıma kapasitesini genişletmesinde aşağıdakilerden hangisi etkili olmamıştır?",
+                      "options": [
+                        "Bitki ve hayvanların evcilleştirilmesi",
+                        "Tarım ve hayvancılık teknolojilerinin gelişmesi",
+                        "Tıbbi alandaki gelişmelerle yaşam süresinin uzaması",
+                        "Doğal habitat alanlarının korunarak sanayileşmenin durdurulması"
+                      ],
+                      "answer": 3,
+                      "explanation": "İnsan nüfus artışını sağlayan faktörler evcilleştirme, tarım/hayvancılık teknolojileri ve tıbbi gelişmelerdir; sanayileşmenin durdurulması söz konusu değildir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q37",
+                      "text": "Popülasyonların büyüme eğrilerinden J tipi ve S tipi gelişme eğrilerinin temel farkı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "J tipinde çevre direnci etkisizken, S tipinde artan çevre direnci büyümeyi sınırlar ve popülasyonu dengeye ulaştırır.",
+                        "J tipi lojistik büyümeyi, S tipi üstel büyümeyi temsil eder.",
+                        "J tipi doğada en yaygın görülen, S tipi ise sadece laboratuvarda görülen tiptir.",
+                        "J tipinde taşıma kapasitesi aşılırken, S tipinde doğum oranı her zaman sıfırdır."
+                      ],
+                      "answer": 0,
+                      "explanation": "J tipi eğri çevre direnci olmadığında (üstel) oluşur; S tipi eğri ise çevre direncinin etkisiyle taşıma kapasitesinde dengelenen (lojistik) büyümeyi gösterir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q38",
+                      "text": "Bir alandaki saka kuşlarının veya orman tabanındaki karıncaların sayısının zamanla değişimi incelenirken, içe göçlerin dışa göçlerden fazla olduğu (İçe Göç > Dışa Göç) ve doğumların ölümlere eşit olduğu (Doğum = Ölüm) gözlemlenmiştir. Bu durumda popülasyon büyüklüğü nasıl değişir?",
+                      "options": [
+                        "Azalır",
+                        "Artar",
+                        "Sabit kalır",
+                        "Sıfırlanır"
+                      ],
+                      "answer": 1,
+                      "explanation": "Popülasyon değişim denkleminde (Doğum + İçe Göç) - (Ölüm + Dışa Göç) hesabı yapılır. İçe göç fazla ise popülasyon büyüklüğü artar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q39",
+                      "text": "Dünyada insan popülasyonunun 1950 yılından itibaren gösterdiği değişim grafiği incelendiğinde, 1960 yılında 3 milyar olan nüfusun 2025 yılı projeksiyonunda kaç milyarı aşması öngörülmektedir?",
+                      "options": [
+                        "4 milyar",
+                        "6 milyar",
+                        "8 milyar",
+                        "15 milyar"
+                      ],
+                      "answer": 2,
+                      "explanation": "İnsan nüfusundaki üstel büyüme projeksiyonlarına göre dünya nüfusunun 2025 yılında 8 milyarı geçmesi tahmin edilmektedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q40",
+                      "text": "Ülkelerin yaş dağılımı grafiklerini (yaş piramitlerini) analiz etmenin sosyo-ekonomik açıdan en önemli faydası aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Ülkenin maden rezervlerini hesaplamak",
+                        "İklim değişikliklerini kesin olarak önlemek",
+                        "Canlıların taksonomik sınıflandırmasını yapmak",
+                        "Gelecekteki sosyal koşulları, iş gücünü ve ihtiyaçları öngörerek geleceği planlamak"
+                      ],
+                      "answer": 3,
+                      "explanation": "Yaş piramitleri, gelecekteki sosyal koşullar ve nüfus yapısı hakkında fikir verdiğinden geleceğin planlanmasında yardımcı olur.",
+                      "year": null
+                    }
+                  ]
                 }
               ]
             }
