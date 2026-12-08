@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-08T17:02:54.446Z",
+  "updatedAt": "2026-12-08T17:20:15.066Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -59,7 +59,14 @@
         "description": "İşletme, Girişimcilik, Mesleki Gelişim, Sağlık ve Trafik"
       }
     ],
-    "imgBase": "https://tekin3555.github.io/dersarasi-data/img"
+    "imgBase": "https://tekin3555.github.io/dersarasi-data/img",
+    "banner_dersler": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjims__rp2OIjhVgpvQPCu3EiVxUVj4znEBzxejBpyPYvqZUN8PASYo70RUyvoDpDQmEnhrNqLZXF5Vqt2jfFK_1G0qKK3PMMD9MxZCDl-VV4pvkOomg-ktUJOgg_blwhjd-ajOOfwvsqMasG68a4HLuTVo6mf0rA1rYEbAylW4p5bfOw/s1600/6.webp",
+    "banner_derslerim": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgtxBmQcQJ5xqbikAgIYDHfIAj-K9EJjKhJxaIe1kMDoXbWjsG3DhIvqMJb1aKU39w7AY_Foz_YvmW-QQDR2qyP2VBkK3GuHkf3aB4bFqLjSnI7N9Ai5xWRAr8sDWa-GMYXMPAjAQ4qE8fnbAsIgJLyac8ooTW4Evc7ds0e3O9gSo5iWA/s1600/5.webp",
+    "banner_banka": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQ9O_mDGKy9p9a1S4q7plDIZGOcxH5IA4Obx2pcvc2IDU0CScFGKwduXn0Ch4QL4CWylsGqogQxqYoHtRZ6lmmNi8hyRSFYLOCpPRBXBn5pxN2EuWdS1p2UE4N2rNjutIDCDmOTDtb-MAT8fQJA5jPqUmyRJsH7BcmjIoI8OItJwPIoQ/s1600/4.webp",
+    "banner_gelisim": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqHmjdTj656QVmY_rKrYSo80VuDQy_ed1HTPwbdM-bkwJ0noW02hSJ9GpZ1GuUJG1L1MovCz27NtZNOdMrR-FoZgyu4ByCwuJbyHgq8qFAPojxU7uaah1hgxod2q05Wy5mf61OACdHxlYTCj2gtVKoy-5CBpZjpbFbPD3sqx9CbCuYSQ/s1600/3.webp",
+    "banner_haber": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCf-GhPTuqdipAG3M_8oQcV5Sx55qeCXqmT9HDt-yHBwhLIQd9_A8a0zjnTV_oxblv0a69dLtEG0dSkRBuVtnroY18U1XylounPLJHsd00pSPv950r3rfHd03pw5iqmvNE0pG0Jkr4O3A0QIZkcQkP8WFEiSyfoooAkoxvqdyoC78Mww/s1600/2.webp",
+    "banner_sss": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXREtKcK7M7moIMKdbklMLwwUsPbQviyZb9r1nAY9Pg8wcp6soRra39egCuRzFt7pBYYPAc_UL0DtSBqEogwMz_M9gpeiaCpm7Wap52xihOT5PDSXlFyhjr3ApBL2nY_W3LAUs5KSuVowxRPKLo-cjPZIOfTH6fazTUJ05t5QU15UTjg/s1600/1.webp",
+    "banner_hakkinda": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjims__rp2OIjhVgpvQPCu3EiVxUVj4znEBzxejBpyPYvqZUN8PASYo70RUyvoDpDQmEnhrNqLZXF5Vqt2jfFK_1G0qKK3PMMD9MxZCDl-VV4pvkOomg-ktUJOgg_blwhjd-ajOOfwvsqMasG68a4HLuTVo6mf0rA1rYEbAylW4p5bfOw/s1600/6.webp"
   },
   "courses": [
     {
