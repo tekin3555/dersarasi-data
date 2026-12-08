@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-08T16:03:23.765Z",
+  "updatedAt": "2026-12-08T16:58:30.396Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -28091,35 +28091,1598 @@
                 {
                   "id": "t7npk1a",
                   "title": "Bitkilerin Yapısı",
-                  "objective": "",
+                  "objective": "Ürettikleri besin ve oksijenle yeryüzündeki canlılığın devamını sağlayan bitkiler, aynı zamanda günlük yaşamımızda gıdadan ilaca pek çok alanda yararlandığımız temel canlılardır . Toprağa tutunup su alan köklerden güneş ışığına uzanan gövde ve yapraklara kadar bu uyumlu yapı, belirli görevleri üstlenen doku ve organların bir araya gelmesiyle oluşur . Bu bölümde bitkilerin büyümesini, madde taşımasını ve korunmasını sağlayan dokular ile organları tanıyacak; gelişim süreçlerini yöneten bitkisel hormonları ve çevresel uyarılara bağlı hareket biçimlerini inceleyeceksiniz . Dersi tamamladığınızda bitkilerin yapısını, bitkisel hormonları ve bitkilerde hareketi öğrenmiş olacaksınız.",
                   "summary": {
-                    "type": "text",
-                    "body": ""
+                    "type": "html",
+                    "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjI8wkGaveNK0X3_h-foXa4XbF-Zgp8Yr6fjU1BjRW0a3SWF4PLmYyZ1HzQ1a7Y6puhTLN-HmlSSkXnrD9Ttvm4qQANFQM318E9sEinGUCbcimm_liLMVdkkr_Sax9Z7xWUPN_wH2z5oI-uiZ7d5_zEg2HKxpF65eN6dUqsvbSzSJU1Ng/s1600/1_1.webp\">"
                   },
                   "video": null,
-                  "questions": []
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "text": "Çiçekli (tohumlu) bir bitkinin organları kök sistemi ve sürgün sistemi olmak üzere iki temel yapıdan oluşur. Toprak altında bulunan kök sistemi su ve mineral alımını sağlarken, toprak üstündeki sürgün sistemi gövde, yaprak, çiçek ve meyveleri kapsar. Buna göre, aşağıdaki organ ve görev eşleştirmelerinden hangisi sürgün sistemine ait bir yapının temel görevini doğru ifade etmektedir?",
+                      "options": [
+                        "Kök – Tohumun korunmasını ve çevreye yayılmasını sağlama",
+                        "Gövde – Topraktan doğrudan su ve suda çözünmüş mineralleri emme",
+                        "Yaprak – Fotosentez olayını gerçekleştirme",
+                        "Meyve – Kök ile çiçekler arasında madde iletimini sağlama"
+                      ],
+                      "answer": 2,
+                      "explanation": "Sürgün sistemi içinde yer alan yapraklar temel olarak fotosentez, gaz alışverişi ve terleme görevlerini üstlenir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q2",
+                      "text": "Bir bitki dokusu incelendiğinde hücrelerinin küçük, ince çeperli, bol sitoplazmalı, büyük çekirdekli ve küçük kofullu olduğu gözlemlenmiştir. Ayrıca hücreler arası boşluğun yok denecek kadar az olduğu ve metabolizmalarının çok hızlı seyrettiği belirlenmiştir. Özellikleri verilen bu doku hakkında aşağıdakilerden hangisi doğrudur?",
+                      "options": [
+                        "Klorofil taşımadıkları için fotosentez yapamazlar ve mitoz bölünme ile yeni hücreler üretirler.",
+                        "Hücreleri olgunlaştığında çekirdek ve sitoplazmalarını kaybederek tamamen cansız hâle gelir.",
+                        "Yaprakların üst yüzeyini örterek kütikula tabakası salgılar ve su kaybını önler.",
+                        "Yalnızca topraktan alınan suyun yapraklara tek yönlü taşınmasından sorumludur."
+                      ],
+                      "answer": 0,
+                      "explanation": "Meristem doku hücreleri hızlı bölünme yeteneğine sahiptir ancak klorofil taşımadıklarından fotosentez yapamazlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q3",
+                      "text": "Kökün en uç kısmında bulunan ve bölünür doku hücrelerini toprak içindeki mekanik etkilere karşı koruyan yapıya kaliptra (kök şapkası) adı verilir. Kaliptranın bitki gelişimindeki işlevi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kökün enine kalınlaşmasını sağlayarak mantar dokuyu oluşturmak",
+                        "Yapraklarda üretilen organik besinleri kök hücrelerine aktarmak",
+                        "Kök yüzey alanını artırarak topraktan su ve mineral emilimini hızlandırmak",
+                        "Kayganlaştırıcı madde salgılayarak kökün toprakta rahat uzamasını ve yer çekimi doğrultusunda büyümesini sağlamak"
+                      ],
+                      "answer": 3,
+                      "explanation": "Kaliptra, kök uç meristemini korur ve salgıladığı kayganlaştırıcı madde ile kökün toprakta ilerlemesini kolaylaştırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q4",
+                      "text": "Açık tohumlu bitkiler ile çift çenekli kapalı tohumlu bitkilerin kök ve gövdelerinde enine kalınlaşmayı (sekonder büyüme) sağlayan yanal (lateral) meristem bulunur. Aşağıdakilerden hangisi yanal meristem çeşitlerinden biridir?",
+                      "options": [
+                        "Apikal meristem",
+                        "Damar (vasküler) kambiyumu",
+                        "Özümleme parankiması",
+                        "İletim parankiması"
+                      ],
+                      "answer": 1,
+                      "explanation": "Yanal (lateral) meristem; damar kambiyumu ve mantar kambiyumu olmak üzere iki çeşittir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q5",
+                      "text": "Ilıman bölgelerde yaşayan bir ağacın gövdesinden enine kesit alındığında iç içe geçmiş açık ve koyu renkli yaş halkaları görülür. İlkbaharda oluşan odun hücrelerinin büyük ve ince duvarlı, sonbaharda oluşanların ise küçük ve kalın duvarlı olduğu bilinmektedir. Bu bilgilere göre yaş halkalarıyla ilgili aşağıdaki çıkarımlardan hangisi yanlıştır?",
+                      "options": [
+                        "Kabuğun hemen altındaki halkalar merkeze yakın olan halkalara göre daha yaşlıdır.",
+                        "İlkbahar odununun yoğunluğu sonbahar odununa göre daha az olduğu için açık renkli görünür.",
+                        "Işık, sıcaklık ve yağışın uygun olduğu yıllarda oluşan yaş halkası daha geniş olur.",
+                        "Çok yaşlı ağaçların halkaları incelenerek geçmiş dönemlerdeki iklim değişiklikleri hakkında ipuçları elde edilebilir."
+                      ],
+                      "answer": 0,
+                      "explanation": "Yaş halkaları incelendiğinde kabuğun altındaki dış halkaların genç, merkeze yakın iç halkaların ise yaşlı olduğu görülür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q6",
+                      "text": "Su ve bataklık ortamlarında yaşayan bitkiler, oksijen ve karbondioksit gibi gazlara ulaşmakta zorlanabilir. Bu nedenle söz konusu bitkilerin yapılarında, hücreler arası boşluklarında gaz depolayabilen özel bir temel doku çeşidi gelişmiştir. Tanımlanan bu yapı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Özümleme parankiması",
+                        "Depo parankiması",
+                        "Havalandırma parankiması",
+                        "İletim parankiması"
+                      ],
+                      "answer": 2,
+                      "explanation": "Havalandırma parankiması, su ve bataklık bitkilerinde hücreler arası boşluklarda gaz depolayarak gaz alışverişine katkı sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q7",
+                      "text": "Bitkinin yaprak sapı, genç gövde ve meyve gibi organlarına desteklik sağlayan kollenkima (pek doku), rüzgâr gibi mekanik etkiler karşısında bitkinin kırılmadan bükülmesini sağlar. Kollenkima dokusuna bu esneme yeteneğini kazandıran temel özellik aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Hücrelerinin tamamen ölü olması ve çeperlerinde yoğun lignin birikmesi",
+                        "Hücrelerinin canlı kalması ve çeperlerinde selüloz ile pektin maddelerinin birikmesi",
+                        "Hücrelerinin küçük kofullu ve sürekli mitoz geçirebilen yapıda olması",
+                        "Hücreler arası boşlukların gaz depolayacak kadar geniş olması"
+                      ],
+                      "answer": 1,
+                      "explanation": "Kollenkima, canlı hücrelerden oluşur ve çeperlerinde biriken selüloz ile pektin sayesinde bitkiye esneklik kazandırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q8",
+                      "text": "Başlangıçta canlı olan bazı bitki hücrelerinin çeperlerinde zamanla odunlaşmayı sağlayan sert ve dayanıklı lignin maddesi birikir. Bunun sonucunda madde alışverişi durur; sitoplazma ve çekirdek kaybolur. Keten gibi bitkilerde lif, fındık ve ceviz kabuğunda ise taş hücresi şeklinde görülen bu doku aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Parankima",
+                        "Epidermis",
+                        "Kollenkima",
+                        "Sklerenkima"
+                      ],
+                      "answer": 3,
+                      "explanation": "Sklerenkima (sert doku), lignin birikimiyle ölen hücrelerden oluşur ve sklerenkima lifi ile taş hücreleri olmak üzere iki tiptir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q9",
+                      "text": "Meristem doku hücrelerinin üst üste dizilip enine çeperlerinin tamamen eriyerek kaybolması, boyuna çeperlerinin ise lignin birikimiyle kalınlaşması sonucu ksilem (odun boruları) meydana gelir. Ksilemin yapısı ve işlevi dikkate alındığında aşağıdakilerden hangisi doğrudur?",
+                      "options": [
+                        "Taşıma yapraklardan köklere doğru çift yönlüdür.",
+                        "Kökten alınan su ve suda çözünmüş mineralleri üst organlara hızlı bir şekilde taşır.",
+                        "Hücreleri canlı olduğu için madde iletimi sırasında yoğun enerji harcar.",
+                        "Fotosentez ürünlerini depo organlarına iletmekle görevlidir."
+                      ],
+                      "answer": 1,
+                      "explanation": "Ksilem, cansız hücrelerden oluşur ve topraktan alınan su ile mineralleri aşağıdan yukarıya doğru tek yönlü ve hızlı taşır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q10",
+                      "text": "Soymuk boruları olarak da bilinen floem, canlı kalburlu borular ve arkadaş hücrelerinden oluşur. Kalburlu hücreler olgunlaştıklarında çekirdeklerini ve ribozomlarını kaybeder. Buna rağmen kalburlu hücrelerin canlılığını ve metabolik faaliyetlerini sürdürebilmesi aşağıdakilerden hangisiyle açıklanır?",
+                      "options": [
+                        "Yanlarında bulunan çekirdekli ve ribozomlu arkadaş hücrelerinin kalburlu hücrelerin metabolizması için çalışmasıyla",
+                        "Ksilem borularından doğrudan çekirdek ve organel transferi yapılmasıyla",
+                        "Çeperlerinde biriken süberin maddesinin hücre içini korumasıyla",
+                        "Kloroplastları sayesinde kendi besinlerini üretip çekirdeğe ihtiyaç duymamalarıyla"
+                      ],
+                      "answer": 0,
+                      "explanation": "Floem yapısında yer alan çekirdekli ve ribozomlu arkadaş hücreleri, çekirdeksiz kalburlu boruların metabolik işlevlerini destekler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q11",
+                      "text": "Bitkilerde madde taşınmasından sorumlu iletim dokusu elemanları olan ksilem ve floem pek çok yönden farklılık gösterir. Aşağıdaki karşılaştırmalardan hangisi yanlıştır?",
+                      "options": [
+                        "Ksilem cansız hücrelerden, floem ise canlı hücrelerden oluşur.",
+                        "Ksilemde taşıma tek yönlü, floemde ise çift yönlüdür.",
+                        "Ksilemdeki madde iletimi floeme göre daha hızlıdır.",
+                        "Ksilem yalnızca organik besinleri, floem ise yalnızca su ve mineralleri taşır."
+                      ],
+                      "answer": 3,
+                      "explanation": "İletim doku elemanlarından ksilem su ve mineralleri, floem ise fotosentezle üretilen organik maddeleri taşır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q12",
+                      "text": "Bitkinin yaprak, genç gövde ve dallarını örten canlı epidermis hücreleri, dış yüzeye doğru kütin adı verilen mumsu bir madde salgılayarak kütikula tabakasını oluşturur. Buna göre kurak bir çöl ortamında yaşayan bitki ile nemli bir yağmur ormanı bitkisinin kütikula tabakaları karşılaştırıldığında aşağıdakilerden hangisi söylenebilir?",
+                      "options": [
+                        "Nemli ortam bitkisinde su kaybını artırmak için kütikula daha kalındır.",
+                        "Her iki ortam bitkisinde de kütikula kalınlığı tamamen aynıdır.",
+                        "Kurak ortam bitkisinde terlemeyle su kaybını azaltmak için kütikula tabakası daha kalındır.",
+                        "Kurak ortam bitkisinde güneş ışınlarını emmek için kütikula tabakası bulunmaz."
+                      ],
+                      "answer": 2,
+                      "explanation": "Kütikula tabakası terlemeyi azaltıp bitkiyi güneşin zararlı ışınlarından koruduğu için kurak ortam bitkilerinde kalın, nemli ortamlarda incedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q13",
+                      "text": "Epidermis hücrelerinin farklılaşmasıyla oluşan stomalar (gözenekler), fasulye tanesi şeklindeki iki hücrenin karşılıklı gelmesiyle meydana gelir. Stomalarla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+                      "options": [
+                        "Kloroplast taşırlar ve açılıp kapanarak gaz alışverişi ile terlemeyi sağlarlar.",
+                        "Kloroplast taşımadıkları için yalnızca gece saatlerinde açık kalırlar.",
+                        "Karasal ortam bitkilerinde genellikle yaprağın üst yüzeyinde yoğunlaşmıştır.",
+                        "Açılıp kapanma özellikleri olmadığı için suyu yalnızca damlama yoluyla atarlar."
+                      ],
+                      "answer": 0,
+                      "explanation": "Stoma hücreleri epidermisten farklı olarak kloroplast taşır; açılıp kapanarak gaz alışverişi ve terlemeyi düzenler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q14",
+                      "text": "Havadaki nem oranının çok yüksek olduğu sıcak ortamlarda yaşayan bazı bitkiler, terleme ile dışarı atamadıkları fazla suyu yaprak kenarlarındaki özel açıklıklardan sıvı damlacıkları hâlinde dışarı verir. Bu olaya gutasyon (damlama) denir. Gutasyon olayını gerçekleştiren yapı ve temel özelliği aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Lentisel – Ağaç kabuklarında gaz alışverişini sağlar.",
+                        "Stoma – Kurak dönemlerde kapanarak su kaybını önler.",
+                        "Kütikula – Mumsu yapısıyla suyu yaprak yüzeyinde tutar.",
+                        "Hidatod – Açılıp kapanma özelliği olmadan fazla suyu damlama yoluyla atar."
+                      ],
+                      "answer": 3,
+                      "explanation": "Hidatod (su savakları), stomalar gibi açılıp kapanma özelliğine sahip değildir ve yüksek nemde gutasyonu sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q15",
+                      "text": "Epidermisin farklılaşmasıyla oluşan tüyler ile gül ve böğürtlen gibi bitkilerde görülen emergensler (dikenler) bitkiye çeşitli koruma ve uyum avantajları sağlar. Bu iki yapı arasındaki temel yapısal fark aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Tüyler kloroplast taşıyıp fotosentez yaparken emergensler yapamaz.",
+                        "Tüyler yalnızca epidermis hücrelerinden oluşurken emergenslerin yapısında epidermisin yanı sıra parankima ve iletim doku hücreleri de bulunur.",
+                        "Emergensler kökte su emilimini sağlarken tüyler yalnızca gövdede bulunur.",
+                        "Tüyler her zaman ölü hücrelerden, emergensler ise yalnızca canlı hücrelerden oluşur."
+                      ],
+                      "answer": 1,
+                      "explanation": "Emergensler, tüylerden farklı olarak epidermis hücrelerinin yanında parankima ve iletim doku hücrelerini de içerir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q16",
+                      "text": "Çok yıllık odunsu bitkilerde gövde enine kalınlaştıkça dıştaki epidermis parçalanır ve yerini mantar kambiyumu ile mantar dokudan oluşan periderm alır. Mantar doku hücrelerinde biriken süberin su geçirmez bir tabaka oluşturur. Bu durumun ardından gövdenin iç kısmındaki canlı hücrelerin gaz alışverişini sürdürebilmesi için periderm üzerinde oluşan açıklıklara ne ad verilir?",
+                      "options": [
+                        "Hidatod",
+                        "Stoma",
+                        "Lentisel (kovucuk)",
+                        "Nodyum"
+                      ],
+                      "answer": 2,
+                      "explanation": "Lentisel (kovucuk), odunsu bitkilerin gövde ve köklerindeki periderm tabakası üzerinde bulunan ve gaz alışverişini sağlayan açıklıklardır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q17",
+                      "text": "Bitkilerde metabolizma sonucu oluşan güzel kokulu uçucu yağlar, şekerli sıvılar ve reçine gibi maddeler salgı hücreleri veya salgı kanalları tarafından üretilir. Bu salgıların bitkiler açısından önemi düşünüldüğünde aşağıdakilerden hangisi yanlıştır?",
+                      "options": [
+                        "Salgı üreten hücreler golgi organeli bakımından oldukça fakirdir.",
+                        "Çiçeklerdeki kokulu salgılar böcekleri çekerek tozlaşmaya yardımcı olur.",
+                        "Çam gibi bitkilerdeki reçine, zararlı mikroorganizmalara karşı antiseptik koruma sağlar.",
+                        "Üretilen salgılar hücre içinde depolanabileceği gibi hücre dışına da atılabilir."
+                      ],
+                      "answer": 0,
+                      "explanation": "Salgı sistemi hücreleri yoğun salgı üretimi yaptıkları için bol sitoplazmalı ve golgi organeli bakımından oldukça zengindir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q18",
+                      "text": "Bir bitkinin kökünden alınan kesitte dıştan içe doğru epidermis, korteks, suyu geçirmeyen endodermis ve merkezî silindir tabakaları yer alır. Merkezî silindirde endodermisin hemen iç tarafında bulunan ve tekrar bölünebilen hücrelerden oluşan periskl tabakasının temel görevi nedir?",
+                      "options": [
+                        "Kök ucundaki meristemi toprak sürtünmesine karşı korumak",
+                        "Tekrar bölünerek yan köklerin oluşumunu sağlamak",
+                        "Topraktaki suyu emici tüyler aracılığıyla doğrudan gövdeye iletmek",
+                        "Yapraklarda üretilen nişastayı kökün dış yüzeyinde depolamak"
+                      ],
+                      "answer": 1,
+                      "explanation": "Kök merkezî silindirinde yer alan periskl, yeniden bölünebilme özelliği sayesinde yan kök oluşumunu gerçekleştirir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q19",
+                      "text": "Çift çenekli (dikotil) ve tek çenekli (monokotil) bitkilerin kök yapıları mikroskop altında incelendiğinde belirgin farklar görülür. Buna göre çift çenekli bir bitkinin kök kesiti için aşağıdakilerden hangisi doğrudur?",
+                      "options": [
+                        "Kökün tam merkezinde geniş bir öz bölgesi bulunur.",
+                        "İletim demetleri arasında enine kalınlaşmayı sağlayan kambiyum yoktur.",
+                        "Kapalı iletim demeti yapısına sahip olduğu için kök enine kalınlaşamaz.",
+                        "Ksilem kökün merkezinde yıldız şeklinde yer alır ve ksilem ile floem arasında demet kambiyumu bulunur."
+                      ],
+                      "answer": 3,
+                      "explanation": "Çift çenekli bitkilerin köklerinde ksilem merkezde yıldız şeklindedir ve kambiyum bulunduğu için açık iletim demeti görülür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q20",
+                      "text": "Şiddetli yağışların ve rüzgârın toprağı sürüklediği eğimli bir arazide erozyonu önlemek isteyen bir tarım uzmanı, kökleri toprak yüzeyine yakın yayılan ve toprağı sıkıca ağ gibi saran bir bitki örtüsü tercih etmektedir. Ana kökün fazla gelişmediği, yan köklerin ana kökle yaklaşık aynı kalınlıkta olduğu bu kök tipi ve uygun bitki örneği aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kazık kök – Havuç",
+                        "Depo kazık kök – Şeker pancarı",
+                        "Saçak kök – Çim",
+                        "Kazık kök – Çam"
+                      ],
+                      "answer": 2,
+                      "explanation": "Saçak kök, toprak yüzeyine yakın bölgelerde yoğunlaşarak toprağı sıkıca tutar ve çim gibi bitkilerde erozyona karşı koruma sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q21",
+                      "text": "Bitki gövdesi üzerinde yaprakların çıktığı noktalara nodyum, iki nodyum arasındaki bölgeye ise internodyum denir. Tepe tomurcuğu gövdeyi aktif olarak boyuna uzattığı sürece yaprak koltuklarındaki yanal tomurcukların uyku hâlinde tutulması olayına ne ad verilir?",
+                      "options": [
+                        "Gutasyon",
+                        "Apikal dominansi",
+                        "Fotoperiyodizm",
+                        "Sekonder büyüme"
+                      ],
+                      "answer": 1,
+                      "explanation": "Apikal dominansi, tepe tomurcuğunun aktif olduğu süreçte yanal tomurcukların gelişiminin baskılanıp bitkinin boyca uzamasına öncelik verilmesidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q22",
+                      "text": "Bir bahçıvan, bahçesindeki süs çalılarının boyunun çok uzamasını istemediği için bitkilerin tepe sürgün uçlarını düzenli olarak budamaktadır. Bir süre sonra bu bitkilerin boyca uzamasının durduğu ve yan dallar oluşturarak daha gür, çalımsı bir görünüm aldığı gözlemlenir. Bu durumun temel nedeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Topraktaki mineral miktarının yalnızca yan dallara yönlendirilmesi",
+                        "Gövdedeki ksilem borularının tıkanarak floem iletimini hızlandırması",
+                        "Kök ucundaki kaliptranın zarar görerek hormon üretimini durdurması",
+                        "Uç meristemin kesilmesiyle baskının kalkması ve yanal meristemlerin yan dalları oluşturması"
+                      ],
+                      "answer": 3,
+                      "explanation": "Uç meristem kesildiğinde yanal tomurcuklardaki dormansi kırılır ve yanal meristemler yan dalları oluşturarak çalımsı görünüm sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q23",
+                      "text": "Tek çenekli ve çift çenekli bitkilerin gövde enine kesitleri karşılaştırıldığında aşağıdaki özelliklerden hangisi tek çenekli bitkilere aittir?",
+                      "options": [
+                        "İletim demetlerinin gövde içinde dağınık hâlde bulunması ve kambiyumun olmaması",
+                        "İletim demetlerinin kambiyum etrafında düzenli bir halka oluşturması",
+                        "Odunsu bir kabuk bulundurarak her yıl yaş halkaları meydana getirmesi",
+                        "Gövde kesitinde belirgin bir korteks ve öz bölgesinin yer alması"
+                      ],
+                      "answer": 0,
+                      "explanation": "Tek çenekli bitkilerin gövdesinde iletim demetleri dağınık dizilmiştir; kambiyum, korteks ve öz bölgesi bulunmaz.",
+                      "year": null
+                    },
+                    {
+                      "id": "q24",
+                      "text": "Bir botanikçi, incelediği iki farklı bitki türünden birincisinin yapraklarında yaprak sapı (petiyol) bulunmadığını ve yaprak damarlarının birbirine paralel uzandığını; ikincisinin ise yaprak sapına ve ağsı damarlanmaya sahip olduğunu tespit etmiştir. İncelenen bu iki bitki türü aşağıdakilerden hangisi olabilir?",
+                      "options": [
+                        "Birinci: Ceviz ağacı – İkinci: Mısır",
+                        "Birinci: Fasulye – İkinci: Buğday",
+                        "Birinci: Mısır – İkinci: Ceviz ağacı",
+                        "Birinci: Gül – İkinci: Arpa"
+                      ],
+                      "answer": 2,
+                      "explanation": "Tek çenekli bitkilerde (mısır, buğday, arpa) yaprak sapı yoktur ve paralel damarlanma görülür; çift çeneklilerde (ceviz) ise yaprak sapı ve ağsı damarlanma vardır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q25",
+                      "text": "Yapraklar yapılarına göre tek bir yaprak ayasından oluşan basit yaprak ve birden fazla küçük yaprakçıktan oluşan bileşik yaprak olarak ikiye ayrılır. Buna göre aşağıdakilerden hangisi bileşik yaprak yapısına sahip bitkilere örnektir?",
+                      "options": [
+                        "Meşe ve kavak",
+                        "Kavak ve akçaağaç",
+                        "Meşe ve akçaağaç",
+                        "Akasya ve atkestanesi"
+                      ],
+                      "answer": 3,
+                      "explanation": "Bileşik yaprak, iki veya daha fazla küçük yaprakçıktan oluşur ve akasya ile atkestanesi gibi bitkilerde görülür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q26",
+                      "text": "Yaprağın üst ve alt epidermis tabakaları arasında kalan mezofil tabakasında fotosentez yapan palizat ve sünger parankiması ile iletim demetleri bulunur. Yaprağın enine kesiti incelendiğinde bu yapıların dizilimi hakkında aşağıdakilerden hangisi doğrudur?",
+                      "options": [
+                        "Palizat parankiması üst kısımda, sünger parankiması alt kısımda yer alır; ksilem üst epidermise, floem alt epidermise yakındır.",
+                        "Sünger parankiması hücreleri boşluksuz dizilmiş olup yaprağın en üst kısmında bulunur.",
+                        "Besin taşıyan floem boruları üst epidermise, su taşıyan ksilem boruları alt epidermise yakındır.",
+                        "Mezofil tabakasındaki hiçbir hücre kloroplast taşımadığı için fotosentez epidermiste gerçekleşir."
+                      ],
+                      "answer": 0,
+                      "explanation": "Mezofil tabakasında bol kloroplastlı palizat parankiması üstte, boşluklu sünger parankiması altta yer alır; ksilem üst, floem alt epidermise yakındır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q27",
+                      "text": "Bitkilerin kök, gövde ve yaprakları gıda, tekstil, ilaç ve kozmetik gibi pek çok alanda kullanılmaktadır. Aşağıdaki bitki ve yararlanılan organ eşleştirmelerinden hangisi doğrudur?",
+                      "options": [
+                        "Tarçın – Yaprak",
+                        "Salep (orkide) – Kök",
+                        "Kuru soğanın beyaz kısmı – Kök",
+                        "Keten ve kenevir lifleri – Yaprak"
+                      ],
+                      "answer": 1,
+                      "explanation": "Bitkisel organlar farklı amaçlarla kullanılır: Salep orkidenin kökünden, tarçın ve keten lifleri gövdeden, kuru soğanın beyaz kısmı ise yapraktan elde edilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q28",
+                      "text": "Tek yönden ışık alan bir bitki sürgününün ışığa doğru kıvrıldığı bilinmektedir. Bu yönelim olayında temel rol oynayan oksin hormonunun etki mekanizması aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Doğrudan ışık alan tarafta birikerek o bölgedeki hücre bölünmesini durdurması",
+                        "Yalnızca kök ucunda üretilip yaprakların dökülmesini hızlandırması",
+                        "Işık almayan gölge tarafta daha fazla toplanarak oradaki hücrelerin daha hızlı büyümesine ve asimetrik kıvrılmaya yol açması",
+                        "Gaz hâlinde salgılanarak ışığa bakan hücrelerin turgor basıncını düşürmesi"
+                      ],
+                      "answer": 2,
+                      "explanation": "Oksin hormonu doğrudan ışık almayan tarafta daha fazla birikerek asimetrik büyümeye ve sürgünün ışığa yönelmesine neden olur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q29",
+                      "text": "Çimen koleoptili üzerinde yapılan bir deneyde, sürgün ucu kesildikten sonra uç kısım ile alt gövde arasına oksin geçişine izin veren jelatin blok yerleştirilmiş; başka bir düzenekte ise kimyasal geçişini engelleyen mika tabakası konulmuştur. Her iki düzeneğe de tek yönden ışık verildiğinde gözlenecek sonuç aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Jelatin bloklu düzenekte ışığa yönelim gerçekleşir, mika konulanda gerçekleşmez.",
+                        "Her iki düzenekte de oksin iletilemediği için ışığa yönelim olmaz.",
+                        "Mika konulanda yönelim hızlanır, jelatin blokluda yönelim durur.",
+                        "Her iki düzenek de ışığın tersi yöne doğru kıvrılır."
+                      ],
+                      "answer": 0,
+                      "explanation": "Koleoptil deneylerinde oksin difüzyonuna izin veren jelatin blok yönelimi sürdürürken, oksin geçirmeyen mika yönelimi engeller.",
+                      "year": null
+                    },
+                    {
+                      "id": "q30",
+                      "text": "Bitki büyüme ve gelişmesinde en etkili hormonlardan biri olan oksin hormonunun yoğunluğu ve salgı miktarı, bitki üzerinde farklı sonuçlar doğurur. Oksin hormonu ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+                      "options": [
+                        "Düşük oksin yoğunluğunda hızlı büyüme görülürken yüksek yoğunlukta büyüme geriler veya durur.",
+                        "Oksin hormonu az salgılandığında yapraklarda dökülme görülür.",
+                        "Döllenmiş çiçeğin dökülmesini engelleyerek meyve vermede etkili olur.",
+                        "Yanal tomurcukların gelişmesini hızlandırırken tepe tomurcuğunun büyümesini durdurur."
+                      ],
+                      "answer": 3,
+                      "explanation": "Oksin hormonu tepe tomurcuğunun gelişmesini sağlarken yanal tomurcukların gelişmesini engeller (apikal dominansi).",
+                      "year": null
+                    },
+                    {
+                      "id": "q31",
+                      "text": "Tohumu uyku hâlinden (dormansi) çıkararak çimlenmeyi başlatan, hücre bölünmesini uyararak gövde boyunu uzatan ve eksikliğinde cüce bitkilerin oluşmasına yol açan bitkisel hormon aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Absisik asit",
+                        "Etilen",
+                        "Giberellin",
+                        "Sitokinin"
+                      ],
+                      "answer": 2,
+                      "explanation": "Giberellin hormonu, tohum dormansisini kırıp çimlenmeyi başlatır, gövde uzamasını sağlar ve meyve büyüklüğünü artırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q32",
+                      "text": "Çiçekçiler, kesilmiş çiçeklerin yaprak ve taç yapraklarının kısa sürede sararıp dökülmesini önlemek ve tazeliğini korumak için özel spreyler kullanmaktadır. Yapraklarda yaşlanmayı geciktiren ve kök bölgesinde sentezlenip ksilemle taşınan bu hormon aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Etilen",
+                        "Sitokinin",
+                        "Absisik asit",
+                        "Oksin"
+                      ],
+                      "answer": 1,
+                      "explanation": "Sitokinin hormonu yapraklarda yaşlanmayı geciktirdiği için çiçekçilikte kesilmiş çiçekleri taze tutmak amacıyla kullanılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q33",
+                      "text": "Kuraklık nedeniyle susuz kalan bir bitkide solan yapraklarda hızla birikerek stomaların kapanmasını sağlayan, böylece terlemeyi ve su kaybını azaltan; ayrıca uygun olmayan koşullarda erken tohum çimlenmesini engelleyen hormon aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Oksin",
+                        "Giberellin",
+                        "Sitokinin",
+                        "Absisik asit (ABA)"
+                      ],
+                      "answer": 3,
+                      "explanation": "Absisik asit (ABA) büyümeyi yavaşlatır; kuraklıkta stomaları kapatarak su kaybını önler ve tohumda dormansiyi artırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q34",
+                      "text": "Olgunlaşmamış yeşil elmaların bulunduğu kapalı bir poşetin içine çürük bir elma konulduğunda, diğer elmaların da kısa sürede olgunlaşıp çürümeye başladığı görülür. Gaz hâlinde üretildiği için yakındaki diğer meyveleri de etkileyen bu hormon aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Etilen",
+                        "Oksin",
+                        "Giberellin",
+                        "Sitokinin"
+                      ],
+                      "answer": 0,
+                      "explanation": "Etilen hormonu, gaz hâlinde salgılanan tek bitkisel hormondur; meyvelerin olgunlaşmasını ve ardından çürümesini uyarır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q35",
+                      "text": "Bitkiler toprağa bağlı oldukları için aktif yer değiştirme yapamazlar ancak çevresel uyarılara karşı durum değiştirme hareketleri gösterirler. Bitkilerde uyaranın yönüne bağlı olarak gerçekleşen yönelme hareketleri tropizma olarak adlandırılır. Bitki dokularında çevresel bir uyarının hareket oluşturma sırası aşağıdakilerden hangisinde doğru verilmiştir?",
+                      "options": [
+                        "Fizyolojik cevabın verilmesi – Uyarının iletimi – Uyarının algılanması",
+                        "Uyarının iletimi – Uyarının algılanması – Fizyolojik cevabın verilmesi",
+                        "Uyarının algılanması – Uyarının iletimi – Fizyolojik cevabın verilmesi",
+                        "Uyarının algılanması – Fizyolojik cevabın verilmesi – Uyarının iletimi"
+                      ],
+                      "answer": 2,
+                      "explanation": "Bitkilerde hareket üç aşamada gerçekleşir: önce uyarının algılanması, ardından uyarının iletimi ve son olarak fizyolojik cevabın verilmesi.",
+                      "year": null
+                    },
+                    {
+                      "id": "q36",
+                      "text": "İçinde su bulunan saydam bir kapta yetiştirilen bitki fidesine yalnızca sol üst taraftan ışık verilmektedir. Bir süre sonra bitkinin gövdesinin ışığa doğru, köklerinin ise ışığın tersi yöne doğru kıvrıldığı gözlemlenir. Bu gözleme dayanarak gövde ve kökün gösterdiği hareketler aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Gövde: Negatif fototropizma – Kök: Pozitif fototropizma",
+                        "Gövde: Pozitif fototropizma – Kök: Negatif fototropizma",
+                        "Gövde: Pozitif geotropizma – Kök: Negatif geotropizma",
+                        "Gövde: Fotonasti – Kök: Hidrotropizma"
+                      ],
+                      "answer": 1,
+                      "explanation": "Fototropizma, ışık uyaranına bağlı yönelmedir; gövdenin ışığa yönelmesi pozitif, kökün ışıktan uzaklaşması negatif fototropizmadır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q37",
+                      "text": "Bir bitkinin kökleri toprağın bir tarafındaki gübreye doğru büyürken, diğer tarafındaki yüksek tuz ve kireç bölgesinden uzaklaşmaktadır. Aynı zamanda sarmaşık gibi sarılıcı bitkiler dik durabilmek için bir desteğe sarılarak büyümektedir. Bu iki olayda görülen tropizma çeşitleri sırasıyla aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Hidrotropizma ve Geotropizma",
+                        "Fototropizma ve Travmatropizma",
+                        "Geotropizma ve Fotonasti",
+                        "Kemotropizma ve Haptotropizma (Tigmotropizma)"
+                      ],
+                      "answer": 3,
+                      "explanation": "Kemotropizma kimyasal maddelere (gübreye pozitif, tuza negatif), haptotropizma (tigmotropizma) ise dokunmaya karşı yönelme hareketidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q38",
+                      "text": "Bitkilerin herhangi bir organı kesilip yaralandığında, o bölgedeki hücre bölünmeleri yavaşlar ve yara bölgesinden özel bir madde salgılanır. Bu durum sonucunda bitkinin yaralanan yönün tersine doğru büyümesini sürdürmesine ne ad verilir?",
+                      "options": [
+                        "Termonasti",
+                        "Sismonasti",
+                        "Travmatropizma",
+                        "Hidrotropizma"
+                      ],
+                      "answer": 2,
+                      "explanation": "Travmatropizma, bitkilerde yaralanma durumunda yara yönünün tersine doğru gerçekleşen yönelme hareketidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q39",
+                      "text": "Uyaranın yönüne bağlı olmayan ve turgor basıncındaki ani değişimlerle gerçekleşen irkilme hareketlerine nasti denir. Aşağıdaki örneklerden hangisi nasti hareketlerinden sismonastiye aittir?",
+                      "options": [
+                        "Küstüm otu bitkisine dokunulduğunda yapraklarının kapanıp aşağı doğru sarkması",
+                        "Lale çiçeklerinin düşük sıcaklıkta kapalı kalıp yüksek sıcaklıkta açılması",
+                        "Akşamsefası çiçeklerinin gündüz kapanıp gece karanlıkta açılması",
+                        "Bitki köklerinin topraktaki suya doğru yönelerek büyümesi"
+                      ],
+                      "answer": 0,
+                      "explanation": "Sismonasti, dokunma ve sarsıntı uyaranına bağlı nasti hareketidir; küstüm otu ve böcek kapan bitkisi buna örnektir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q40",
+                      "text": "Kısa gün bitkileri gece süresi kritik değerin üzerinde olduğunda, uzun gün bitkileri ise gece süresi kritik değerin altında olduğunda çiçeklenir. Bir serada uzun gecelerin yaşandığı bir dönemde gece ortasında kısa bir süre ışık verilerek karanlık periyot kesintiye uğratılmıştır. Bu uygulamanın uzun gün ve kısa gün bitkileri üzerindeki etkisi aşağıdakilerden hangisi olur?",
+                      "options": [
+                        "Uzun gün bitkileri çiçeklenmez, kısa gün bitkileri çiçeklenir.",
+                        "Uzun gün bitkileri çiçeklenir, kısa gün bitkileri çiçeklenmez.",
+                        "Her iki bitki türü de gün uzunluğundan etkilenmediği için çiçeklenir.",
+                        "Her iki bitki türünde de çiçeklenme tamamen durur."
+                      ],
+                      "answer": 1,
+                      "explanation": "Fotoperiyodizm gereği uzun gece ışıkla bölündüğünde gece süresi kısalmış gibi algılanır; böylece uzun gün bitkileri çiçeklenirken kısa gün bitkileri çiçeklenmez.",
+                      "year": null
+                    }
+                  ]
                 },
                 {
                   "id": "tpfat75",
                   "title": "Bitkilerde Madde Taşınması",
-                  "objective": "",
+                  "objective": "Doğada gördüğümüz bitkilerin büyüyüp canlılığını sürdürebilmesi için suya, minerallere ve ürettikleri besinlere ihtiyacı vardır; peki bu maddelerin topraktan en yüksek dallara ya da yapraklardan köklere nasıl ulaştığını hiç düşündünüz mü ? Bitkilerde madde taşınması, bitkinin topraktan aldığı su ve mineraller ile fotosentez sonucu ürettiği besinleri ihtiyaç duyulan tüm kısımlarına iletmesini sağlayan temel yaşamsal süreçtir . Ders boyunca köklerin topraktan su ve mineral emilimini nasıl gerçekleştirdiğini, bu maddelerin bitkinin üst kısımlarına doğru nasıl taşındığını ve yapraklardaki gözeneklerin bu süreçteki rolünü inceleyeceksiniz . Ayrıca fotosentez ürünlerinin bitki içinde nasıl dağıtıldığını ve bu bilgilerin topraksız tarım gibi günlük yaşam uygulamalarına nasıl yansıdığını öğrenerek bitkilerin çalışma düzenini bütünüyle kavramış olacaksınız.",
                   "summary": {
-                    "type": "text",
-                    "body": ""
+                    "type": "html",
+                    "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWpzCCBrY74E0Y3Q9q55M9t6L0UT56M_sI2wHQh4iJRzSsGMJj6x3ZDLg77aaGO_d8Lle9AXS2oOoXYELLyUw8i6Xsc6AZnMcOx7i_wz-UlT3homqH6_tJAPEn1gvWyqdHdieq4ztm6f8hLCNP0y79PEpJfCs2QYUgFWJ593i34rJTWQ/s1600/1_2.webp\">"
                   },
                   "video": null,
-                  "questions": []
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "text": "Bitki köklerinde bulunan emici tüyler topraktan alınan su ve minerallerin yapraklara taşınması sürecinde ilk emilim yüzeyini oluşturur. Kök yüzeyinde çok sayıda emici tüy bulunmasının bitkiye sağladığı temel avantaj aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Topraktaki zararlı mikroorganizmaların girişini tamamen engellemek",
+                        "Emilim yüzey alanını artırarak su ve mineral alımını artırmak",
+                        "Yapraklarda üretilen organik besinleri toprağa salgılamak",
+                        "Kök hücrelerinin fotosentez hızını yükseltmek"
+                      ],
+                      "answer": 1,
+                      "explanation": "Emici tüyler, kökün temas ettiği yüzey alanını genişleterek su ve mineral emilimini artırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q2",
+                      "text": "Topraktan emilen su ve mineraller ksileme ulaşırken iki farklı yol izler: Birinci yolda maddeler hücre zarından geçerek hücreden hücreye aktarılır; ikinci yolda ise hücre içine girmeden hücre çeperleri ve hücreler arası boşluklarda ilerler. İkinci yolun birinci yola göre daha hızlı gerçekleşmesinin temel nedeni nedir?",
+                      "options": [
+                        "İkinci yolda suyun aktif taşıma ile pompalanması",
+                        "İkinci yolda yalnızca mineral iyonlarının taşınması",
+                        "Hücreler arası boşluklarda ksilem basıncının sıfır olması",
+                        "Birinci yolda hücre zarının seçici geçirgenliğinin madde geçişini denetlemesi"
+                      ],
+                      "answer": 3,
+                      "explanation": "Seçici geçirgenlik, hücre içi yolda madde iletimini denetlediği için geçişi hücreler arası yola göre yavaşlatır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q3",
+                      "text": "Topraktan alınan su, hücre çeperleri ve hücreler arası boşluklar boyunca hiçbir engelle karşılaşmadan ilerler ancak kökteki endodermis tabakasına ulaştığında su geçirmeyen bir kuşakla karşılaşır ve burada hücre içine girmek zorunda kalır. Su ve minerallerin hücre içine yönlendirilmesini sağlayan bu yapı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kaspari şeridi",
+                        "Emici tüy",
+                        "Kalburlu boru",
+                        "Arkadaş hücresi"
+                      ],
+                      "answer": 0,
+                      "explanation": "Kaspari şeridi, endodermis hücreleri arasında bulunan su geçirmeyen bir kuşaktır ve suyu hücre içine yönlendirir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q4",
+                      "text": "Genç bir bitki kökünün enine kesiti dıştan içe doğru incelendiğinde epidermis, korteks, endodermis ve merkezî silindir tabakaları görülür. Korteks ile merkezî silindiri birbirinden ayıran ve su ile minerallerin ksileme aktarılmasında görev alan tek sıralı hücre tabakası hangisidir?",
+                      "options": [
+                        "Epidermis",
+                        "Korteks",
+                        "Endodermis",
+                        "Ksilem"
+                      ],
+                      "answer": 2,
+                      "explanation": "Endodermis, tek sıralı hücrelerden oluşan, korteks ile merkezî silindiri ayıran ve madde aktarımında etkili tabakadır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q5",
+                      "text": "Bir deneyde bitki kökünün topraktan su ve potasyum (\\\\(K^+\\\\)) iyonu alımı incelenmektedir. Kök hücrelerinin oksijenli solunumla ATP üretimi durdurulduğunda su alımının ozmozla sürdüğü, ancak \\\\(K^+\\\\) iyonu alımının durduğu gözlenmiştir. Bu durum kökte \\\\(K^+\\\\) iyonunun hangi taşıma mekanizmasıyla alındığını gösterir?",
+                      "options": [
+                        "Basit difüzyon",
+                        "Aktif taşıma",
+                        "Ozmoz",
+                        "Kılcallık"
+                      ],
+                      "answer": 1,
+                      "explanation": "Kökte su osmoz ve difüzyonla alınırken, potasyum gibi iyonların alımı enerji gerektiren aktif taşıma ile gerçekleşir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q6",
+                      "text": "Bazı bitkiler, topraktan su ve inorganik iyon alımını kolaylaştırmak için mantarlarla karşılıklı yarar esasına dayalı (mutualist) bir birliktelik kurar. Bu birliktelikte mantarların toprak içine uzanan ipliksi yapıları geniş bir emilim yüzeyi oluşturur ve aldıkları su ile iyonları bitki köküne aktarır; karşılığında bitkiden besin alır. Bu birliktelik ve mantarın ipliksi yapıları sırasıyla nasıl adlandırılır?",
+                      "options": [
+                        "Mikoriza – Hif",
+                        "Nodül – Emici tüy",
+                        "Gutasyon – Hidatot",
+                        "Kaspari – Korteks"
+                      ],
+                      "answer": 0,
+                      "explanation": "Bitki ve mantar arasındaki bu mutualist birliktelik mikoriza, mantarın emilim yapan ipliksi yapıları ise hif olarak adlandırılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q7",
+                      "text": "Fasulye, bezelye ve yonca gibi baklagillerin köklerinde yaşayan Rhizobium bakterileri, havanın serbest azotunu bağlayarak bitkinin kullanabileceği amonyuma dönüştürür; karşılığında bitkiden organik besin temin eder. Bakterilerin baklagil köklerine yerleşmesiyle oluşan yumru şeklindeki yapılara ne ad verilir?",
+                      "options": [
+                        "Stoma",
+                        "Hif",
+                        "Korteks",
+                        "Nodül"
+                      ],
+                      "answer": 3,
+                      "explanation": "Baklagil köklerinde Rhizobium bakterilerinin yerleşmesiyle oluşan azot bağlayıcı yumrulara nodül denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q8",
+                      "text": "Bitkiler amino asit, nükleik asit ve vitamin sentezi için azot elementine ihtiyaç duyar ancak atmosferdeki serbest azotu doğrudan kullanamaz. Toprakta yaşayan Rhizobium bakterileri ile ortak yaşam kuran bir bezelye bitkisinde, azot ihtiyacının karşılanması sürecinde bakteriler serbest azotu hangi forma dönüştürerek bitkiye sunar?",
+                      "options": [
+                        "Klorofil",
+                        "Sakkaroz",
+                        "Amonyum",
+                        "Absisik asit"
+                      ],
+                      "answer": 2,
+                      "explanation": "Rhizobium bakterileri havanın serbest azotunu bitkinin kullanabileceği amonyuma dönüştürür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q9",
+                      "text": "Bitkilerin fazla miktarda ihtiyaç duyduğu elementlere makroelement (azot, fosfor, potasyum, magnezyum, kükürt, kalsiyum), çok az miktarda ihtiyaç duyduğu elementlere ise mikroelement (demir, klor, mangan, çinko, bor, bakır, nikel, molibden) denir. Buna göre aşağıdaki eşleştirmelerden hangisi yalnızca makroelementlerden oluşur?",
+                      "options": [
+                        "Demir, çinko, potasyum",
+                        "Magnezyum, bor, kalsiyum",
+                        "Azot, fosfor, magnezyum",
+                        "Kükürt, molibden, bakır"
+                      ],
+                      "answer": 2,
+                      "explanation": "Azot, fosfor ve magnezyum bitkilerin fazla miktarda ihtiyaç duyduğu makroelement grubundadır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q10",
+                      "text": "J. Liebig tarafından 1840 yılında ortaya konulan Minimum Yasası'na göre bitkiler, ortamda en az bulunan minerale göre diğer minerallerden faydalanır. Örneğin toprakta magnezyum yeterli olsa bile klorofil sentezinde görev alan demir eksikse bitki magnezyumdan yeterince yararlanamaz. Bir tarlada tüm mineraller bol, ancak yalnızca çinko bitkinin ihtiyacının altındaysa beklenen sonuç nedir?",
+                      "options": [
+                        "Bitkinin diğer minerallerden yararlanma oranı düşer ve büyümesi yavaşlar.",
+                        "Bitki çinko yerine fazla miktardaki kalsiyumu kullanarak büyümeyi hızlandırır.",
+                        "Kök hücreleri çinko eksikliğini gidermek için atmosferden çinko bağlar.",
+                        "Bitkinin büyüme hızı topraktaki en bol bulunan minerale göre belirlenir."
+                      ],
+                      "answer": 0,
+                      "explanation": "Minimum yasası gereği bir mineralin eksikliği, diğer minerallerden yararlanma oranını düşürerek büyümeyi yavaşlatır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q11",
+                      "text": "Tarım arazilerinde toprak analizleri sonucunda saptanan mineral eksikliklerini gidermek ve bitki büyümesini artırmak amacıyla toprağa eklenen maddelere gübre denir. Bitki ve hayvan kalıntılarından elde edilen gübreler doğal gübre; azot, fosfor, potasyum gibi inorganik mineralleri içeren ve fabrikalarda üretilen gübreler ise yapay gübre olarak sınıflandırılır. Buna göre gübreleme ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+                      "options": [
+                        "Gübreleme, toprakta eksik olan minerallerin tamamlanmasını sağlar.",
+                        "Doğal gübrelerin kaynağı bitki ve hayvan kalıntılarıdır.",
+                        "Yapay gübreler inorganik mineraller içerir ve fabrikalarda üretilir.",
+                        "Yapay gübreler yalnızca mikroelement içerir, azot ve fosfor içermez."
+                      ],
+                      "answer": 3,
+                      "explanation": "Yapay gübre çeşitleri azot, fosfor ve potasyum gibi temel inorganik makroelementleri içerir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q12",
+                      "text": "Gece saatlerinde terlemenin düşük olduğu zamanlarda kök hücreleri aktif taşıma ile mineralleri ksileme pompalar. Endodermis tabakası minerallerin geri çıkmasını engellediği için ksilemdeki ozmotik basınç artar ve su ksileme geçerek yukarı doğru itilir. Suyun ksilemde yukarı doğru itilmesini sağlayan bu kuvvet aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kohezyon kuvveti",
+                        "Kök basıncı",
+                        "Kılcallık etkisi",
+                        "Basınç akış teorisi"
+                      ],
+                      "answer": 1,
+                      "explanation": "Ksilemdeki iyon yoğunluğu artışına bağlı olarak suyun yukarı doğru itilmesini sağlayan kuvvet kök basıncı olarak adlandırılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q13",
+                      "text": "Topraktaki su miktarının ve havadaki nemin yüksek, bitkideki terlemenin ise düşük olduğu ilkbahar sabahlarında çimen, domates ve çilek gibi bitkilerin yaprak kenarlarında su damlacıkları görülür. Yapraklardaki hidatotlardan su ile birlikte minerallerin de damlalar hâlinde atıldığı bu olay aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Gutasyon",
+                        "Terleme",
+                        "Adhezyon",
+                        "Fotosentez"
+                      ],
+                      "answer": 0,
+                      "explanation": "Kök basıncının etkisiyle hidatotlardan su ve minerallerin damlalar hâlinde atılmasına gutasyon (damlama) denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q14",
+                      "text": "Sabahın erken saatlerinde bir çilek yaprağını inceleyen öğrenci, yaprağın yalnızca kenar kısımlarında sıralanmış su damlacıkları olduğunu fark etmiştir. Aynı bahçedeki başka bir yaprağın ise tüm üst yüzeyinin nemli damlacıklarla kaplı olduğunu görmüştür. İlk yaprakta görülen olayın gutasyon, diğer yaprakta görülen olayın ise çiğ olmasının temel ayrımı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Gutasyon yalnızca yüksek sıcaklıkta, çiğ ise donma noktasında oluşur.",
+                        "Çiğ yaprak kenarlarındaki hidatotlardan çıkarken, gutasyon havadan yoğuşur.",
+                        "Gutasyonda yalnızca saf su atılırken, çiğde yoğun mineral bulunur.",
+                        "Gutasyonda su yalnızca yaprak kenarlarında birikirken, çiğ yaprağın üst yüzeyinde oluşur."
+                      ],
+                      "answer": 3,
+                      "explanation": "Gutasyon sadece yaprak kenarlarında (hidatotlarda) su damlası oluştururken, çiğ yaprağın üst yüzeyinde oluşur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q15",
+                      "text": "Kök basıncının oluşabilmesi için kök hücrelerinin mineralleri ksileme aktif taşıma ile göndermesi ve endodermis tabakasının bu minerallerin geriye kaçmasını önlemesi gerekir. Buna göre kök basıncının temel kaynağı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Yaprak stomasından suyun gaz hâlinde hızla buharlaşması",
+                        "Güneş ışığının gövdedeki odun borularını ısıtması",
+                        "Kökün ozmotik basıncı ile toprağın ozmotik basıncı arasındaki fark",
+                        "Kalburlu borulara arkadaş hücrelerinden şeker yüklenmesi"
+                      ],
+                      "answer": 2,
+                      "explanation": "Kök basıncı, ksilemde biriken iyonlar nedeniyle kökün ozmotik basıncı ile toprağın ozmotik basıncı arasındaki farktan kaynaklanır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q16",
+                      "text": "İnce bir hidrofilik tüp içinde suyun yükselme eğilimine kılcallık denir. Bir deneyde su dolu bir behere farklı çaplarda, her iki ucu açık üç cam boru daldırıldığında suyun borular içinde yükseldiği görülür. Su seviyesinin en yüksek olduğu borunun özelliği nedir?",
+                      "options": [
+                        "Çapı en geniş olan borudur.",
+                        "Çapı en küçük olan borudur.",
+                        "Üst ucu tamamen kapalı olan borudur.",
+                        "İç yüzeyi suya çekim göstermeyen borudur."
+                      ],
+                      "answer": 1,
+                      "explanation": "Kılcallık olayında borunun çapı ne kadar küçükse su boru içinde o kadar fazla yükselir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q17",
+                      "text": "Su moleküllerinin odun borularının (ksilem) iç çeperlerine kuvvetle tutunması, yerçekimine karşı koyarak suyun yükselmesine yardımcı olur. İki farklı maddenin birbirine yapışacak kadar uyguladığı bu çekim kuvveti aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Adhezyon",
+                        "Kohezyon",
+                        "Turgor",
+                        "Ozmoz"
+                      ],
+                      "answer": 0,
+                      "explanation": "Farklı moleküller (su ve ksilem çeperi) arasındaki çekim kuvvetine adhezyon denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q18",
+                      "text": "Bitkilerde suyun kökten yapraklara kadar taşınmasında kök basıncı, kılcallık ve terleme-kohezyon gerilim teorisi rol oynar. Uzun boylu bir ağacın en üst dallarına suyun taşınmasında etkisi diğerlerine göre çok daha düşük düzeyde kalan mekanizma hangisidir?",
+                      "options": [
+                        "Terleme ile oluşan çekim kuvveti",
+                        "Su moleküllerinin kohezyon kuvveti",
+                        "Yaprak hücrelerinin ozmotik basıncı",
+                        "Kılcallık etkisi"
+                      ],
+                      "answer": 3,
+                      "explanation": "Kılcallık etkisi, terleme ve kök basıncı etkileri ile karşılaştırıldığında çok daha düşük düzeyde kalır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q19",
+                      "text": "Yapraklarda bulunan stomalardan suyun buhar hâlinde atılmasına terleme denir. Yapraklarda terleme ile su kaybı gerçekleştiğinde yaprak hücrelerinin ozmotik basıncı artar ve yapraklar bağlı olduğu ksilemden su çeker. Bu çekim sırasında su moleküllerinin kesintisiz bir sütun hâlinde birbirini çekmesini sağlayan kuvvet nedir?",
+                      "options": [
+                        "Aktif taşıma",
+                        "Kohezyon",
+                        "Basınç akış",
+                        "Gutasyon"
+                      ],
+                      "answer": 1,
+                      "explanation": "Aynı cins moleküllerin (su moleküllerinin) birbirine uyguladığı çekim kuvvetine kohezyon denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q20",
+                      "text": "Bir bitkide ksilem boruları içinde su moleküllerinin kopmadan yukarı doğru taşınabilmesi için hem su moleküllerinin birbirine tutunması hem de suyun odun borusu çeperine tutunması gerekir. Bu süreçte su-su ve su-çeper arasındaki kuvvetler sırasıyla aşağıdakilerden hangisinde doğru verilmiştir?",
+                      "options": [
+                        "Adhezyon – Kohezyon",
+                        "Ozmoz – Turgor",
+                        "Kohezyon – Adhezyon",
+                        "Difüzyon – Aktif taşıma"
+                      ],
+                      "answer": 2,
+                      "explanation": "Su moleküllerinin birbirini çekmesi kohezyon, ksilem çeperinin iç yüzeyine tutunması ise adhezyon kuvveti ile sağlanır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q21",
+                      "text": "Kurak ve sıcak bir bölgede yaşayan bir bitki ile nemli bir bölgede yaşayan başka bir bitkinin yaprakları mikroskop altında karşılaştırılıyor. Su kaybını azaltmak amacıyla kurak bölge bitkisinin stomalarının nemli bölge bitkisine göre nasıl bir adaptasyona sahip olması beklenir?",
+                      "options": [
+                        "Stoma sayısı azdır ve stomalar çoğunlukla yaprağın alt yüzeyinde epidermise gömülüdür.",
+                        "Stoma sayısı çok fazladır ve stomalar yaprağın üst yüzeyinden dışarı doğru uzanmıştır.",
+                        "Stomalar yalnızca gece değil günün her saatinde tam açık kalacak şekilde özelleşmiştir.",
+                        "Bekçi hücreleri kloroplast bulundurmadığı için fotosentez yapamaz."
+                      ],
+                      "answer": 0,
+                      "explanation": "Kurak ve sıcak ortam bitkilerinde su kaybını azaltmak için stoma sayısı azdır ve çoğunlukla yaprağın alt kısmında epidermise gömülüdür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q22",
+                      "text": "Stomalar, epidermisin özelleşmesiyle oluşan iki bekçi hücresi ve aralarındaki boşluktan meydana gelir. Stomanın açılıp kapanmasında bekçi hücrelerinin çeper yapısı önemli bir rol oynar. Bekçi hücrelerinin çeper kalınlığı ile ilgili doğru bilgi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Tüm çeperleri eşit kalınlıktadır.",
+                        "Birbirine bakan iç çeperleri ince, komşu epidermise bakan dış çeperleri kalındır.",
+                        "Birbirine bakan iç çeperleri kalın, komşu epidermise bakan dış çeperleri incedir.",
+                        "Hücre çeperleri bulunmadığından doğrudan turgorla esnerler."
+                      ],
+                      "answer": 2,
+                      "explanation": "Bekçi hücrelerinin birbirine bakan çeperleri kalın, komşu epidermis hücrelerine bakan çeperleri ise incedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q23",
+                      "text": "Gündüz ışık varlığında bekçi hücrelerinde fotosentez gerçekleşir ve komşu hücrelerden bekçi hücrelerine \\\\(K^+\\\\) iyonu girişi olur. Bu olayların ardından stomanın açılması sürecinde bekçi hücrelerinde sırasıyla hangi değişimler gözlenir?",
+                      "options": [
+                        "Ozmotik basınç düşer, komşu hücrelere su geçer, turgor basıncı azalır.",
+                        "Ozmotik basınç artar, komşu hücrelerden osmozla su gelir, turgor basıncı artar.",
+                        "Turgor basıncı düşer, karbondioksit artar, asitlik yükselir.",
+                        "Kloroplastlar parçalanır, su çıkışı hızlanır, açıklık daralır."
+                      ],
+                      "answer": 1,
+                      "explanation": "Fotosentez ürünleri ve \\\\(K^+\\\\) girişi ozmotik basıncı artırır; osmozla su alan bekçi hücrelerinde turgor basıncı yükselerek stoma açılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q24",
+                      "text": "Karanlıkta bekçi hücrelerinde fotosentez durur ve \\\\(K^+\\\\) iyonları bekçi hücrelerinden komşu hücrelere geçer. Bu durumun stoma üzerindeki doğrudan sonucu aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Bekçi hücrelerinin ozmotik basıncı yükselir.",
+                        "Bekçi hücrelerine komşu hücrelerden su girişi hızlanır.",
+                        "Mezofil boşluklarındaki karbondioksit tamamen tükenir.",
+                        "Bekçi hücrelerinin turgor basıncı düşer ve stoma kapanır."
+                      ],
+                      "answer": 3,
+                      "explanation": "Karanlıkta \\\\(K^+\\\\) çıkışı ozmotik basıncı ve ardından turgor basıncını düşürerek stomanın kapanmasına yol açar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q25",
+                      "text": "Gündüz saatlerinde mezofil dokudaki hava boşluklarında fotosentezin başlamasıyla karbondioksit konsantrasyonu azalır ve stomalar açılır. Gece ise solunum nedeniyle mezofildeki hava boşluklarında karbondioksit konsantrasyonu artar. Gece karbondioksit artışının stomaların kapanmasındaki etkisi hangi değişimle birlikte gerçekleşir?",
+                      "options": [
+                        "pH derecesinin düşmesi",
+                        "Bekçi hücrelere \\\\(K^+\\\\) iyonu girişinin artması",
+                        "Işık şiddetinin maksimuma ulaşması",
+                        "Hücre içi su miktarının aşırı artması"
+                      ],
+                      "answer": 0,
+                      "explanation": "Gece mezofildeki karbondioksit konsantrasyonunun artması ve pH derecesinin düşmesi sonucunda stoma kapanır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q26",
+                      "text": "Kuraklık nedeniyle bitkide su miktarı azaldığında bekçi hücrelerinde özel bir hormon üretilir; bu durum hücre içi asitliği artırarak stomanın kapanmasını ve su kaybının önlenmesini sağlar. Su azaldığında üretilen bu madde aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Sakkaroz",
+                        "Klorofil",
+                        "Amonyum",
+                        "Absisik asit"
+                      ],
+                      "answer": 3,
+                      "explanation": "Su azaldığında bekçi hücrelerinde üretilen absisik asit, asitliği artırarak stomanın kapanmasını sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q27",
+                      "text": "Bitkilerde su ve minerallerin taşındığı ksilem ile fotosentez ürünlerinin taşındığı floem karşılaştırıldığında belirgin yapısal ve işlevsel farklar görülür. Aşağıdakilerden hangisi floemde gerçekleşen madde taşınmasının özelliklerinden biridir?",
+                      "options": [
+                        "Taşıma yalnızca kökten yapraklara doğru tek yönlüdür.",
+                        "Taşıma hızı ksilemdeki su ve mineral taşınmasına göre çok daha yüksektir.",
+                        "Taşıma çift yönlüdür ve canlı hücrelerde enerji harcanarak gerçekleşir.",
+                        "Taşınan maddeler yalnızca inorganik tuzlar ve sudur."
+                      ],
+                      "answer": 2,
+                      "explanation": "Floemde organik besin taşınması çift yönlüdür, canlı hücrelerde enerji harcanır ve ksileme göre daha yavaştır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q28",
+                      "text": "Fotosentez sonucu üretilen organik besinlerin floemde taşınmasını açıklayan teoriye göre, besinin üretildiği hücreler \"kaynak\", taşınıp kullanıldığı veya depolandığı hücreler ise \"havuz\" olarak adlandırılır. Buna göre ilkbaharda yeni yapraklarını açan bir bitkide yaprak hücreleri ile kök hücreleri arasındaki ilişki düşünüldüğünde, yapraklarda üretilen şekerin köke taşındığı bir dönemde kaynak ve havuz hücreler hangileridir?",
+                      "options": [
+                        "Kaynak: Kök hücresi – Havuz: Ksilem hücresi",
+                        "Kaynak: Yaprak hücresi – Havuz: Kök hücresi",
+                        "Kaynak: Arkadaş hücresi – Havuz: Emici tüy",
+                        "Kaynak: Endodermis – Havuz: Stoma"
+                      ],
+                      "answer": 1,
+                      "explanation": "Basınç akış teorisine göre fotosentezle besin üreten yaprak hücresi kaynak, besinin depolandığı kök hücresi ise havuz hücredir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q29",
+                      "text": "Basınç akış teorisine göre kaynak hücrede üretilen besin maddeleri önce arkadaş hücrelerine, oradan da kalburlu borulara geçer. Besinlerin kalburlu borulara geçmesiyle hücre içi yoğunluk ve ozmotik basınç artar. Bu artışın hemen ardından gerçekleşen olay nedir?",
+                      "options": [
+                        "Kalburlu borulardaki besinler havada buharlaşır.",
+                        "Kök basıncı sıfırlanarak gutasyon başlar.",
+                        "Arkadaş hücreleri ölerek odun borusuna dönüşür.",
+                        "Ksilemdeki su, artan ozmotik basınç nedeniyle kalburlu borulara geçer."
+                      ],
+                      "answer": 3,
+                      "explanation": "Kalburlu borularda artan ozmotik basınç, komşu ksilemdeki suyun kalburlu borulara geçmesini sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q30",
+                      "text": "Kalburlu boru hücrelerine ksilemden su geçmesiyle birlikte boru içindeki turgor basıncı artar ve organik besinleri içeren sıvı bir hücreden diğerine doğru ilerler. Besinler depo edileceği yere ulaştığında izlediği yol aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Önce arkadaş hücrelerine, ardından havuz hücrelerine geçer.",
+                        "Doğrudan stomalardan atmosfere gaz olarak verilir.",
+                        "Emici tüylere geçerek toprağa geri salınır.",
+                        "Kaspari şeridinden geçerek epidermiste biriktirilir."
+                      ],
+                      "answer": 0,
+                      "explanation": "Basınç akış teorisinde taşınan besinler difüzyon veya aktif taşımayla önce arkadaş hücrelerine, sonra havuz hücrelerine geçer.",
+                      "year": null
+                    },
+                    {
+                      "id": "q31",
+                      "text": "Basınç akış teorisinin son aşamasında, organik besinlerin kalburlu borulardan arkadaş ve havuz hücrelerine geçmesiyle kalburlu borular içindeki ozmotik basınç düşer. Bu aşamada kalburlu boruların içindeki suyun akıbeti ne olur?",
+                      "options": [
+                        "Yaprak kenarlarından gutasyonla dışarı atılır.",
+                        "Azalan ozmotik basınca bağlı olarak ksileme geri döner.",
+                        "Köklerdeki nodüllerde azot bağlamak için harcanır.",
+                        "Bekçi hücrelerinin çeperini kalınlaştırmak için kullanılır."
+                      ],
+                      "answer": 1,
+                      "explanation": "Besinlerin havuz hücrelerine geçmesiyle ozmotik basıncı düşen kalburlu borulardaki su ksileme geri döner.",
+                      "year": null
+                    },
+                    {
+                      "id": "q32",
+                      "text": "Bitkilerde su kaybı iki temel şekilde gerçekleşir: Biri yapraklardaki stomalardan suyun gaz hâlinde atılması (terleme), diğeri ise metabolik bir süreçte suyun tüketilmesidir. Suyun tüketildiği bu ikinci süreç aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Aktif taşıma",
+                        "Kılcallık",
+                        "Fotosentez",
+                        "Gutasyon"
+                      ],
+                      "answer": 2,
+                      "explanation": "Bitkilerde su kaybı stomalardan terleme ile ve fotosentez sırasında suyun kullanılmasıyla gerçekleşir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q33",
+                      "text": "Sera yönteminde iklim koşulları uygun hâle getirilse bile bitkiler doğal ortamlarından farklı bir toprakta yetiştikleri için mineral ve diğer maddeleri zamanında alamayabilir; bunun sonucunda örneğin domateslerin dışı kıpkırmızı görünürken içi tam olgunlaşmayabilir. Bu sorunu aşmak için geliştirilen topraksız kültür ortamı (hidroponik) uygulamasının temel çalışma prensibi nedir?",
+                      "options": [
+                        "Bitkileri tamamen karanlık ortamlarda yalnızca yapay gübre tozuyla beslemek",
+                        "Bitki köklerini yalnızca havada bırakarak yağmur suyuyla temas ettirmek",
+                        "Bitkilerin köklerine Rhizobium bakterisi enjekte ederek suya olan ihtiyacı ortadan kaldırmak",
+                        "Bitki köklerini tüm besin elementlerini içeren bir sıvı çözelti içinde veya sadece tutunmayı sağlayan bir destek maddesinde tutmak"
+                      ],
+                      "answer": 3,
+                      "explanation": "Topraksız kültür ortamında (hidroponik) bitki kökleri besin çözeltisi içinde veya destekleyici katı maddelerde tutularak ideal mineral alımı sağlanır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q34",
+                      "text": "Topraksız tarım uygulamalarında bitki köklerinin sadece tutunmasını sağlamak amacıyla toprak yerine perlit, kaya yünü, torf, volkan tüfü, ağaç kabuğu, talaş, kum ve çakıl gibi maddeler kullanılabilir. Bu yöntemin klasik tarıma göre en önemli dezavantajı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Bitkilerde hastalık seviyesinin aşırı yükselmesi",
+                        "Maliyetin yüksek olması",
+                        "Aşırı sulama ve ilaçlama gerektirmesi",
+                        "Ürünlerin hijyenik ve lezzetli olmaması"
+                      ],
+                      "answer": 1,
+                      "explanation": "Topraksız tarım hijyenik, sağlıklı ve az hastalıklı ürün sağlasa da klasik yetiştiriciliğe göre maliyetinin yüksek olması bir dezavantajdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q35",
+                      "text": "Topraksız tarım (hidroponik) sistemleri domates, biber, patlıcan, fasulye, salatalık gibi bitkiler ile marul gibi yumru kök içermeyen yeşilliklerin yetiştirilmesinde yaygın olarak kullanılır. Bu sistemin çevre ve ürün sağlığı açısından sağladığı olumlu sonuçlardan biri aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Aşırı sulama, gübreleme ve ilaçlamaya gerek duyulmaması ve hastalık seviyesinin en aza indirilmesi",
+                        "Bitkilerin fotosentez yapmadan doğrudan çözeltiden şeker emmesi",
+                        "Yalnızca gece saatlerinde terleme yaparak su tasarrufu sağlanması",
+                        "Bitkilerin ksilem ve floem dokularına olan ihtiyacının ortadan kalkması"
+                      ],
+                      "answer": 0,
+                      "explanation": "Topraksız tarım, aşırı sulama, gübreleme ve ilaçlama gereksinimini azaltarak bitkilerde hastalık seviyesini minimum düzeye indirir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q36",
+                      "text": "Bir öğrenci, su ve minerallerin kökten yapraklara taşınması ile fotosentez ürünlerinin floemde taşınmasını karşılaştıran bir tablo hazırlamaktadır. Aşağıdaki ifadelerden hangisi öğrencinin tablosunda ksilem için doğru, floem için yanlış olarak işaretlenmelidir?",
+                      "options": [
+                        "Canlı hücrelerden oluşur.",
+                        "Madde taşınması sırasında ATP harcanır.",
+                        "Taşıma yalnızca tek yönlü (yukarı doğru) gerçekleşir.",
+                        "Organik besin maddelerinin taşınmasını sağlar."
+                      ],
+                      "answer": 2,
+                      "explanation": "Su ve mineraller ksilemde kökten yapraklara tek yönlü taşınırken, floemde besin taşınması çift yönlüdür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q37",
+                      "text": "Bir bitkinin kök bölgesindeki korteks hücrelerinin sitoplazmasından geçerek ksileme doğru ilerleyen su molekülleri incelenmektedir. Bu yolun seçici geçirgen hücre zarları nedeniyle hücreler arası boşluklara göre daha yavaş olduğu bilinmektedir. Hücreler arası yolda ilerleyen su ise endodermise geldiğinde geçemez ve hücre içine girer. Endodermisten itibaren suyun ksileme ulaşana kadar izlediği yol hakkında ne söylenebilir?",
+                      "options": [
+                        "Su, ksileme kadar tamamen hücreler arası boşluktan devam eder.",
+                        "Su, Kaspari şeridini geçemediği için kökten dışarı atılır.",
+                        "Su, ksilem yerine doğrudan floeme aktarılır.",
+                        "Su, Kaspari şeridi nedeniyle hücre içine girer ve hücreden hücreye aktarılarak ksileme ulaşır."
+                      ],
+                      "answer": 3,
+                      "explanation": "Kaspari şeridi su geçirmez olduğu için hücreler arası yoldan gelen su, endodermiste hücre içine girip hücreden hücreye aktarılarak ksileme ulaşır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q38",
+                      "text": "Doğada bazı mantar türleri bitki kökleriyle mikoriza birlikteliği kurarken, bazı bakteri türleri baklagil köklerinde nodül oluşturur. Bu iki simbiyotik birlikteliğin ortak özelliği aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Her ikisinde de bitki, birlikte yaşadığı organizmaya besin sağlarken karşılığında ihtiyaç duyduğu maddeyi alır.",
+                        "Her ikisi de yalnızca yapraklardaki stoma hücrelerinin içinde gerçekleşir.",
+                        "Her ikisinde de amaç yalnızca atmosferdeki karbondioksiti köklerde depolamaktır.",
+                        "Her ikisi de bitkinin su kaybetmesini artırmak için terlemeyi hızlandırır."
+                      ],
+                      "answer": 0,
+                      "explanation": "Hem mikoriza hem de nodül oluşumunda bitki karşı tarafa besin sağlarken, kendisi su/iyon (mikoriza) veya amonyum (nodül) kazanır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q39",
+                      "text": "Bir serada yetiştirilen bitkilerin yapraklarında yapılan incelemede stomaların çok sayıda olduğu ve yaprağın üst yüzeyinde epidermisten dışarı doğru uzanmış şekilde konumlandığı görülmüştür. Bu bitkinin doğal yaşam alanı ve adaptasyonu hakkında aşağıdakilerden hangisi söylenebilir?",
+                      "options": [
+                        "Çok kurak ve çöl benzeri bir ortam bitkisi olup su kaybını sıfıra indirmeye çalışmaktadır.",
+                        "Suyu depolamak için yapraklarını tamamen dikene dönüştürmüştür.",
+                        "Nemli bölgelerde yaşayan bir bitki özelliği göstermektedir.",
+                        "Bekçi hücreleri işlevini yitirdiği için stomaları sürekli kapalıdır."
+                      ],
+                      "answer": 2,
+                      "explanation": "Nemli bölgelerde yaşayan bitkilerde stoma, yaprağın üst yüzeyinde fazla sayıda ve epidermisten dışarı doğru uzanmış şekildedir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q40",
+                      "text": "Gün ortasında aniden şiddetli bir rüzgar ve kuraklık yaşayan bir bitkide, yaprak hücrelerindeki su miktarı hızla azalmaya başlamıştır. Bitkinin hayatta kalmak için su kaybını durdurması gerekmektedir. Bu durumda bitkinin stoma bekçi hücrelerinde gerçekleşecek ilk fizyolojik tepkilerden biri aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Komşu hücrelerden bekçi hücrelerine yoğun \\\\(K^+\\\\) girişi olması",
+                        "Bekçi hücrelerde absisik asit üretilerek asitliğin artması ve stomanın kapanması",
+                        "Bekçi hücrelerinin turgor basıncının artarak açıklığı genişletmesi",
+                        "Hidatotlardan gutasyon yoluyla tuzlu su salgılanması"
+                      ],
+                      "answer": 1,
+                      "explanation": "Su azaldığında bekçi hücrelerinde absisik asit üretilir; asitliğin artmasıyla turgor düşer ve stoma kapanır.",
+                      "year": null
+                    }
+                  ]
                 },
                 {
                   "id": "tdyizyw",
                   "title": "Bitkilerde Eşeyli Üreme",
-                  "objective": "",
+                  "objective": "Doğada çevremizi saran çiçeklerin, meyvelerin ve yeni gelişen bitkilerin ortaya çıkışı, bitkilerin neslinin devamlılığını ve genetik çeşitliliğini sağlayan eşeyli üreme sürecinin bir sonucudur . Açık tohumlu bitkilerde kozalaklarla, kapalı tohumlu bitkilerde ise çiçeklerle gerçekleşen bitkilerde eşeyli üreme, oluşan tohumların uygun koşullarda gelişmesiyle yeni bitkilerin meydana gelmesini ifade eder . Bu ders boyunca üreme organı olan çiçeğin yapısından başlayarak tozlaşma, döllenme, tohum ve meyve oluşumu gibi temel süreçleri, ardından tohumun uyku hâli olan dormansi ile çimlenme aşamalarını adım adım keşfedeceksiniz . Konuyu tamamladığınızda çiçeğin kısımlarını, çiçekli bitkilerde döllenme ile tohum ve meyve oluşumunu, çimlenme sürecini ve dormansi ile çimlenme arasındaki ilişkiyi öğrenmiş olacaksınız.",
                   "summary": {
-                    "type": "text",
-                    "body": ""
+                    "type": "html",
+                    "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwedC1wQzT7Gm72mFLPU-gJnruivhumUafWf30vyQi4qtw2vdfrLtLye283h2-SFOC_ShXyHmok5ZhSC56_LBKXMRckGLtTnhM3KEDq3M_jouNkTvdCMC-LpVoHA1UhxRpZ6iUXG-CwQpIAJV7cRIrMegDnkVtBuGdFXIbM7eEQhp-pg/s1600/1_3.webp\">"
                   },
                   "video": null,
-                  "questions": []
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "text": "Bitkilerde eşeysiz üreme ile aynı kalıtsal yapıya sahip çok sayıda birey üretilirken eşeyli üreme genetik çeşitlilik sağlar. Buna göre açık ve kapalı tohumlu bitkilerin eşeyli üreme organları aşağıdakilerden hangisinde doğru eşleştirilmiştir?",
+                      "options": [
+                        "Açık tohumlu: Çiçek – Kapalı tohumlu: Kozalak",
+                        "Açık tohumlu: Kozalak – Kapalı tohumlu: Çiçek",
+                        "Açık tohumlu: Tohum – Kapalı tohumlu: Meyve",
+                        "Açık tohumlu: Spor – Kapalı tohumlu: Yaprak"
+                      ],
+                      "answer": 1,
+                      "explanation": "Üreme Organları: Açık tohumlu bitkilerin üreme organı kozalak, kapalı tohumlu bitkilerin üreme organı ise çiçektir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q2",
+                      "text": "Çiçekli bir bitkide henüz tomurcuk hâlindeyken çiçeği dış etkenlere karşı sararak koruyan yeşil renkli yapı ile renkli görüntüsüyle böcekleri çekerek tozlaşmaya yardımcı olan yapı sırasıyla hangileridir?",
+                      "options": [
+                        "Taç yaprak – Çiçek sapı",
+                        "Başçık – Sapçık",
+                        "Tepecik – Çanak yaprak",
+                        "Çanak yaprak – Taç yaprak"
+                      ],
+                      "answer": 3,
+                      "explanation": "Çanak ve Taç Yapraklar: Çanak yapraklar tomurcuğu korurken, taç yapraklar renk ve görünümleriyle böcekleri çekerek tozlaşmaya yardımcı olur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q3",
+                      "text": "Çiçekli bitkilerde erkek üreme organı iki temel kısımdan oluşur. Polenlerin üretildiği ve depolandığı kısım ile bu kısmın hareketliliğini sağlayan yapı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Başçık – Sapçık",
+                        "Sapçık – Tepecik",
+                        "Başçık – Dişicik borusu",
+                        "Yumurtalık – Sapçık"
+                      ],
+                      "answer": 0,
+                      "explanation": "Erkek Organ Kısımları: Erkek organda polenlerin üretilip depolandığı kısım başçık, başçığın hareketliliğini sağlayan kısım ise sapçıktır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q4",
+                      "text": "Bir öğrenci mikroskop altında bir çiçeğin dişi organını incelemektedir. Polenlerin tutunup çimlendiği nemli ve yapışkan uç kısmı ile polen tüpünün yumurtalığa geçişini sağlayan ara kanalı gözlemlemiştir. Öğrencinin incelediği bu iki yapı sırasıyla hangileridir?",
+                      "options": [
+                        "Yumurtalık – Tohum taslağı",
+                        "Başçık – Dişicik borusu",
+                        "Tepecik – Dişicik borusu",
+                        "Tepecik – Yumurtalık"
+                      ],
+                      "answer": 2,
+                      "explanation": "Dişi Organ Yapısı: Polenlerin tutunduğu nemli ve yapışkan yapı tepecik (stigma), polen tüpünün yumurtalığa geçişini sağlayan yapı ise dişicik borusudur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q5",
+                      "text": "Şeftali ve erik gibi bitkilerin çiçeklerinde çanak yaprak, taç yaprak, erkek organ ve dişi organın tamamı bir arada bulunur. Bu yapıların tamamını taşıyan çiçeklere ne ad verilir?",
+                      "options": [
+                        "Eksik çiçek",
+                        "Tam çiçek",
+                        "Tek evcikli çiçek",
+                        "İki evcikli çiçek"
+                      ],
+                      "answer": 1,
+                      "explanation": "Tam Çiçek (Hermafrodit): Çanak yaprak, taç yaprak, erkek ve dişi organın hepsine sahip çiçeklere tam çiçek denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q6",
+                      "text": "Bir botanik bahçesinde mısır ve kavak bitkileri incelenmektedir. Mısır bitkisinin aynı birey üzerinde hem erkek hem de dişi çiçekleri taşıdığı; kavak bitkisinin ise bir bireyinde sadece erkek, başka bir bireyinde sadece dişi çiçek bulunduğu gözlemleniyor. Buna göre mısır ve kavak bitkileri sırasıyla hangi gruba girer?",
+                      "options": [
+                        "Monoik (tek evcikli) – Dioik (iki evcikli)",
+                        "Dioik (iki evcikli) – Monoik (tek evcikli)",
+                        "Tam çiçekli – Monoik (tek evcikli)",
+                        "Eksik çiçekli – Tam çiçekli"
+                      ],
+                      "answer": 0,
+                      "explanation": "Monoik ve Dioik Bitkiler: Erkek ve dişi çiçekleri aynı bitki üzerinde bulunduranlar monoik (tek evcikli), farklı bireylerde bulunduranlar dioik (iki evcikli) bitkilerdir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q7",
+                      "text": "İncir, iki evcikli (dioik) bir bitkidir ve erkek incire ilek adı verilir. İncir üreticileri yılın belirli dönemlerinde olgunlaşmış ilekleri dişi incir ağaçlarının bulunduğu bahçelere bırakır. Bu uygulamanın temel biyolojik amacı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Dişi incirlerde meyvelerin su kaybetmesini önlemek",
+                        "Erkek incirlerin toprak üstünde çimlenmesini hızlandırmak",
+                        "Dişi incirlerin kendi kendine tozlaşmasını engellemek",
+                        "İleklerin içindeki sinekler aracılığıyla dişi incirlere polen taşınmasını sağlamak"
+                      ],
+                      "answer": 3,
+                      "explanation": "İlek Sineği ve Tozlaşma: Dioik olan incirde, ileklerin içinde yaşayan ilek sinekleri erkek incirdeki polenleri dişi incirdeki yumurtaya taşıyarak döllenmeyi sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q8",
+                      "text": "Çiçekli bitkilerde dişi üreme hücresinin oluşumu sırasında, tohum taslağındaki diploit megaspor ana hücresi mayoz bölünme geçirerek dört haploit megaspor oluşturur. Oluşan hücrelerden üçü ölürken canlı kalan megaspor arka arkaya üç kez mitoz bölünme geçirir. Bu sürecin sonunda embriyo kesesinde toplam kaç adet haploit çekirdek oluşur?",
+                      "options": [
+                        "2",
+                        "4",
+                        "8",
+                        "16"
+                      ],
+                      "answer": 2,
+                      "explanation": "Embriyo Kesesi Oluşumu: Canlı kalan tek haploit megasporun arka arkaya üç kez mitoz bölünme geçirmesiyle (\\\\(2^3\\\\)) sekiz adet haploit çekirdek meydana gelir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q9",
+                      "text": "Tohum taslağında oluşan embriyo kesesi sekiz haploit çekirdek içerir. Bunlardan üçü antipot çekirdekleri, biri yumurta hücresini, ikisi sinerjit çekirdekleri oluşturur. Ortada kalan iki çekirdeğin bir araya gelmesiyle oluşan yapı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Polar çekirdekler",
+                        "Generatif çekirdek",
+                        "Vejetatif çekirdek",
+                        "Mikrospor"
+                      ],
+                      "answer": 0,
+                      "explanation": "Polar Çekirdekler: Embriyo kesesinde ortada yer alan kalan iki haploit çekirdek polar çekirdekleri (\\\\(n+n\\\\) kromozomlu) meydana getirir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q10",
+                      "text": "Erkek üreme organının başçık kısmındaki polen keselerinde çok sayıda diploit (\\\\(2n\\\\)) mikrospor ana hücresi bulunur. Bu hücrelerin mayoz bölünmeyle oluşturduğu haploit mikrosporlar, ardından sitoplazma bölünmesi olmaksızın bir mitoz geçirir. Oluşan iki çekirdekli yapıda polen tüpünü oluşturan ve sperm çekirdeklerini oluşturan çekirdekler sırasıyla hangileridir?",
+                      "options": [
+                        "Generatif çekirdek – Antipot çekirdek",
+                        "Polar çekirdek – Vejetatif çekirdek",
+                        "Sinerjit çekirdek – Generatif çekirdek",
+                        "Vejetatif çekirdek – Generatif çekirdek"
+                      ],
+                      "answer": 3,
+                      "explanation": "Polen Çekirdekleri: Polendeki vejetatif çekirdek (tüp hücresi) polen tüpünü oluştururken, generatif (üretken) çekirdek sperm çekirdeklerini oluşturur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q11",
+                      "text": "Erkek organ başçığının açılmasıyla olgunlaşan polenlerin böcekler, kuşlar, rüzgâr veya su gibi etkenlerle dişi organın tepeciğine taşınması olayına ne ad verilir?",
+                      "options": [
+                        "Döllenme",
+                        "Çimlenme",
+                        "Tozlaşma",
+                        "Dormansi"
+                      ],
+                      "answer": 2,
+                      "explanation": "Tozlaşma: Olgunlaşan polenlerin çeşitli dış etkenlerle dişi organın tepeciğine taşınmasına tozlaşma denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q12",
+                      "text": "Hem polen hem de yumurta üreten bazı bitkilerde kendi kendine tozlaşma görülebilir; ancak birçok bitkide bunu engelleyen adaptasyonlar gelişmiştir. Bitkilerde çapraz tozlaşmanın kendi kendine tozlaşmaya göre tercih edilmesinin temel nedeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Tohum kabuğunun daha ince olmasını sağlaması",
+                        "Kalıtsal çeşitliliği artırarak değişen ortama uyum yeteneği yüksek bireyler oluşturması",
+                        "Mayoz bölünme gereksinimini ortadan kaldırarak enerji tasarrufu sağlaması",
+                        "Polen tüpünün dişicik borusundan geçmeden doğrudan yumurtalığa ulaşması"
+                      ],
+                      "answer": 1,
+                      "explanation": "Çapraz Tozlaşmanın Avantajı: Çapraz tozlaşma, kendi kendine tozlaşmaya kıyasla daha fazla kalıtsal çeşitlilik ve değişen ortama daha yüksek uyum yeteneği sağlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q13",
+                      "text": "Tozlaşma sonrası dişi organın tepeciğine tutunan polendeki vejetatif çekirdek polen tüpünü oluşturur. Bu sırada polen tüpünde ilerleyen generatif çekirdek hangi bölünmeyi geçirerek iki adet sperm çekirdeğini meydana getirir?",
+                      "options": [
+                        "Mayoz I",
+                        "Mayoz II",
+                        "Amitoz",
+                        "Mitoz"
+                      ],
+                      "answer": 3,
+                      "explanation": "Sperm Çekirdeklerinin Oluşumu: Generatif çekirdek, polen tüpünde ilerlerken bir mitoz bölünme geçirerek haploit kromozomlu iki sperm çekirdeğini oluşturur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q14",
+                      "text": "Polen tüpü içinde taşınan sperm çekirdekleri, tohum taslağının hangi açıklığına ulaştığında polen tüpünün ucu erir ve çekirdekler yumurtalığa (ovaryum) giriş yapar?",
+                      "options": [
+                        "Mikropil",
+                        "Stigma",
+                        "Çanak yaprak",
+                        "Çenek"
+                      ],
+                      "answer": 0,
+                      "explanation": "Mikropil: Sperm çekirdekleri tohum taslağının mikropil adı verilen açıklığına ulaştığında tüpün ucu erir ve çekirdekler yumurtalığa girer.",
+                      "year": null
+                    },
+                    {
+                      "id": "q15",
+                      "text": "Çiçekli bitkilerde görülen çift döllenme olayında, embriyo kesesine ulaşan iki sperm çekirdeğinden biri yumurtayı, diğeri ise merkezdeki iki polar çekirdeği döller. Bu iki birleşme sonucunda sırasıyla hangi yapılar oluşur?",
+                      "options": [
+                        "Endosperm – Zigot",
+                        "Zigot – Triploit çekirdek (Endosperm)",
+                        "Megaspor – Embriyo",
+                        "Polar çekirdek – Tohum kabuğu"
+                      ],
+                      "answer": 1,
+                      "explanation": "Çift Döllenme: Birinci sperm yumurtayı dölleyerek diploit zigotu, ikinci sperm ise polar çekirdeklerle birleşerek endosperm dokusunu oluşturacak triploit çekirdeği meydana getirir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q16",
+                      "text": "Kapalı tohumlu bir bitkinin vücut hücresi diploit (\\\\(2n\\\\)) kromozomludur. Bu bitkide gerçekleşen çift döllenme sonrasında oluşan zigot ile triploit çekirdekten gelişen endosperm dokusunun kromozom takımları aşağıdakilerden hangisinde doğru verilmiştir?",
+                      "options": [
+                        "Zigot: \\\\(n\\\\) – Endosperm: \\\\(2n\\\\)",
+                        "Zigot: \\\\(2n\\\\) – Endosperm: \\\\(2n\\\\)",
+                        "Zigot: \\\\(2n\\\\) – Endosperm: \\\\(3n\\\\)",
+                        "Zigot: \\\\(3n\\\\) – Endosperm: \\\\(2n\\\\)"
+                      ],
+                      "answer": 2,
+                      "explanation": "Kromozom Sayıları: Sperm (\\\\(n\\\\)) + yumurta (\\\\(n\\\\)) birleşmesiyle \\\\(2n\\\\) zigot; sperm (\\\\(n\\\\)) + polar çekirdekler (\\\\(n+n\\\\)) birleşmesiyle \\\\(3n\\\\) endosperm oluşur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q17",
+                      "text": "Döllenme sonrasında tohum taslağının gelişmesiyle oluşan tohum, içten dışa doğru üç ana kısımdan meydana gelir. Tohumu çimlenmeden önce mekanik etkilerden ve elverişsiz çevre şartlarından koruyan en dıştaki yapı hangisidir?",
+                      "options": [
+                        "Tohum kabuğu",
+                        "Endosperm",
+                        "Embriyonik gövde",
+                        "Çenek"
+                      ],
+                      "answer": 0,
+                      "explanation": "Tohum Kabuğu: Tohum taslağındaki bazı hücrelerin değişmesiyle oluşan tohum kabuğu, tohumu mekanik etkilerden ve uygun olmayan çevre şartlarından korur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q18",
+                      "text": "Normalde tohumdaki endosperm dokusu protein, karbonhidrat ve yağ depolayarak embriyoya besin sağlar. Ancak fasulye gibi bazı çift çenekli bitkilerin olgun tohumlarında endosperm bulunmaz. Bu durumdaki bir tohumda embriyonun çimlenme için ihtiyaç duyduğu besin nereden karşılanır?",
+                      "options": [
+                        "Doğrudan tohum kabuğundan",
+                        "Topraktaki mineral tuzlardan",
+                        "Çiçeğin taç yapraklarından",
+                        "Çeneklerden"
+                      ],
+                      "answer": 3,
+                      "explanation": "Çeneklerin Besin Desteği: Endosperm içermeyen bazı çift çenekli bitki tohumlarında gerekli besinler çenekler tarafından sağlanır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q19",
+                      "text": "Diploit zigotun mitoz bölünmeler geçirmesiyle oluşan embriyoda; embriyonik kök, embriyonik gövde ve çenek bulunur. Çimlenme sürecinde bu yapılardan bitkinin kök sistemini ve sürgün sistemini oluşturanlar sırasıyla hangileridir?",
+                      "options": [
+                        "Çenek – Embriyonik kök",
+                        "Embriyonik gövde – Embriyonik kök",
+                        "Embriyonik kök – Embriyonik gövde",
+                        "Endosperm – Embriyonik gövde"
+                      ],
+                      "answer": 2,
+                      "explanation": "Embriyonun Kısımları: Embriyonik kök bitkinin kök sistemini, embriyonik gövde ise bitkinin sürgün sistemini oluşturur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q20",
+                      "text": "Tohumlu bitkiler, tohum taslağında bulundurdukları çenek sayısına göre sınıflandırılır. Buna göre mısır ve fasulye bitkileri çenek sayıları bakımından aşağıdakilerden hangisinde doğru eşleştirilmiştir?",
+                      "options": [
+                        "Mısır: Çift çenekli – Fasulye: Tek çenekli",
+                        "Mısır: Tek çenekli – Fasulye: Çift çenekli",
+                        "Mısır: Tek çenekli – Fasulye: Tek çenekli",
+                        "Mısır: Çift çenekli – Fasulye: Çift çenekli"
+                      ],
+                      "answer": 1,
+                      "explanation": "Tek ve Çift Çenekli Bitkiler: Tohum taslağında bir çenek bulunduran mısır tek çenekli, iki çenek bulunduran fasulye ise çift çenekli bitkidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q21",
+                      "text": "Çiçekli bitkilerde döllenme tamamlandıktan sonra çiçeğin bazı kısımları dönüşüme uğrar. Bu süreçte tohum taslağı ve yumurtalık gelişerek sırasıyla hangi yapıları oluşturur?",
+                      "options": [
+                        "Meyve – Tohum",
+                        "Çenek – Tohum kabuğu",
+                        "Endosperm – Embriyo",
+                        "Tohum – Meyve"
+                      ],
+                      "answer": 3,
+                      "explanation": "Tohum ve Meyve Oluşumu: Döllenmeden sonra tohum taslağı gelişerek tohumu, yumurtalık ise gelişerek meyveyi oluşturur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q22",
+                      "text": "Kayısı, şeftali ve erik gibi meyveler tek bir yumurtalıktan gelişirken; çilek, böğürtlen ve dut gibi meyveler çok sayıda yumurtalığın bir araya gelmesiyle oluşur. Bu meyveler sırasıyla hangi meyve grubuna örnek verilebilir?",
+                      "options": [
+                        "Yalancı meyve – Basit meyve",
+                        "Basit meyve – Bileşik meyve",
+                        "Bileşik meyve – Gerçek meyve",
+                        "Gerçek meyve – Yalancı meyve"
+                      ],
+                      "answer": 1,
+                      "explanation": "Basit ve Bileşik Meyve: Tek yumurtalıktan oluşan meyvelere basit meyve, çok sayıda yumurtalığın bir araya gelmesiyle oluşanlara bileşik meyve denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q23",
+                      "text": "Bir manavda satılan meyvelerin oluşum şekilleri incelendiğinde; kiraz ve domatesin yalnızca yumurtalığın gelişmesiyle, elma ve ayvanın ise yumurtalıkla birlikte çiçek tablası, taç yaprak ve çanak yaprağın da meyve yapısına katılmasıyla oluştuğu görülür. Bu meyve türleri sırasıyla nasıl adlandırılır?",
+                      "options": [
+                        "Gerçek meyve – Yalancı meyve",
+                        "Bileşik meyve – Basit meyve",
+                        "Yalancı meyve – Gerçek meyve",
+                        "Basit meyve – Gerçek meyve"
+                      ],
+                      "answer": 0,
+                      "explanation": "Gerçek ve Yalancı Meyve: Yalnızca yumurtalıktan oluşan meyveler gerçek meyve, ovaryuma ek çiçek kısımlarının da katıldığı meyveler yalancı meyve olarak adlandırılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q24",
+                      "text": "Meyveler uyku hâlindeki tohumları korur ve ana bitkiden uzağa yayılmalarına yardım ederek neslin devamlılığına avantaj sağlar. Karahindiba ve akçaağaç bitkilerinin tohumlarında bulunan kanat veya paraşüt benzeri yapılar, bu tohumların öncelikle hangi etkenle yayılmasına uyum sağlamıştır?",
+                      "options": [
+                        "Su",
+                        "Hayvanlar",
+                        "Rüzgâr",
+                        "Yer çekimi"
+                      ],
+                      "answer": 2,
+                      "explanation": "Rüzgârla Yayılma: Karahindiba ve akçaağaç tohumlarındaki kanat ve paraşüt benzeri yapılar, tohumların rüzgâr etkisiyle çevreye yayılmasını kolaylaştırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q25",
+                      "text": "Doğada bitkiler tohumlarını yaymak için farklı adaptasyonlar geliştirmiştir. Bazı meyveler çengelli, dikenli veya yapışkan yüzeylere sahipken; hindistan cevizi gibi bazı meyveler ise su üzerinde sürüklenebilir özelliktedir. Bu iki örnekte sırasıyla hangi yayılma etkenleri görülmektedir?",
+                      "options": [
+                        "Rüzgâr – Hayvanlar",
+                        "Su – Rüzgâr",
+                        "Rüzgâr – Su",
+                        "Hayvanlar – Su"
+                      ],
+                      "answer": 3,
+                      "explanation": "Yayılma Adaptasyonları: Çengelli, dikenli veya yapışkan meyveler hayvanların kürk ve tüylerine tutunarak taşınır; hindistan cevizi gibi meyveler ise suyla yayılır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q26",
+                      "text": "Bir öğrenci, taze toplanmış fakat henüz yeterince olgunlaşmamış bir tohumu su, oksijen ve uygun sıcaklık sağlanan bir ortama koymasına rağmen çimlenmenin gerçekleşmediğini gözlemliyor. Bu sonucun temel nedeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Tohumun yeterince olgunlaşmamış olması",
+                        "Ortamda karbondioksit bulunmaması",
+                        "Işık şiddetinin düşük olması",
+                        "Tohumun fotosentez yapamaması"
+                      ],
+                      "answer": 0,
+                      "explanation": "Çimlenme Koşulları: Su, uygun sıcaklık ve oksijen sağlansa bile yeterince olgunlaşmamış tohumlarda çimlenme gerçekleşmez.",
+                      "year": null
+                    },
+                    {
+                      "id": "q27",
+                      "text": "Uygun ortam şartları oluştuğunda su alan tohumun kabuğu çatlar, embriyoda enerji üretimi artar ve mitoz bölünmeler başlar. Bu aşamada henüz yaprakları gelişmediği için fotosentez yapamayan embriyo, büyümesi için gerekli besini nereden sağlar?",
+                      "options": [
+                        "Topraktaki organik atıklardan",
+                        "Endospermden (besi doku)",
+                        "Kök tüylerinin emdiği sudan",
+                        "Havadaki karbondioksitten"
+                      ],
+                      "answer": 1,
+                      "explanation": "Embriyonun Beslenmesi: Çimlenme sırasında henüz fotosentez yapamayan embriyo, besin ihtiyacını endospermden (besi doku) karşılar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q28",
+                      "text": "Fasulye, bezelye ve mısır tohumlarının çimlenme süreçleri incelendiğinde; fasulyede embriyonik gövde yukarı doğru büyürken çeneklerin toprak üstünde kaldığı, bezelye ve mısırda ise çeneklerin toprak altında kaldığı görülür. Bu durumla ilgili aşağıdaki çıkarımlardan hangisi doğrudur?",
+                      "options": [
+                        "Tüm çift çenekli bitkilerde çenekler toprak üstüne çıkar.",
+                        "Tek çenekli bitkilerin tamamında çenekler toprak üstünde kalır.",
+                        "Çift çenekli bitkilerin bazılarında çenekler toprak üstünde, bazılarında ise toprak altında kalabilir.",
+                        "Çeneklerin toprak üstünde veya altında kalması yalnızca ortam sıcaklığına bağlıdır."
+                      ],
+                      "answer": 2,
+                      "explanation": "Çeneklerin Konumu: Fasulye gibi çift çeneklilerin bazılarında çenekler toprak üstünde kalırken, bezelye gibi çift çeneklilerde ve mısır gibi tek çeneklilerin çoğunda toprak altında kalır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q29",
+                      "text": "Çimlenmenin başlaması için tohumun mutlaka su alması gerekir; ancak ortamda suyun gereğinden fazla bulunması tohumun çürümesine yol açabilir. Fazla suyun çimlenmeyi engelleyip çürümeye neden olmasının temel sebebi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Enzimlerin yüksek su oranında tamamen parçalanması",
+                        "Tohumun oksijen almasını engellemesi",
+                        "Tohum kabuğunun çatlamasını hızlandırması",
+                        "Embriyonun fotosentez yapmasını durdurması"
+                      ],
+                      "answer": 1,
+                      "explanation": "Su ve Oksijen İlişkisi: Su enzimlerin çalışması için gereklidir; ancak ortamdaki aşırı su tohumun oksijen almasını engelleyerek çürümesine neden olur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q30",
+                      "text": "Çoğu bitkinin çimlenmesi için en uygun sıcaklık değeri 25–30 °C civarındadır. Diğer tüm koşullar uygun olsa bile sıcaklığın aşırı düşük veya aşırı yüksek olmasının çimlenmeyi durdurmasının temel nedeni nedir?",
+                      "options": [
+                        "Tohum kabuğunun sertleşerek suyu geçirmemesi",
+                        "Polar çekirdeklerin bölünememesi",
+                        "Tohumdaki besinlerin buharlaşması",
+                        "Sıcaklığın enzimlerin çalışma hızını doğrudan etkilemesi"
+                      ],
+                      "answer": 3,
+                      "explanation": "Sıcaklığın Etkisi: Sıcaklık çimlenmede görev alan enzimlerin çalışma hızını etkilediğinden, çok düşük veya çok yüksek sıcaklıklar çimlenmeyi durdurur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q31",
+                      "text": "Tohum kabuğu çatlayıp çimlenme başladığında embriyoda metabolizma hızı artar. Bu dönemde hücre bölünmeleri ve büyüme için yüksek enerji üretimi gerektiğinden tohumun en çok ihtiyaç duyduğu gaz aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Oksijen",
+                        "Azot",
+                        "Karbondioksit",
+                        "Hidrojen"
+                      ],
+                      "answer": 0,
+                      "explanation": "Oksijen İhtiyacı: Çimlenme başladığında embriyoda metabolizma hızı arttığı için çok miktarda oksijene ihtiyaç duyulur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q32",
+                      "text": "Bir öğrenci pamuk bulunan üç şeffaf plastik kaba fasulye tohumları eker ve pamukları uygun şekilde ıslatır. Birinci kabı oda sıcaklığında (25 °C) açıkta, ikinci kabı buzdolabında, üçüncü kabı ise oda sıcaklığında ancak hava almayacak şekilde üzerini tamamen kapatarak bekletir. Öğrenci bu deneyle hangi faktörlerin çimlenmeye etkisini araştırmaktadır?",
+                      "options": [
+                        "Işık ve mineral",
+                        "Su ve toprak türü",
+                        "Sıcaklık ve oksijen",
+                        "Hormon ve rüzgâr"
+                      ],
+                      "answer": 2,
+                      "explanation": "Çimlenme Deneyi: Kabı buzdolabına koymak sıcaklığın, üzerini tamamen kapatmak ise ortamdaki oksijenin çimlenmeye etkisini gözlemlemeyi amaçlar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q33",
+                      "text": "Nemli pamuk içinde fasulye tohumlarının çimlenmesini gözlemleyen bir öğrenci, deney süresince pamuğun kurumasına izin vermemeli ancak kaba aşırı su da koymamalıdır. Bu deneyde sağlıklı çimlenme sırasında tohumdan ilk olarak hangi yapının çıktığı ve aşırı sulamada ne oluşabileceği gözlemlenir?",
+                      "options": [
+                        "İlk yapraklar – Hızlı büyüme",
+                        "Embriyonik gövde – Kuruma",
+                        "Çenekler – Donma",
+                        "Kökler – Küflenme veya çürüme"
+                      ],
+                      "answer": 3,
+                      "explanation": "Çimlenme Gözlemi: Fasulyeden ilk olarak kökler çıkmaya başlar; kaba gereğinden fazla su konulması ise küflenme veya çürümeye yol açar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q34",
+                      "text": "Tohumun içindeki embriyonun tohum kabuğundan dışarı çıkarak yeni bir bitki oluşturmak üzere büyümesi süreci olan çimlenmenin gerçekleşebilmesi için gerekli üç temel çevresel faktör aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Işık, karbondioksit, toprak",
+                        "Su, uygun sıcaklık, oksijen",
+                        "Gübre, ışık, rüzgâr",
+                        "Oksijen, karbondioksit, ışık"
+                      ],
+                      "answer": 1,
+                      "explanation": "Çevresel Faktörler: Çimlenmenin gerçekleşebilmesi için temel çevresel koşullar olarak su, uygun sıcaklık ve oksijen gereklidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q35",
+                      "text": "Embriyo, tohum oluşumunun sonlarına doğru içindeki su oranının büyük bir kısmını kaybeder. Suyun azalmasıyla birlikte absisik asit hormonunun da etkisiyle embriyonun gelişimi durur ve tohum çimlenme zamanına kadar beklemeye geçer. Bu olay aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Dormansi (uyku hâli)",
+                        "Çift döllenme",
+                        "Çapraz tozlaşma",
+                        "Vejetatif üreme"
+                      ],
+                      "answer": 0,
+                      "explanation": "Dormansi: Suyun azalması ve absisik asitin etkisiyle embriyo gelişiminin durduğu uyku hâline dormansi denir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q36",
+                      "text": "Tohumların uyku hâlinde (dormansi) kalma süreleri türden türe farklılık gösterebilir. Aşağıdaki faktörlerden hangisi bir tohumun dormansi süresini etkileyen özellikler arasında yer alır?",
+                      "options": [
+                        "Çiçeğin taç yaprak rengi",
+                        "Tozlaşmayı sağlayan böcek türü",
+                        "Tohum kabuğunun dayanıklılığı ile depolanan besin miktarı ve çeşidi",
+                        "Dişicik borusunun uzunluğu"
+                      ],
+                      "answer": 2,
+                      "explanation": "Dormansi Süresi: Tohum kabuğunun dayanıklılığı, tohumda depolanan besin miktarı ve çeşidi tohumun dormansi süresini etkiler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q37",
+                      "text": "Bitki tohumlarının uygun koşullar oluşana kadar dormansi evresinde kalmasının bitkiye sağladığı en önemli ekolojik avantaj aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Bitkinin eşeysiz üremeye geçmesini sağlaması",
+                        "Kuraklık, aşırı nem ve donma gibi olumsuz koşullara karşı direnç sağlayarak zarar görmeden çimlenmeyi mümkün kılması",
+                        "Tohumun fotosentez yaparak kendi besinini üretmesini hızlandırması",
+                        "Meyvenin daha hızlı olgunlaşmasını engellemesi"
+                      ],
+                      "answer": 1,
+                      "explanation": "Dormansinin Önemi: Tohumlar dormansi sayesinde kuraklık, aşırı nem ve donma gibi olumsuz koşullara karşı direnç kazanarak zarar görmeden çimlenir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q38",
+                      "text": "Uzun süre dormansi evresinde bekleyen bir tohumun bu uyku hâlinden çıkarak çimlenmeye başlaması aşağıdakilerden hangisine bağlıdır?",
+                      "options": [
+                        "Çiçek sapının uzamasına",
+                        "Tohumdaki su oranının tamamen sıfırlanmasına",
+                        "Başçıkta yeni mikrosporların oluşmasına",
+                        "Çevresel faktörlerin çimlenme için uygun hâle gelmesine"
+                      ],
+                      "answer": 3,
+                      "explanation": "Dormansiden Çıkış: Çevresel faktörler (su, sıcaklık, oksijen) uygun hâle geldiğinde tohum dormansi evresinden çıkarak çimlenir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q39",
+                      "text": "Kapalı tohumlu bir bitkinin eşeyli üreme döngüsünde tozlaşmadan yeni bir fidenin gelişimine kadar gerçekleşen olayların doğru sıralaması aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Dormansi – Tozlaşma – Döllenme – Çimlenme",
+                        "Döllenme – Tozlaşma – Çimlenme – Dormansi",
+                        "Tozlaşma – Döllenme – Tohum ve meyve oluşumu – Dormansi – Çimlenme",
+                        "Çimlenme – Döllenme – Tozlaşma – Tohum oluşumu"
+                      ],
+                      "answer": 2,
+                      "explanation": "Üreme Döngüsü Sıralaması: Çiçekli bitkilerde süreç sırasıyla tozlaşma, döllenme, tohum ve meyve oluşumu, dormansi ve çimlenme şeklinde ilerler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q40",
+                      "text": "Çiçekli bitkilerde mayoz bölünmeyle oluşan üreme hücrelerinin birleşmesi sonucu tohum içinde embriyo gelişir ve uygun koşullarda bu tohumdan yeni bir bitki meydana gelir. Bu bütüncül sürecin bitki populasyonları açısından en temel sonucu aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kalıtsal çeşitlilik sağlanması ve türün neslinin devam ettirilmesi",
+                        "Ana bitkiyle birebir aynı genetik yapıda klonlar oluşması",
+                        "Bitkinin tüm yaşamı boyunca çiçek açmadan üremesi",
+                        "Meyve oluşumunun tamamen ortadan kalkması"
+                      ],
+                      "answer": 0,
+                      "explanation": "Eşeyli Üremenin Sonucu: Bitkilerde eşeyli üreme, genetik çeşitlilik oluşturarak ve yeni bitkiler meydana getirerek türün neslinin devamlılığını sağlar.",
+                      "year": null
+                    }
+                  ]
                 }
               ]
             },
@@ -28131,13 +29694,534 @@
                 {
                   "id": "t2i8uoj",
                   "title": "Canlılar ve Çevre",
-                  "objective": "",
+                  "objective": "Doğadaki her canlı, yaşadığı çevreyle sürekli bir etkileşim içindedir ve hayatta kalabilmek için bulunduğu ortam koşullarına uyum sağlamak zorundadır . Canlıların çevreleriyle olan ilişkilerini inceleyen bu ünitede; aynı türdeki bireyler arasında görülen kalıtsal ve çevresel farklılıkların, ortama uyum sağlamanın ve genetik değişimlerin canlı yaşamındaki yerini keşfedeceksiniz . Ayrıca doğadaki yaşam mücadelesi sonucunda uyumlu bireylerin hayatta kalmasını sağlayan doğal seçilim sürecini, bilinçsiz antibiyotik ve tarım ilacı kullanımının doğurduğu sonuçları ve tarım ile hayvancılıkta uygulanan yapay seçilim yöntemlerini tanıyacaksınız . Bölümü tamamladığınızda, çevre şartlarının genetik değişimlerin sürekliliği üzerindeki etkisini ve tarım ile hayvancılıkta yapay seçilim uygulamalarının nasıl kullanıldığını öğrenmiş olacaksınız.",
                   "summary": {
-                    "type": "text",
-                    "body": ""
+                    "type": "html",
+                    "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxTpaIvyphWQ12tP2n5qXbGn2-XNQG2C3H3MKKRS_c9pjmcGpoFmPJBZSP6M6x4OJxjFYuBEsh53XApTA5AUA0NDzthyphenhyphenliK9MfCN-J_UUAjibZ8n1l58mAGZCclUQScqzrDugboW1lztAQKMRTNLB_MJkKEo9GNKgzeZJ0N3F5RKkmrQ/s1600/2_1.webp\">"
                   },
                   "video": null,
-                  "questions": []
+                  "questions": [
+                    {
+                      "id": "q1",
+                      "text": "İnsanların ve diğer canlıların yaşamları boyunca ilişkilerini sürdürdükleri fiziki, biyolojik, sosyal, ekonomik ve kültürel ortama çevre denir. Belirli bir bölgedeki canlı ve cansız çevrenin tümü ise ayrı bir bütünlük oluşturur. Canlıların birbirleriyle ve çevreleriyle olan ilişkilerini inceleyen bilim dalı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Ekosistem",
+                        "Ekoloji",
+                        "Adaptasyon",
+                        "Varyasyon"
+                      ],
+                      "answer": 1,
+                      "explanation": "Ekoloji, canlıların birbirleriyle ve çevreleriyle olan ilişkilerini inceleyen bilim dalıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q2",
+                      "text": "Bir ormanlık alanda yaşayan ağaçlar, kuşlar, böcekler ve mikroorganizmalar gibi canlı varlıkların yanı sıra toprak, su, hava ve sıcaklık gibi cansız unsurlar da yer alır. Belirli bir bölgedeki bu canlı ve cansız çevrenin tümünü ifade eden kavram aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Popülasyon",
+                        "Mutasyon",
+                        "Ekoloji",
+                        "Ekosistem"
+                      ],
+                      "answer": 3,
+                      "explanation": "Ekosistem, belirli bir bölgedeki canlı ve cansız çevrenin tümünü ifade eder.",
+                      "year": null
+                    },
+                    {
+                      "id": "q3",
+                      "text": "Canlılarda genler tarafından belirlenen ve döllere aktarılan değişikliklere kalıtsal varyasyon; çevrenin etkisiyle oluşan ve kalıtsal olmayan farklılıklara ise çevresel varyasyon (modifikasyon) denir. Buna göre aşağıdakilerden hangisi kalıtsal varyasyona örnek olarak gösterilebilir?",
+                      "options": [
+                        "Salyangozların kabuk renklerinin ve desenlerinin bireyden bireye farklılık göstermesi",
+                        "Düzenli spor yapan bir kişinin kaslarının zamanla gelişmesi",
+                        "Güneş ışığına maruz kalan bir kişinin deri renginin koyulaşması",
+                        "Kaza sonucu meydana gelen doku ve organ kayıpları"
+                      ],
+                      "answer": 0,
+                      "explanation": "Kalıtsal varyasyon, genler tarafından belirlenen ve nesilden nesile aktarılabilen farklılıklardır; diğer seçenekler kalıtsal olmayan çevresel değişimlerdir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q4",
+                      "text": "Yaz aylarında güneşte uzun süre kalan bir kişinin ten rengi koyulaşır; ancak bu kişi kışın güneş ışığından uzak kaldığında ten rengi eski hâline döner ve bu durum doğacak çocuklarına aktarılmaz. Bu olay aşağıdakilerden hangisiyle açıklanır?",
+                      "options": [
+                        "Doğal seçilim",
+                        "Mutasyon",
+                        "Çevresel varyasyon (modifikasyon)",
+                        "Yapay seçilim"
+                      ],
+                      "answer": 2,
+                      "explanation": "Çevresel varyasyon (modifikasyon), çevrenin etkisiyle oluşan ve yavru bireylere aktarılmayan kalıtsal olmayan farklılıklardır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q5",
+                      "text": "Aynı türe ait bir popülasyondaki bireyler arasında renk, fizyolojik yapı ve davranış gibi özellikler bakımından çeşitli farklılıklar görülebilir. Aşırı soğuğa veya sıcağa dayanabilme gibi çevre şartlarına uyum sağlamayı kolaylaştıran kalıtsal özellikler popülasyonda nasıl bir etki oluşturur?",
+                      "options": [
+                        "Tüm bireylerin genetik olarak tamamen özdeş hâle gelmesini sağlar.",
+                        "Bireylerin tür içindeki yaşama ve üreme şansını artırır.",
+                        "Çevresel varyasyonların kalıtsal hâle dönüşmesini hızlandırır.",
+                        "Popülasyondaki bireyler arası rekabeti tamamen ortadan kaldırır."
+                      ],
+                      "answer": 1,
+                      "explanation": "Kalıtsal varyasyonlar sayesinde çevre şartlarına uyum sağlamayı kolaylaştıran özelliklere sahip bireyler, tür içindeki yaşama ve üreme şansını artırır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q6",
+                      "text": "Canlılarda çevresel etkenlerle sonradan ortaya çıkan özellikler yavru bireylere aktarılmazken, genlerle kontrol edilen özellikler nesilden nesile aktarılır. Bir çalışanın kaza sonucu parmağını kaybetmesi durumunda, bu özelliğin doğacak çocuklarında görülmemesinin temel nedeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kaza sonucu oluşan organ ve doku kayıplarının kalıtsal olmaması",
+                        "İnsan vücudunda yalnızca mutasyonların yavrulara aktarılması",
+                        "Çevresel varyasyonların yalnızca bitkilerde kalıtsal olması",
+                        "Doğal seçilimin bu durumu sonraki nesilde düzeltmesi"
+                      ],
+                      "answer": 0,
+                      "explanation": "Çevresel varyasyon kapsamında değerlendirilen kaza sonucu organ ve doku kayıpları gen yapısını değiştirmediği için yavru bireylere aktarılmaz.",
+                      "year": null
+                    },
+                    {
+                      "id": "q7",
+                      "text": "Aynı bölgede yaşayan aynı türe ait bireylerin bir kısmının soğuğa daha dayanıklı, bir kısmının ise daha hassas olduğu gözlemlenmiştir. Soğuğa dayanıklılık özelliğinin yavrulara da geçtiği belirlenmiştir. Bu gözlemle ilgili aşağıdaki yorumlardan hangisi doğrudur?",
+                      "options": [
+                        "Soğuğa dayanıklılık özelliği yalnızca çevre etkisiyle oluşan bir modifikasyondur.",
+                        "Popülasyondaki tüm bireyler aynı çevrede yaşadığı için genetik özellikleri de aynıdır.",
+                        "Bu farklılık canlının yaşadığı ortamda kalıtsal olmayan bir değişim geçirdiğini gösterir.",
+                        "Popülasyonda nesilden nesile aktarılabilen bir kalıtsal varyasyon bulunmaktadır."
+                      ],
+                      "answer": 3,
+                      "explanation": "Kalıtsal varyasyon, genler tarafından belirlenen ve yavrulara aktarılabilen tür içi farklılıklardır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q8",
+                      "text": "Canlıların yaşadıkları ortam şartlarında hayatta kalma ve üreyebilme şansını artıran kalıtsal özelliklerin tamamına adaptasyon denir. Buna göre aşağıdaki özelliklerden hangisi bir adaptasyon değildir?",
+                      "options": [
+                        "Kaktüslerin gövdelerinde su depolaması",
+                        "Develerin hörgüçlerinde yağ depolaması",
+                        "Spor yapan bir bireyin kas kütlesinin artması",
+                        "Bukalemunların tehlike algıladıklarında renk değiştirmesi"
+                      ],
+                      "answer": 2,
+                      "explanation": "Adaptasyon kalıtsal bir özelliktir; sporla kas gelişimi ise kalıtsal olmayan bir çevresel varyasyondur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q9",
+                      "text": "Kurak bölgelerde yaşayan bitkilerin yaprak yüzeyleri genellikle dardır ve yapraklarında örtü tüyleri bulunur. Bitkilerin sahip olduğu bu kalıtsal yapıların temel işlevi aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Bitkinin su kaybını önleyerek yaşama şansını artırmak",
+                        "Bitkinin daha fazla güneş ışığı alarak hızlı büyümesini sağlamak",
+                        "Bitkinin kök gelişimini durdurarak enerji tasarrufu yapmak",
+                        "Bitkinin yalnızca kış aylarında çiçek açmasını sağlamak"
+                      ],
+                      "answer": 0,
+                      "explanation": "Adaptasyon örneklerinden olan dar yaprak yüzeyi ve örtü tüyleri, kurak bölge bitkilerinde su kaybını önler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q10",
+                      "text": "Kutup ayılarının beyaz post rengine sahip olması ve bukalemunun bulunduğu ortamın rengini alabilmesi gibi özellikler canlıların doğada yaşamını sürdürmesine yardımcı olur. Ortam rengine uyum sağlayan hayvanların hayatta kalma şanslarının yüksek olmasının temel nedeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Vücut sıcaklıklarını yapay seçilimle koruyabilmeleri",
+                        "Avcılar tarafından fark edilmelerinin zorlaşması",
+                        "Besin ihtiyaçlarının diğer canlılara göre daha az olması",
+                        "Üreme dönemlerinde mutasyon geçirme hızlarının artması"
+                      ],
+                      "answer": 1,
+                      "explanation": "Adaptasyon sayesinde ortam rengine uyum sağlayan hayvanların avcılar tarafından fark edilmeleri zorlaşır ve hayatta kalma şansları artar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q11",
+                      "text": "Çöl gibi kurak ortamlarda yaşayan kaktüsler gövdelerinde su, develer ise hörgüçlerinde yağ depolar. Farklı âlemlere ait bu iki canlının benzer çevre koşullarında geliştirdiği bu özellikler için aşağıdakilerden hangisi söylenebilir?",
+                      "options": [
+                        "Çevre etkisiyle sonradan kazanıldıkları için yavrulara aktarılmazlar.",
+                        "İnsan müdahalesiyle yapay seçilim sonucunda ortaya çıkmışlardır.",
+                        "Canlıların genetik yapısını bozan zararlı mutasyonlardır.",
+                        "Bulundukları ortamda yaşama ve üreme şansını artıran adaptasyonlardır."
+                      ],
+                      "answer": 3,
+                      "explanation": "Adaptasyon, bireyin bulunduğu ortam şartlarında yaşama ve üreyebilme şansını artıran kalıtsal özelliklerin tamamıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q12",
+                      "text": "Bir bölgedeki bukalemunlar tehlike algıladıklarında bulundukları ortama göre renk değiştirerek uyum sağlarlar. Bu özelliğin adaptasyon olarak kabul edilmesinin en önemli ölçütü aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Yalnızca yetişkin bireylerde görülmesi",
+                        "Çevre şartları değiştiğinde hemen kaybolması",
+                        "Kalıtsal olması ve yaşama şansını artırması",
+                        "Yapay seçilimle başka türlere aktarılabilmesi"
+                      ],
+                      "answer": 2,
+                      "explanation": "Adaptasyon kavramının temel ölçütü, özelliğin kalıtsal olması ve bireyin yaşama ile üreme şansını artırmasıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q13",
+                      "text": "Bir öğrenci, \"Kutup ayılarının beyaz kürkü adaptasyon, güneşlenen bir insanın bronzlaşması ise çevresel varyasyondur.\" ifadesini kullanmıştır. Öğrencinin bu iki durumu farklı kavramlarla adlandırmasının temel nedeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kutup ayılarının soğukta, insanların sıcakta yaşaması",
+                        "Birinin kalıtsal olup nesillere aktarılması, diğerinin ise kalıtsal olmaması",
+                        "Bronzlaşmanın mutajenler etkisiyle DNA'yı değiştirmesi",
+                        "Kürk renginin yapay seçilimle insanlar tarafından belirlenmesi"
+                      ],
+                      "answer": 1,
+                      "explanation": "Adaptasyon kalıtsal olup döllere aktarılırken, çevresel varyasyon kalıtsal değildir ve yavrulara aktarılmaz.",
+                      "year": null
+                    },
+                    {
+                      "id": "q14",
+                      "text": "Doğadaki kaynakları kullanabilmek ve yaşamlarını sürdürebilmek için aynı popülasyondaki bireyler arasında sürekli bir rekabet vardır. Bu rekabet sürecinde ortam koşullarına uyumlu kalıtsal özelliklere sahip bireyler yaşamaya ve üremeye devam ederken, uyumsuz bireyler mücadeleyi kaybeder. Tanımlanan bu süreç aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Doğal seçilim",
+                        "Yapay seçilim",
+                        "Modifikasyon",
+                        "Nötr mutasyon"
+                      ],
+                      "answer": 0,
+                      "explanation": "Doğal seçilim, ortam koşullarına uyumlu bireylerin hayatta kalıp üremesi, diğerlerinin ise elenmesi sürecidir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q15",
+                      "text": "Bir savan ekosisteminde yaşayan zebra popülasyonunda bazı bireyler doğuştan gelen kas yapıları sayesinde diğerlerinden daha hızlı koşabilmektedir. Avcı aslanların bulunduğu bu ortamda yavaş koşan zebralar daha kolay avlanırken, hızlı koşan zebralar hayatta kalıp üremeye devam eder. Bu durum aşağıdakilerden hangisine örnek oluşturur?",
+                      "options": [
+                        "Yapay seçilim",
+                        "Çevresel varyasyon",
+                        "İlaç direnci",
+                        "Doğal seçilim"
+                      ],
+                      "answer": 3,
+                      "explanation": "Doğal seçilim mekanizmasına göre, avantajlı kalıtsal özelliklere sahip bireylerin yaşama ve üreme şansı diğerlerine göre daha yüksektir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q16",
+                      "text": "Bakteri kökenli hastalıklarda uygun antibiyotiğin seçilmemesi, kullanım süresine uyulmaması veya antibiyotiklerin çok sık kullanılması sonucunda bakteriler antibiyotiklere karşı direnç kazanabilir. Antibiyotik direncinin ortaya çıkmasında temel rol oynayan biyolojik mekanizma aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Yapay seçilim ile yararlı bakterilerin üretilmesi",
+                        "Çevresel varyasyon ile bakterilerin boyutlarının küçülmesi",
+                        "Doğal seçilim ile zayıf bakterilerin yok olup güçlü bakterilerin neslini sürdürmesi",
+                        "Hücre duvarının antibiyotikleri tamamen emmesi"
+                      ],
+                      "answer": 2,
+                      "explanation": "Antibiyotik direnci, doğal seçilimle zayıf bakterilerin yok olması ve dirençli güçlü bakterilerin nesillerini devam ettirmesiyle oluşur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q17",
+                      "text": "Doktor önerisi olmadan ve gereğinden sık antibiyotik kullanılması, yalnızca hastalık yapıcı bakterilerde direnç gelişimine yol açmakla kalmaz; insan vücudu için olumsuz başka bir sonuca da neden olur. Bilinçsiz antibiyotik kullanımının vücudumuzda yol açtığı bu olumsuz etki aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Sindirimden sorumlu yararlı bakterilerin sayısının azalması",
+                        "Vücut hücrelerindeki tüm mutasyonların kalıtsal hâle gelmesi",
+                        "Kas dokusunun gelişiminin kalıcı olarak durması",
+                        "Kan dolaşımındaki hücrelerin metastaz yapması"
+                      ],
+                      "answer": 0,
+                      "explanation": "Bilinçsiz antibiyotik kullanımı, dirençli bakteri soylarını artırmanın yanı sıra vücudumuzda sindirimden sorumlu yararlı bakterilerin sayısını da azaltır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q18",
+                      "text": "Bir hastada enfeksiyona neden olan bakterinin hangi antibiyotiklere karşı duyarlı olduğunu belirlemek amacıyla laboratuvar ortamında özel bir test yapılır. Gereksiz antibiyotik kullanımının önüne geçmeyi sağlayan bu test aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Metastaz testi",
+                        "Antibiyogram testi",
+                        "Pestisit testi",
+                        "Mutajen testi"
+                      ],
+                      "answer": 1,
+                      "explanation": "Antibiyogram, enfeksiyona neden olan bakterinin hangi antibiyotiklere duyarlı olduğunu belirlemek için laboratuvarda yapılan testtir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q19",
+                      "text": "Antibiyotiklerin eczanelerden reçetesiz olarak alınması yasaklanmış ve kullanım doktor reçetesi ile sınırlandırılmıştır. Bu uygulamanın temel amacı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Antibiyotiklerin tarımda pestisit olarak kullanılmasını sağlamak",
+                        "Bakterilerin tamamen yok edilerek ekosistemden silinmesini sağlamak",
+                        "İnsanlarda kalıtsal varyasyonların oluşumunu hızlandırmak",
+                        "Bilinçsiz kullanımı önleyerek antibiyotik direnci gelişimini engellemek"
+                      ],
+                      "answer": 3,
+                      "explanation": "Antibiyotik direnci ve yararlı bakterilerin azalması gibi sorunları önlemek amacıyla antibiyotik kullanımı doktor reçetesi ile sınırlandırılmıştır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q20",
+                      "text": "Tarım alanında ürünlerin verimini düşüren zararlılarla mücadele etmek için çeşitli kimyasal ilaçlar (pestisitler) kullanılır. Örneğin böceklere karşı insektisit, küflere karşı fungusit tercih edilir. Buna göre tarım ürünlerinin verimini düşüren yabani otlarla mücadelede kullanılan kimyasal ilaçlara ne ad verilir?",
+                      "options": [
+                        "Antibiyotik",
+                        "Mutajen",
+                        "Herbisit",
+                        "İnsektisit"
+                      ],
+                      "answer": 2,
+                      "explanation": "Herbisitler, tarım ürünlerinin verimini düşüren yabani otlarla mücadelede kullanılan kimyasal ilaçlardır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q21",
+                      "text": "Bir tarlada zararlı böceklere karşı aynı pestisitin sık aralıklarla ve bilinçsizce uygulanması sonucunda, ilaca dirençsiz bireyler ölürken dirençli bireyler hayatta kalarak çoğalır. Çiftçilerin bu dirençli popülasyonla mücadele etmek için daha sık ve fazla miktarda ilaçlama yapması aşağıdakilerden hangisine yol açar?",
+                      "options": [
+                        "Çevre kirliliğinin artmasına ve insanlar dâhil diğer canlıların olumsuz etkilenmesine",
+                        "Tarım ürünlerinin tamamında yararlı mutasyonların gerçekleşmesine",
+                        "Zararlı böceklerin yabani otlara dönüşmesine",
+                        "Doğal seçilimin tamamen durmasına"
+                      ],
+                      "answer": 0,
+                      "explanation": "Pestisit direncine karşı sık ve fazla ilaçlama yapılması, çevre kirliliğini artırır ve insanlarla birlikte diğer canlıları olumsuz etkiler.",
+                      "year": null
+                    },
+                    {
+                      "id": "q22",
+                      "text": "Geçmişte böcek ilacı olarak yaygın biçimde kullanılan DDT, ilk yıllarda sineklerle mücadelede oldukça etkili olmuştur. Ancak bazı sineklerin sahip oldukları kalıtsal farklılıklar nedeniyle DDT'den etkilenmediği görülmüş ve zamanla ilaçlanan bölgelerde bu dayanıklı sineklerin sayısı artmıştır. Günümüzde kullanımı yasaklanan DDT ile ilgili bu durum aşağıdakilerden hangisini kanıtlar?",
+                      "options": [
+                        "İlacın sineklerde kalıtsal olmayan bir modifikasyon oluşturduğunu",
+                        "Sineklerin insan kontrolünde yapay seçilimle üretildiğini",
+                        "Dirençli bireylerin doğal seçilim yoluyla hayatta kalıp çoğaldığını",
+                        "Tüm kimyasal ilaçların yalnızca ilk kullanımda mutajen etki gösterdiğini"
+                      ],
+                      "answer": 2,
+                      "explanation": "Doğal seçilim sonucunda kalıtsal olarak DDT'ye dayanıklı olan az sayıdaki sinek hayatta kalmış ve zamanla çoğalmıştır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q23",
+                      "text": "Tarımda zararlılara karşı kullanılan kimyasal ilaçlar genel olarak pestisit adıyla bilinir ve hedef aldıkları canlı grubuna göre sınıflandırılır. Buna göre böcek öldürücü ve küf öldürücü pestisitler sırasıyla aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Herbisit – İnsektisit",
+                        "Fungusit – Herbisit",
+                        "Antibiyotik – Fungusit",
+                        "İnsektisit – Fungusit"
+                      ],
+                      "answer": 3,
+                      "explanation": "İnsektisit böcek öldürücü, fungusit ise küf öldürücü pestisit türleridir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q24",
+                      "text": "Çevresel etmenlerden dolayı DNA'nın nükleotit diziliminde meydana gelen değişimlere mutasyon adı verilir. X ışınları, ultraviyole ışınlar, radyoaktif maddeler, bazı ilaçlar ve virüsler bu değişimlere yol açabilir. Mutasyona sebep olan bu etmenlerin genel adı aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Patojen",
+                        "Mutajen",
+                        "Adaptasyon",
+                        "Herbisit"
+                      ],
+                      "answer": 1,
+                      "explanation": "Mutajen, DNA'nın nükleotit diziliminde değişimlere yani mutasyona sebep olan etmenlere verilen addır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q25",
+                      "text": "Eşeyli üreyen bir canlıda ultraviyole ışınların etkisiyle deri (vücut) hücrelerinin DNA'sında bir mutasyon meydana gelmiştir. Bu mutasyonun canlının yavrularına aktarılıp aktarılmayacağıyla ilgili aşağıdakilerden hangisi doğrudur?",
+                      "options": [
+                        "Vücut hücrelerinde meydana geldiği için kalıtsal değildir ve yavrulara aktarılmaz.",
+                        "DNA dizilimini değiştirdiği için her durumda yavrulara aktarılır.",
+                        "Canlıya yarar sağlıyorsa yavrulara aktarılır, zararlıysa aktarılmaz.",
+                        "Çevresel etmenlerden kaynaklandığı için modifikasyon sayılır ve yarısı aktarılır."
+                      ],
+                      "answer": 0,
+                      "explanation": "Mutasyon, eşeyli üreyen canlılarda vücut hücrelerinde gerçekleştiğinde yalnızca bireyi etkiler ve kalıtsal değildir; yalnızca eşey (üreme) hücrelerindeki mutasyonlar kalıtsaldır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q26",
+                      "text": "Mutasyonların çoğu canlılar için öldürücü olabileceği gibi bazıları canlının yaşadığı ortamdaki uyum yeteneğini artırabilir, bazıları ise canlıya hiçbir olumlu ya da olumsuz etki yapmaz. Canlıya olumlu veya olumsuz herhangi bir etkisi olmayan mutasyonlar aşağıdakilerden hangisiyle adlandırılır?",
+                      "options": [
+                        "Yararlı mutasyon",
+                        "Kalıtsal varyasyon",
+                        "Çevresel mutasyon",
+                        "Nötr mutasyon"
+                      ],
+                      "answer": 3,
+                      "explanation": "Nötr mutasyon, canlıya olumlu veya olumsuz herhangi bir etkisi olmayan mutasyon türüdür.",
+                      "year": null
+                    },
+                    {
+                      "id": "q27",
+                      "text": "Radyoaktif bir maddeye maruz kalan bir canlının eşey (üreme) hücrelerindeki DNA nükleotit diziliminde bir değişim meydana gelmiştir. Bu durumun sonuçlarıyla ilgili aşağıdakilerden hangisi söylenebilir?",
+                      "options": [
+                        "Değişim yalnızca bireyin kendisini etkiler, sonraki nesillere geçmez.",
+                        "Bu değişim kalıtsal olmayan bir çevresel varyasyondur.",
+                        "Meydana gelen mutasyon kalıtsaldır ve nesilden nesile aktarılabilir.",
+                        "Değişimin yavrulara geçmesi için yapay seçilim uygulanması şarttır."
+                      ],
+                      "answer": 2,
+                      "explanation": "Kalıtsal mutasyon, eşey (üreme) hücrelerinde meydana gelen ve nesilden nesile aktarılabilen DNA değişimleridir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q28",
+                      "text": "Bir bakteri popülasyonunda meydana gelen rastgele bir DNA değişimi, bakterinin bulunduğu ortamdaki değişen şartlara uyum yeteneğini artırmış ve hayatta kalmasını kolaylaştırmıştır. Bu tür mutasyonlar biyolojide nasıl sınıflandırılır?",
+                      "options": [
+                        "Nötr mutasyon",
+                        "Yararlı mutasyon",
+                        "Modifikasyon",
+                        "Yapay seçilim"
+                      ],
+                      "answer": 1,
+                      "explanation": "Yararlı mutasyon, canlının yaşamını sürdürdüğü ortamdaki uyum yeteneğini artıran mutasyonlardır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q29",
+                      "text": "Çevresel etmenler DNA'nın nükleotit diziliminde bozulmalara yol açarak mutasyonlara neden olabilir. Aşağıdakilerden hangisi mutasyona sebep olan mutajen etmenler arasında yer almaz?",
+                      "options": [
+                        "X ışınları ve ultraviyole ışınlar",
+                        "Radyoaktif maddeler",
+                        "Bazı ilaçlar ve virüsler",
+                        "Bitkilerin dar yaprak yüzeyine sahip olması"
+                      ],
+                      "answer": 3,
+                      "explanation": "Mutajen etmenler X ışınları, ultraviyole ışınlar, radyoaktif maddeler, ilaçlar ve virüslerdir; dar yaprak yüzeyi ise bir adaptasyondur.",
+                      "year": null
+                    },
+                    {
+                      "id": "q30",
+                      "text": "Tarım ve hayvancılıkta yürütülen ıslah çalışmalarında insanlar, istenilen özelliklere sahip bitki veya hayvanları belirleyip kendi aralarında çiftleştirerek bu özelliklerin nesiller boyu aktarılmasını sağlar. İnsanlar tarafından seçilen özelliklerin nesiller boyu aktarılmasının sağlandığı bu yöntem aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Yapay seçilim",
+                        "Doğal seçilim",
+                        "Mutasyon",
+                        "Modifikasyon"
+                      ],
+                      "answer": 0,
+                      "explanation": "Yapay seçilim, bir popülasyondaki canlılarda insanlar tarafından seçilen bazı özelliklerin nesiller boyu aktarılmasının sağlanmasıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q31",
+                      "text": "Yapay seçilim uygulamaları sayesinde süt verimi yüksek sığırlar veya hızlı koşan yarış atları gibi beğenilen karakterlere sahip bitki ve hayvan ırkları elde edilebilir. Ancak bu yöntemin canlılar üzerinde oluşturabileceği önemli bir risk bulunmaktadır. Yapay seçilimin bu olumsuz yönü aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Canlıların genetik materyalindeki DNA'yı tamamen yok etmesi",
+                        "Çevresel varyasyonların kalıtsal hâle gelmesine yol açması",
+                        "Bireylerin değişen ortam koşullarına karşı direnç geliştirmelerini engelleyebilmesi",
+                        "Tüm bitkilerde kontrolsüz hücre çoğalmasına ve metastaza neden olması"
+                      ],
+                      "answer": 2,
+                      "explanation": "Yapay seçilim, beğenilen özelliklere sahip ırklar elde edilmesini sağlasa da bireylerin değişen ortam koşullarına direnç geliştirmelerini engelleyebilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q32",
+                      "text": "Tarım alanında yapılan yapay seçilim çalışmaları sayesinde tek bir yabani bitki türünün farklı kısımları kullanılarak günümüzde sofralarımızda yer alan birçok farklı sebze üretilmiştir. Yabani hardal (*Brassica oleracea*) bitkisinin farklı kısımlarının seçilmesiyle elde edilen sebzeler arasında aşağıdakilerden hangisi yer alır?",
+                      "options": [
+                        "Antep fıstığı",
+                        "Brokoli ve karnabahar",
+                        "Kaktüs ve elma",
+                        "Buğday ve mısır"
+                      ],
+                      "answer": 1,
+                      "explanation": "Yapay seçilim ile *Brassica oleracea* (yabani hardal) bitkisinin farklı kısımları kullanılarak brokoli, karnabahar, lahana, karalahana, yer lahanası ve brüksel lahanası gibi sebzeler üretilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q33",
+                      "text": "Tarım ve hayvancılıkta insanlar, yabani türlerden daha verimli ve istenilen özelliklere sahip ürünler elde etmek için yapay seçilim uygular. Buna göre menengiç bitkisinden yapay seçilim yoluyla elde edilen tarım ürünü aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Brüksel lahanası",
+                        "Karnabahar",
+                        "Elma",
+                        "Antep fıstığı"
+                      ],
+                      "answer": 3,
+                      "explanation": "Yapay seçilim uygulamaları sonucunda menengiç bitkisinden Antep fıstığı üretilmiştir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q34",
+                      "text": "İnsanlar tarih boyunca hayvanlardan belirli alanlarda daha yüksek verim veya özel yetenekler elde etmek amacıyla seçici çiftleştirme yapmıştır. Arap atlarının en güçlü ve hızlı olanlarının çiftleştirilmesiyle İngiliz yarış atlarının üretilmesi veya çobanlık için özel köpeklerin yetiştirilmesi aşağıdakilerden hangisine örnektir?",
+                      "options": [
+                        "Yapay seçilim",
+                        "Doğal seçilim",
+                        "Çevresel varyasyon",
+                        "Yararlı mutasyon"
+                      ],
+                      "answer": 0,
+                      "explanation": "Yapay seçilim uygulamalarıyla çobanlıkta kullanılmak üzere özel köpekler ve güçlü/hızlı atların çiftleştirilmesiyle İngiliz yarış atları üretilir.",
+                      "year": null
+                    },
+                    {
+                      "id": "q35",
+                      "text": "Genetik mühendisliğinin gelişmesiyle birlikte farklı türdeki bitkiler arasında gen aktarımı sağlanabilmiş ve bitkilerdeki genler üzerinde değişiklikler yapılabilmiştir. Ayrıca biyoteknoloji ve yapay seçilim uygulamaları kapsamında mikroorganizmalardan da yararlanılmaktadır. Bazı bakterilerin bu kapsamda doğrudan kullanıldığı alan aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Doğal seçilimi hızlandırma",
+                        "Herbisitleri yabani ota dönüştürme",
+                        "İlaç üretimi",
+                        "Bitkilerde metastazı sağlama"
+                      ],
+                      "answer": 2,
+                      "explanation": "Yapay seçilim ve genetik uygulamalar kapsamında bazı bakteriler ilaç üretiminde kullanılmaktadır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q36",
+                      "text": "Doğal seçilim ve yapay seçilim, popülasyonlardaki belirli özelliklerin sonraki nesillere aktarılmasını sağlayan iki süreçtir. Bu iki seçilim türü arasındaki temel fark aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Doğal seçilimde özellikler kalıtsal değildir, yapay seçilimde kalıtsaldır.",
+                        "Doğal seçilimde ortam koşulları, yapay seçilimde ise insanlar seçici rol oynar.",
+                        "Doğal seçilim yalnızca bitkilerde, yapay seçilim yalnızca hayvanlarda görülür.",
+                        "Doğal seçilim mutasyonlarla, yapay seçilim yalnızca modifikasyonlarla gerçekleşir."
+                      ],
+                      "answer": 1,
+                      "explanation": "Doğal seçilimde ortam koşullarına uyum belirleyici iken, yapay seçilimde hangi özelliklerin aktarılacağını insanlar seçer.",
+                      "year": null
+                    },
+                    {
+                      "id": "q37",
+                      "text": "Çok hücreli organizmalarda hücre çoğalmasını ve farklılaşmasını düzenleyen mekanizmalarda sorunlar ortaya çıktığında, hücreler kontrolsüz biçimde çoğalarak tümör ve kanser oluşumuna yol açabilir. Bitkilerde de görülebilen bu tümörlerin çoğunlukla ortaya çıkma nedeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Bitkilerin kurak ortamlara adapte olmak için su depolaması",
+                        "Hücre duvarının mikrometre ölçeğinde kalınlığa sahip olması",
+                        "Yapay seçilimle farklı sebze türlerinin üretilmesi",
+                        "Virüs, bakteri ve mantar gibi hastalık yapıcı etkenlerin bitki DNA'sında mutasyona sebep olması"
+                      ],
+                      "answer": 3,
+                      "explanation": "Patojenler (virüs, bakteri, mantar gibi hastalık yapıcı etkenler) bitki DNA'sında mutasyona sebep olabildiği için bitkilerdeki tümörler çoğunlukla bu etkenler nedeniyle ortaya çıkar.",
+                      "year": null
+                    },
+                    {
+                      "id": "q38",
+                      "text": "Hayvanlarda ve insanlarda kanser hücreleri belirli bir dokuda oluştuktan sonra vücudun diğer bölgelerine yayılabilir. Kanser hücrelerinin kan dolaşımı ve lenf kanalları yoluyla taşınarak vücudun farklı bölümlerindeki dokulara yayılmasına ne ad verilir?",
+                      "options": [
+                        "Metastaz",
+                        "Modifikasyon",
+                        "Mutajen",
+                        "Adaptasyon"
+                      ],
+                      "answer": 0,
+                      "explanation": "Metastaz, kanser hücrelerinin kan dolaşımı ve lenf kanalları yoluyla taşınarak vücudun farklı bölümlerindeki dokulara yayılmasıdır.",
+                      "year": null
+                    },
+                    {
+                      "id": "q39",
+                      "text": "Bitkilerde de hücrelerin kontrolsüz çoğalması sonucu tümör oluşumu görülebilmesine rağmen, hayvanlardan farklı olarak bitkilerde kanser metastaz yapmaz. Bitkilerdeki tümörlerin farklı dokulara yayılmamasının temel nedeni aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Bitkilerde DNA molekülünün mutasyona uğramaması",
+                        "Bitkilerin hastalık yapıcı bakterilere karşı tamamen dirençli olması",
+                        "Bitki hücrelerinin sahip olduğu kalın, sert ve güçlü hücre duvarının içinde hapsolması",
+                        "Bitkilerde hücre bölünmesinin yalnızca eşey hücrelerinde gerçekleşmesi"
+                      ],
+                      "answer": 2,
+                      "explanation": "Hücre duvarı, bitki hücrelerinde hücreler arası ortamı güçlü, kalın ve sert yapar; bitki hücrelerinin bu yapının içinde hapsolması kanserin diğer dokulara yayılmasını (metastazı) engeller.",
+                      "year": null
+                    },
+                    {
+                      "id": "q40",
+                      "text": "Bitki ve hayvan hücreleri arasındaki önemli farklardan biri olan hücre duvarı, basit bir mikroskopla bile görülebilen ve kalınlığı mikrometre ölçeğinde olan bir yapıdır. Hücre duvarının bitki hücresi ve dokuları için sağladığı temel işlev aşağıdakilerden hangisidir?",
+                      "options": [
+                        "Kanser hücrelerinin lenf kanallarıyla diğer dokulara taşınmasını hızlandırmak",
+                        "Hücreyi mekanik gerilime karşı korumak ve hücreler arası ortamı sert ve güçlü kılmak",
+                        "Çevresel varyasyonların nesilden nesile aktarılmasını sağlamak",
+                        "Bakterilere karşı antibiyogram testi işlevi görmek"
+                      ],
+                      "answer": 1,
+                      "explanation": "Hücre duvarı, bitki hücresini mekanik gerilime karşı korur ve hücreler arası ortamın hayvan hücrelerine göre daha güçlü, kalın ve sert olmasını sağlar.",
+                      "year": null
+                    }
+                  ]
                 }
               ]
             }
