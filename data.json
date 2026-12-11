@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-09T19:44:43.979Z",
+  "updatedAt": "2026-12-11T20:19:20.448Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -31119,7 +31119,10 @@
                     "type": "html",
                     "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2XVK8gP9jrSXsY5C8BuYY1GpPHrbegKOQFeMDrA0awFx-jCc5FhgEtIeOs38cf9Ul3LaQoKQI30ExDG5zwOiRjasSOQx5b5MeucA8DKeuvzuj7jY_6AXMABakCYAFRkpUrZuqg5AuCU-6fPWfCNgvkgyy-597XfPNFPPRqfewU0hwkA/s1600/1_2.webp\">"
                   },
-                  "video": null,
+                  "video": {
+                    "provider": "youtube",
+                    "id": "vHRnS-cg6DM"
+                  },
                   "questions": [
                     {
                       "id": "q1",
