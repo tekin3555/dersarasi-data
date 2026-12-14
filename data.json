@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-11T20:19:20.448Z",
+  "updatedAt": "2026-12-14T18:12:25.064Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -31654,7 +31654,10 @@
                     "type": "html",
                     "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEPo7AMC-sjB7hbCCUhLn0PqYCKHWCc86mFfKWKPLTEq-bM583v7_8_MKNjAvsPMIsSWO1InKkryxJo1saoPnoHniUtYW3BUri8h3AD02oRR0-PxrOOx5_5R7ia1b21hGYQKfDYjAA3rJFfFMIxAiZAt3YaYEKkd8zG6b9HY9py4XVPQ/s1600/1_3.webp\">"
                   },
-                  "video": null,
+                  "video": {
+                    "provider": "youtube",
+                    "id": "D8Af4sNLeRo"
+                  },
                   "questions": [
                     {
                       "id": "q1",
@@ -32186,7 +32189,10 @@
                     "type": "html",
                     "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhiwxnZfSD3_eo6DrlY35TrbTLHoLjL8Fv3ykkaB6Yij-N1JU7pEa0Fo4G0euyE4Jzb5aKuib7S1Fwjd3u910QU_IY6S5QxYRZX6V1ai5EoZlrMKLdPDcmzzffxdcqrAM86DpODzjqRrDst3SjAxTTQ38x4XxnV7kU7DJTq0BwPtXUIHw/s1600/1_4.webp\">"
                   },
-                  "video": null,
+                  "video": {
+                    "provider": "youtube",
+                    "id": "BEWivzeJv5M"
+                  },
                   "questions": [
                     {
                       "id": "q1",
@@ -32725,7 +32731,10 @@
                     "type": "html",
                     "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3ivoq90y6eLsfGs5RpR9G1O5Sv6FrNWpblR1xDT-4ZONx9X4vQR5pHrIWis1vcfpz0wNJdGdSf5uVyFp1Y3zWTsuT1kMEiHCPSD8_U5bPdWp6puffzUCYm1qnHDccKx677m9gEMQpXtsSU1CmToZ85sDRCeP0qBPeut02IodnUzpwzg/s1600/2_1.webp\">"
                   },
-                  "video": null,
+                  "video": {
+                    "provider": "youtube",
+                    "id": "j-MkWCZp9Wo"
+                  },
                   "questions": [
                     {
                       "id": "q1",
@@ -33257,7 +33266,10 @@
                     "type": "html",
                     "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguWtQCc_yySUr0KSdbxQqDLNsBJjlCaT6tbs_56Y02WROAT2vVp0_QrXTtL16mZlW0UGQ7JanvV4v7O3iYy42tQ1h1-pxI5pIWT3-Z33tfP7ncLZ6JcJH9TAqR-h3F6XfrmBiIVZ-_iKUJX0DBDTTA8mbe1Jhb8ZnWAwIi_K7NN-HuoQ/s1600/2_2.webp\">"
                   },
-                  "video": null,
+                  "video": {
+                    "provider": "youtube",
+                    "id": "JglVYZow0DQ"
+                  },
                   "questions": [
                     {
                       "id": "q1",
@@ -33789,7 +33801,10 @@
                     "type": "html",
                     "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzyxGpTjHSjroAeaTWhpTJL6kUTioEkFLqkvyRs6ZvQemoxKv7jEgS8jzxM4BjsxYii8GM0CN4CT78EsxHq3tvYqvTEKXoD-HwqxRzX6yx7nnknZ_TcXj34MXeykqgPDkrxFMjMtXCJr3J6IHHHVL9HfgA518dmAGFif_zLQqV7SYMeQ/s1600/2_3.webp\">"
                   },
-                  "video": null,
+                  "video": {
+                    "provider": "youtube",
+                    "id": "amtEqPLoYsI"
+                  },
                   "questions": [
                     {
                       "id": "q1",
@@ -34321,7 +34336,10 @@
                     "type": "html",
                     "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVRniY5FmqS54MBFUD4BvP96KXiKJoLVUSIQ2eoGq0dQch_Sp45TMhXqLf6W0Zbg0W67THiz7T-ptk3OyYeuFfVUYgXvQKWAi4XjODu5m8JkBqQ71wcDNoeGpd7oL-41swWQmnkHGevWzeLjVSOHZGbNR7QwdCB-T-WHNZ43cikP89kQ/s1600/2_4.webp\">"
                   },
-                  "video": null,
+                  "video": {
+                    "provider": "youtube",
+                    "id": "tAI_SAncm0w"
+                  },
                   "questions": [
                     {
                       "id": "q1",
@@ -34853,7 +34871,10 @@
                     "type": "html",
                     "body": "<img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidq_oPR_1Lp4ldJyYSeHogbeV2cbNcEduNl7QTiIcJLDm3bnVbjuCFPXJnlr23qXqtTPyjxh80NEyxeqzr14ZebPAtULk4ug4D92GJTdj1PE0rRCP097MlUCEnclzeh_h1nBF5lQlGXYJjJ6XEJg1Cwm8kmsRmmOGIYwNZfLdHDfvx7g/s1600/2_5.webp\">"
                   },
-                  "video": null,
+                  "video": {
+                    "provider": "youtube",
+                    "id": "PK3JnWrp-Dk"
+                  },
                   "questions": [
                     {
                       "id": "q1",
