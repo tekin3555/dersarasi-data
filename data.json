@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-28T18:51:57.719Z",
+  "updatedAt": "2026-12-28T19:21:33.700Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -70,7 +70,8 @@
     "banner_home": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8hMKfC3ZhczGn-YCt4fDO78ZsQVeTsFZiYMb4u4_O_mqeLN1jMQi20q0l3Jid1XGG79Ow5xZJH76v0lSJlZRsnF9TamKUgBf22qHyo5QegfO4ll109AB0K0GMaB7Yph2yqpyhEnfuibDP_JkZH_ZTi-zzdpS3N4imqHaadWjk-chDbg/s1600/1.webp",
     "kvkk": "Son güncelleme: [TARİH]\n## Veri sorumlusu\n[AD SOYAD / UNVAN], [ADRES], [E-POSTA]. Bu metin, 6698 sayılı Kanun’un (KVKK) 10. maddesi uyarınca bilgilendirme amacıyla hazırlanmıştır.\n## İşlenen veriler\nSitede üyelik yoktur. Ders ilerlemeniz ve defter notlarınız yalnızca kendi tarayıcınızda saklanır; tarayıcı verilerini temizlerseniz silinir.\nSiteyi açtığınızda IP adresi ve tarayıcı bilgisi gibi teknik veriler, aşağıdaki hizmet sağlayıcılar tarafından işlenebilir.\nBize e-posta yazarsanız adınız, e-posta adresiniz ve mesajınız işlenir.\n## Amaç, toplama yöntemi ve hukuki sebep\nVeriler elektronik ortamda, sitenin çalışması, güvenliği ve sorularınızın yanıtlanması için toplanır. Hukuki sebep, temel hak ve özgürlüklerinize zarar vermemek kaydıyla meşru menfaattir (KVKK m.5/2-f).\n## Üçüncü taraflar ve yurt dışı aktarım\nSite Google Blogger üzerinde yayınlanır, içerik verisi GitHub üzerinden yüklenir, videolar ve görseller YouTube’dan gelir. Bu sağlayıcıların sunucuları yurt dışında olabilir ve çerez kullanabilirler. Yurt dışına aktarımda KVKK’nın 9. maddesi uygulanır. Ayrıntılar için sağlayıcıların gizlilik politikalarına bakabilirsiniz.\nBülten veya abonelik formu bağlantısı ayrı bir hizmete gider; orada paylaştığınız veriler o formun koşullarına tabidir.\n## Saklama süresi\nE-posta yazışmaları [SÜRE] saklanır, ardından silinir.\n## 18 yaşından küçükler\n18 yaşından küçükseniz bize kişisel bilgi göndermeden önce velinize danışın.\n## Haklarınız (KVKK m.11)\nVerilerinizin işlenip işlenmediğini öğrenme, bilgi isteme, amacını ve amaca uygun kullanılıp kullanılmadığını öğrenme, aktarıldığı kişileri bilme, düzeltilmesini, silinmesini veya yok edilmesini ve bunların aktarılan kişilere bildirilmesini isteme, otomatik analiz sonucu aleyhinize çıkan sonuca itiraz etme ve kanuna aykırı işleme nedeniyle zararınızın giderilmesini isteme haklarınız vardır.\n## Başvuru\nBaşvurunuzu yazılı olarak yukarıdaki adrese veya Başvuru Tebliği’nde sayılan diğer yollarla iletebilirsiniz. Adınız, soyadınız, yazılı başvuruda imzanız, T.C. kimlik numaranız, adresiniz ve talebiniz yer almalıdır. Başvurular en geç 30 gün içinde sonuçlandırılır.",
     "instagram": "https://www.instagram.com/dersarasi_podcast/",
-    "youtube": "https://www.youtube.com/@Dersaras%C4%B1-podcast"
+    "youtube": "https://www.youtube.com/@Dersaras%C4%B1-podcast",
+    "haber1": 1
   },
   "courses": [
     {
@@ -4261,7 +4262,17 @@
       ]
     }
   ],
-  "news": [],
+  "news": [
+    {
+      "id": "haber-esinav-2027-1",
+      "title": "AÖL 1. dönem e-Sınav randevu süresi uzatıldı",
+      "date": "2026-12-22",
+      "tag": "e-Sınav",
+      "text": "1. dönem randevusunu kaçırdıysan bir şansın daha var: e-Sınav randevusu 4 Ocak 2027 Pazartesi saat 23.59’a kadar alınabiliyor.\n\nİlk randevu dönemi 02-16 Kasım 2026’ydı. Ek süre 22 Aralık 2026’da başladı.\n\n## Kimler alabilir?\n11 Eylül - 23 Ekim 2026 arasında yeni kayıt olan ya da kaydını yenileyenlerden:\n- Yurt içi programında 10 veya daha az ders seçenler\n- KKTC’de kayıtlı olanlar (ders sayısı fark etmez)\n\n## Kimler alamaz?\nYukarıdaki iki grupta olsa bile:\n- Tutuklu ve hükümlüler\n- Engelli ve sınav engeli olan öğrenciler\n- Özel durumu olanlar: il/ilçe özel eğitim hizmetleri kurul kararı bulunanlar; Sosyal Hizmetler ve Çocuk Esirgeme Kurumunda (çocuk evlerinde) kalanlar; 5395 sayılı Çocuk Koruma Kanunu veya 6284 sayılı Aile Koruma ve Kadına Karşı Şiddetin Önlenmesi Kanunu kapsamındakiler\nAyrıca yurt dışı programı öğrencileri (CİDDE hariç) e-Sınav randevusu alamaz.\n\n## Randevu nereden alınır?\n- AÖL öğrenci girişi: https://aolweb.meb.gov.tr/ogrenci_giris.aspx (öğrenci/T.C. kimlik numarası ve şifre ile) veya e-Devlet\n- MEBİM çağrı merkezi: 444 0 632\n- Halk Eğitimi Merkezleri\n\n## Giriş belgeni unutma\nRandevunu aldıktan sonra, sınav tarihine kadar fotoğraflı e-Sınav giriş belgeni aynı öğrenci girişinden veya e-Devlet’ten alman gerekiyor.\n\n## Randevu almazsan\ne-Sınava girmesi gerektiği halde süresinde randevu almayanlar 2026-2027 eğitim öğretim yılı 1. dönem sınavlarına katılamaz.",
+      "link": "https://aol.meb.gov.tr/",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgWjs3BnXrGwoQxPrRXaCQdnKdDpJhVc5BEY1xrfw9Q-jSZcSZYVLnTuHzJbzpoijSnE5Z2_EI5ka0xCONw6BGb7aurJXk1gNn62-N06YYaxiZ5MOzEYcsrDojLcWRoBfmenrvuRqEqUj63U7zSqECq2RRZfclRcgHB76iBAr3b6Jz7Fw/s1600/1.webp"
+    }
+  ],
   "bank": [],
   "faq": [
     {
