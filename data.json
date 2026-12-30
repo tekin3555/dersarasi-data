@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-29T19:54:04.925Z",
+  "updatedAt": "2026-12-30T17:34:53.106Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -1277,53 +1277,113 @@
           "test": [
             {
               "id": "s6fxc5l",
-              "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuwob9SpuD0L1Gh9FLlEv30leY2r9m1DS9iyVhljoDuH__iNPC1gJygrWVY8lxvXs7rbM082sCMb8aQpCvhI7Jdu9YipQ3s4-Xxg9uVDTE-UGlMsB2XAP6HYg4QFji9NRTKdsJo6ON3KrX5Ahzt3sGwdXzSP4Lh2JrTv07XEGzWr1aYQ/s1600/01.jpeg",
-              "answer": 1
+              "answer": 1,
+              "text": "“Onlar ayaktayken, otururken, yatarken hep Allah’ı anarlar; göklerin ve yerin yaratılışı hakkında derinlemesine düşünürler...” (Âl-i İmran suresi, 191. ayet)\n\nBu ayette doğruya ulaşma yollarıyla ilgili hangi kavram vurgulanmaktadır?",
+              "options": [
+                "Tevekkül",
+                "Tefekkür",
+                "Tevazu",
+                "Teklif"
+              ]
             },
             {
               "id": "spmjlh3",
-              "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYdgT-n1TaQ_FYDwm35X0iwBAUw9FYFg6aZ0Cu9xamuRqCsQyeHJr1R7QJ-MHopkqW1xcXtyC9hj_XIG3X6Q-9yLKANk3AQ8sdFnbVCT3tsXc45DBVCTsmvi3iwTZlKR4vStoRTJEYX_YIYgjnXU14367M78ss_BuHqvZc5c94r3tVLA/s1600/02.jpeg",
-              "answer": 2
+              "answer": 2,
+              "text": "“Gerçek şu ki insanlar düşünüp öğüt alsınlar diye __sözü__ onlara birbiri ardınca ulaştırdık.” (Kasas suresi, 51. ayet)\n\nBu ayetteki altı çizili kelimeyle kastedilen kavram aşağıdakilerden hangisidir?",
+              "options": [
+                "Tevhit",
+                "İhsan",
+                "Vahiy",
+                "Birr"
+              ]
             },
             {
               "id": "sdlq6p0",
-              "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYrcufj3JnY9XwQLyqb8kj8KSx9oAW45egUpgZQJPuDptqV-1HyC0L_WDOAh2re_OebdBS_WOfW6bUsOHacaIicrbjeAHNoP3ZGeEhzdGpqUnpvxo93H6o-am-5jJw6SGK35heCRgbizpDijHJPmpSPx0tc-ptS9J9RUkiiZMz2aZ6XQ/s1600/03.jpeg",
-              "answer": 0
+              "answer": 0,
+              "text": "Bu yıl liseye başlayacak olan Yunus’u, yeni bir ortama girecek olması tedirgin ediyordu. Yunus, dua ederek Allah ile bağ kurabileceğini bildiği için bu durumu Allah’a arz etmek istedi. Gece yatmadan önce şöyle dua etti: “Allah’ım! Dua edilmeye layık olan ancak sensin. Eğitimim sırasında karşılaşacağım zorlukları kolaylaştır. Beni iyilerle karşılaştır. Sen içtenlikle yapılan duaları kabul edensin. Âmin.”\n\nBu metinden aşağıdakilerin hangisine __ulaşılamaz__?",
+              "options": [
+                "Dua için belirlenmiş vakitler bulunduğuna",
+                "Samimiyetle dua edilmesi gerektiğine",
+                "Sadece Allah’a dua edileceğine",
+                "Duanın Allah’la iletişim yollarından biri olduğuna"
+              ]
             },
             {
               "id": "sbuawbd",
-              "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjHf5qfL6ITRv7-niy8mgGYVPqTUdKKqc-xmEJA2oLBdGF0cgsg9sZXQOj8ED5L9Xnmc-kvUWSREPgkubAuX5CrF6L1Qy6SfdbiPJ8zE1FSpQz8ADMBBEIAV-7_vgA8mYZf0vahFIMRGC_cfRet1bc-qWM2lgWwlVYDBKyuFT-6GyyrA/s1600/04.jpeg",
-              "answer": 2
+              "answer": 2,
+              "text": "• Allah’a yöneltilen övgünün, söz ve davranışlara yansımasıdır.\n• Verdiği nimetlerden dolayı Allah’a şükretmeyi içerir.\n• Fatiha suresinde geçtiği için namazların her rekâtında tekrarlanır.\n\nBu bilgiler aşağıdaki kavramların hangisiyle ilgilidir?",
+              "options": [
+                "Fazilet",
+                "Takva",
+                "Hamt",
+                "İhsan"
+              ]
             },
             {
               "id": "s6p1c25",
-              "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSi9ko4OV6YwmQ-0EhSGV93IuDzF4lgrJB_8B-fDYlXdNZJVpi1BqSfrytwNbosmxogJHoZmWHfOqOXRb9PsMw1wsFS9NC1pdamjSuYofmXiaa_mTG2DzcIIkrg0m9yiRlGGS_I-Nt8eOfDrlnbOW8kwKiC0AiLhL-aa-watbBFy0xtg/s1600/05.jpeg",
-              "answer": 3
+              "answer": 3,
+              "text": "“Ey insanlar! Size Rabbinizden bir öğüt, gönüllerdekine bir şifa, müminler için bir hidayet ve rahmet gelmiştir.” (Yunus suresi, 57. ayet)\n\nBu ayet aşağıdaki iman esaslarından hangisiyle ilgilidir?",
+              "options": [
+                "Ahiret",
+                "Melek",
+                "Kader",
+                "Kitap"
+              ]
             },
             {
               "id": "sz7jtow",
-              "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh67cD5oz4w_9wav4G1pwcXZJhZFHZPZqGhcNhHPG4Etp8NMUaADd01Pc7YBS277vLH0Rybww-DOCFHDPHIhVZEPR0fperUhYIdHhGI3brfvGuPhXoa2ciZreI_hxxN2GmCKTt0SzpdX9DPZV_oWJ7qZZT2XGhKNx_4oHnlDgktBSHQaQ/s1600/10.jpeg",
-              "answer": 0
+              "answer": 0,
+              "text": "I. Boyun eğmek\nII. Kulluk etmek\nIII. Selam vermek\nIV. Gönül almak\n\nNumaralanmış ifadelerden hangileri “ibadet” kelimesinin sözlük anlamlarındandır?",
+              "options": [
+                "I ve II",
+                "I ve III",
+                "II ve IV",
+                "III ve IV"
+              ]
             },
             {
               "id": "s6jfl4q",
-              "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1AqH-XBcc8jKlH4UGoP3SZMvkwFLwqUmYbkqUJJyZ0RSI9mj-Bcrz8G_hjZR7z34g5yWmt-I0Qj40VKUmMQjg_6n-Al-3Ok9uF9fxOJcJOXwJA7PXIxULhXFwdUviNGxWkmfbpXpKsEo5Eg6EbW3N_M0ZiD09X0PD_yu8Yu5JUt8WCw/s1600/09.jpeg",
-              "answer": 2
+              "answer": 2,
+              "text": "Bir sahabenin gece boyu sürekli namaz kılmaya, diğerinin her gün oruç tutmaya, bir diğerinin de hiç evlenmemeye karar verdiğini duyan Hz. Muhammed (sav), “Allah’a karşı en takvalı olanınız benim. Bununla birlikte ben bazen oruç tutar, bazen tutmam. Gecelerin bir kısmında uyur bir kısmını ibadete ayırırım. Ayrıca evli bir insanım. Siz de beni örnek alınız.” dedi.\n\nBu metin “ibadetin temel ilkeleri”nden hangisine örnek oluşturur?",
+              "options": [
+                "Niyet",
+                "İhlas",
+                "İtidal",
+                "Süreklilik"
+              ]
             },
             {
               "id": "sjzwx9o",
-              "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbrz6aPsqIR9Cma1pIQxCF6pBiHakJZX_WhDTAFYmu-wALejuus-NWiTr2N-v8nBtJwjoi_c-K7XoaA_gqZDU1gBETtHTrGtg0r0eCVZqzp501ogMMss4-lqvjSCNdFOP5uo0Jp42Svz0gnVxSAuOzpeyBcSivl9QU_gatsx28hNAUyQ/s1600/08.jpeg",
-              "answer": 1
+              "answer": 1,
+              "text": "İnsan, dünya hayatındaki amellerinden dolayı ahirette hesap verecektir. Ahirete iman, insanın davranışlarından hesaba çekileceğini bilerek yaşamasını gerektirir.\n\nBu metin aşağıdaki ayetlerden hangisiyle ilgilidir?",
+              "options": [
+                "“Ölüden diriyi, diriden de ölüyü Allah çıkarıyor; yeryüzünü ölümünün ardından O canlandırıyor...” (Rum suresi, 19. ayet)",
+                "“O gün insanlar bölükler hâlinde kabirlerinden çıkarlar ve yapıp ettikleri her şey kendilerine sorulur.” (Zilzal suresi, 6. ayet)",
+                "“... Onların geçimliklerini aralarında biz paylaştırdık. Birbirlerine iş gördürmeleri için kimini ötekine üstün kıldık...” (Zuhruf suresi, 32. ayet)",
+                "“Allah bir kısmını binek, bir kısmını da yiyecek olarak kullanmanız için hayvanları sizin istifadenize sunmuştur.” (Mümin suresi, 79. ayet)"
+              ]
             },
             {
               "id": "sjbchts",
-              "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcUSSYnehFOhysCzcw1a1hBjvm5eqxnFcZBGUAz5Edlsng24LSGVug7h3JrfMDezKY_t66MmHtMniKK_EWL2rT8LFAFZaOzW0RnK33cDhyvV8zGJcyyB6r1Fh_bHspcznNcPJZoXJNa9IVTdbxwgIB5xMIioWTuSLL_uL1zKY0oDiBDw/s1600/07.jpeg",
-              "answer": 3
+              "answer": 3,
+              "text": "İman eden bir insan Rabbine güvenir. Hayatında zorluklar ve musibetlerle karşılaştığı zaman ümitsizliğe düşmez; yılmadan ve korkmadan mücadele eder.\n\nBu metinde “imanın insana kazandırdığı özellikler”den hangisine __değinilmemiştir__?",
+              "options": [
+                "Sabır",
+                "Cesaret",
+                "Tevekkül",
+                "Tevazu"
+              ]
             },
             {
               "id": "s872rlp",
-              "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTSlelqC7jlQmYsIt5jKcfnDappr9Q2ElgPEcWffCJFVN3Wa3Az_Tj9aRX7cHCFs6RxWL7B2EnKpT44pmf1ygRS3nQvHdaS9cfOELoOwRxtHZhOsE3rEyYQNbwnrQXmbZXu9sWeM_zreyGJEzwc3urIskZcYhcAvz0b1-eIh4nu5BuoA/s1600/06.jpeg",
-              "answer": 1
+              "answer": 1,
+              "text": "Aşağıdaki ayetlerden hangisi “peygamberler” ile ilgilidir?",
+              "options": [
+                "“Allah’tan başka ilah yoktur. Diriltir ve öldürür. O sizin de Rabbiniz, atalarınızın da Rabbidir.” (Duhan suresi, 8. ayet)",
+                "“‘Bizim size gönderilmiş elçiler olduğumuzu Rabbimiz biliyor. Bize düşen ancak apaçık bir tebliğdir.’ dediler.” (Yasin suresi, 16 ve 17. ayetler)",
+                "“Müminler Allah’ın huzuruna geldikleri gün ‘Selam size!’ diye müjdeleneceklerdir...” (Ahzab suresi, 44. ayet)",
+                "“Biz; göğü, yeri ve bunlar arasındakileri oyun ve eğlence olsun diye yaratmadık.” (Enbiya suresi, 16. ayet)"
+              ]
             }
           ],
           "testPublished": true,
@@ -1468,53 +1528,113 @@
           "test": [
             {
               "id": "snivvij",
-              "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuLNAwAIGAe7sbJ4Km53LMNIehAE3Bbav1B178YGNrNALbW0LOIEC5IZAU-MTsGtqp7LpCc6ST_64QV_XpeLr5G0CECIfkYyBOb5FLlcheZKqt3nbBstJl32eekp37Ei4SRQKWnrhqBFzEfLJVaHAk7irSAyjEh-B04NEOuyYMP9KXCg/s1600/01.webp",
-              "answer": 1
+              "answer": 1,
+              "text": "Kur’an’da Allah’ın mükelleflerden yapılmasını kesinlikle istediği ibadetlerdir. Bu ibadetlerin yapılmasında sevap, özürsüz olarak terk edilmesinde ise günah vardır.\n\nAşağıdakilerin hangisi bu metinde açıklanan hükme örnektir?",
+              "options": [
+                "Misafire ikramda bulunmak",
+                "Vakit namazlarını kılmak",
+                "Suyu üç yudumda içmek",
+                "Teravih namazı kılmak"
+              ]
             },
             {
               "id": "sr38nu5",
-              "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZvBKTn4icj3jZYwIrVZGyiP7QO8XflRa5K4wSIYRxOrHzN1jYh76Pm1rqonLYfBbUL7HZa9xJVPLXsAwssWB3nBbkQu8PRyGfF_ZHPJk3cv1UCIPadXy7bNJWSRBklyLp2lI0Jr3ItpmP0JPz03o291carMTG7_RuPatUSM3GtHNAGg/s1600/02.webp",
-              "answer": 0
+              "answer": 0,
+              "text": "“Ey iman edenler! Sizden öncekilerin üzerine yazıldığı gibi sakınasınız diye sizin üzerinize de sayılı günlerde oruç yazıldı.” (Bakara suresi, 183. ayet)\n\nBu ayetten oruçla ilgili aşağıdakilerin hangisi çıkarılabilir?",
+              "options": [
+                "Farz bir ibadet olduğu",
+                "İnsan sağlığını koruduğu",
+                "Yardımlaşmayı teşvik ettiği",
+                "Empati duygusunu artırdığı"
+              ]
             },
             {
               "id": "s3viayw",
-              "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPPwMEaa52BSh-0DteFZvQcq6NQYp6cd5AvONkIv76kcAaxNK5phFGFchqy8_aOGDfHQLQdQpX5BXbEFGvQZK6iwW8WHKVzfJMQAwKw0pR397YDfSMCELLkXCAQK8yYdEhgkVZQhKC-Yo2wgd3qX4Edfi-3dH_adUInupiOJ7DF3SKsA/s1600/03.webp",
-              "answer": 2
+              "answer": 2,
+              "text": "Aşağıdaki ayetlerin hangisinde insanın yaratılış amacından bahsedilmektedir?",
+              "options": [
+                "“Biz insanı, kuru bir çamurdan, şekillenmiş bir balçıktan yarattık.” (Hicr suresi, 26. ayet)",
+                "“... Allah sizin için kulaklar, gözler, kalpler yaratmıştır...” (Secde suresi, 9. ayet)",
+                "“Ben cinleri ve insanları, ancak bana kulluk etsinler diye yarattım.” (Zariyat suresi, 56. ayet)",
+                "“Ey insanlar! Doğrusu biz sizi bir erkekle bir dişiden yarattık...” (Hucurat suresi, 13. ayet)"
+              ]
             },
             {
               "id": "suvrfsw",
-              "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVoiBiTMDB_UXBYmtYhpVL56EGECZlNcG_a1BCQLujdBOMZ66ABwxIhfdxQWX487U0yDT2Z8da40N2mxrVl8hEx0lUQcEh5WWpjTMLAbwXE0tIobBxizo_o0ULcqjWMXV4r6yw0MUSGBCQZYwgG1Ri7amDhppW3GZgFW6f4Gjd2aL4Hg/s1600/04.webp",
-              "answer": 0
+              "answer": 0,
+              "text": "Anne babasının aldığı eşyaları hor kullanan Ahmet, yapılan uyarıları da dikkate almamaktadır. Bir süredir bisikleti olsun isteyen Ahmet’e anne babası, bu yaz tatilinde kendi kuru yemiş dükkânlarında çalışması karşılığında bisiklet alacaklarını söylerler. Ahmet, dükkânın açılıp kapatılması ve ürün satışında kendisine sorumluluk verildiği için yaz boyunca her sabah erken saatlerde dükkâna gitmiştir. Böylece okullar açılmadan istediği bisiklete kavuşmuştur. Emek harcadığı için bisikletine çok değer vermiş ve korumuştur. Kendisine alınan eşyaların da anne babasının emekleriyle alındığını anlamış, yaz tatilinde yaşadıkları onun için eğitici olmuştur.\n\nBu metinde “ahlakın mahiyeti” ile ilgili aşağıdaki kavramlardan hangisine işaret edilmiştir?",
+              "options": [
+                "Terbiye",
+                "İhlas",
+                "Takva",
+                "Örneklik"
+              ]
             },
             {
               "id": "s0qcag9",
-              "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLy4Iemx8bt_MFLeZwP0TySgUshTUbMCm9C6BuW5fdppVcRX1oOon5T0NglzZKB5yvkPu6oCiciyZc68C63DfqR9b9Nv1kepn3Ucpc2M1WZlJmvMtXdIhU_WPgk0TfM5eayjtqe2B7nU6XGjhMT1HGlAD3w9CorfeYiivNx-L3r_oGbQ/s1600/05.webp",
-              "answer": 3
+              "answer": 3,
+              "text": "Bilgelik olarak da ifade edilen - - - -, insanı bilinçsiz davranışlardan, bağnazlıktan korur. İnsanın aklen olgunlaşıp dengeli ve tutarlı olmasını sağlar.\n\nBu metinde boş bırakılan yere “ahlakın temel unsurları”ndan hangisi getirilmelidir?",
+              "options": [
+                "adalet",
+                "şecaat",
+                "iffet",
+                "hikmet"
+              ]
             },
             {
               "id": "sku2s0d",
-              "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTUUmNvXCPUcG-Li7lI6HuBAi3LO94c-xEwSmyPMOrdpqcLAfcrIuly-MDgbrFSvSr0VUnXhlC_7O4Nja4yAdBh2XNX9WePQFr3dqXvPcP66wOpel6ENA4Bdxu779A7iifkGw5Bf3B6Xh0hD9ZWlQH3chpcNha1xVkIVCdHoxNZay6lQ/s1600/06.webp",
-              "answer": 2
+              "answer": 2,
+              "text": "Alışverişte kimsenin birbirini aldatmaması, ölçü ve tartının doğru yapılması, malın kusurunun gizlenmemesi gibi davranışlar toplumda güven duygusunu artırır.\n\nBu cümle aşağıdaki ahlaki tutum ve davranışların hangisiyle ilgilidir?",
+              "options": [
+                "Yardımseverlik",
+                "Adabımuaşeret",
+                "Dürüstlük",
+                "Sabır"
+              ]
             },
             {
               "id": "ssdmwp2",
-              "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2V8hMw6M1VRYZE6sOQEWBnugYBItBsBGnCrCWgcBmyDzjntPA5UKAsA4ioviBWd8YlVE5Rqyg6mZNYq3cAsCVsAusIg2kcPvN6pldWJWP41HNYPRMK0K2k7JO7Eq-qgByZA7Rvn1rvfs-YN9wGhRPOXg-lcYOab9DT-3p_Y5CTr6vCQ/s1600/07.webp",
-              "answer": 3
+              "answer": 3,
+              "text": "Aşağıdaki ayetlerin hangisinde “tevazu” kavramına değinilmiştir?",
+              "options": [
+                "“Eli sıkı olma, ölçüsüzce eli açık da olma. Sonra kınanır, pişman olursun.” (İsra suresi, 29. ayet)",
+                "“Akrabaya, yoksula ve yolcuya hakkını ver...” (İsra suresi, 26. ayet)",
+                "“Kalplerinizdekini en iyi bilen Rabbinizdir...” (İsra suresi, 25. ayet)",
+                "“Anne ve babana merhametle ve alçak gönüllülükle kol kanat ger...” (İsra suresi, 24. ayet)"
+              ]
             },
             {
               "id": "s79bpc6",
-              "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAsJzEyvjFYQg7Sb6YgARce1du8vltaUBF0ViNK1pylK4uNZpWnk3cNpp22FGdh7bmR3SBx32Lzp1LIY1bug9la44tQWnMoIKEQbERwrlTWwt2gPn2nJjdVR-DoPTc9vq_QrAhIViSyiVP0u9Zbv2TFMSmc5S5KbTBqRk7dqDTZSLxjg/s1600/08.webp",
-              "answer": 2
+              "answer": 2,
+              "text": "“Hz. Muhammed’in (sav) peygamber olmadan önce de haksızlık yapmak, emanete hıyanet etmek ve ırkçılık gibi birçok cahiliye âdetinden kaçınması” aşağıdakilerden hangisiyle ilgilidir?",
+              "options": [
+                "Ticaretle uğraşması",
+                "Yetim olarak büyümesi",
+                "Güzel ahlaka sahip olması",
+                "Ebu Talib’in himayesinde yetişmesi"
+              ]
             },
             {
               "id": "s8wuw2a",
-              "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWYVk1Z7Tb3m6y8WEDdvbU_eXvDYGZD2LiDtdjugDlDVycUWRUROu9jLj6ValABMXqLw4A6ElrrPl5GlGNpSVYJsPbLKPIVwwj0rBXKAviJeCtIztm2pQHUDHZ6c6wRykprS-pXZxLZaNcSeA8hcSvk9skSPN0hbTpfQAovTYYhCKvUw/s1600/09.webp",
-              "answer": 1
+              "answer": 1,
+              "text": "“Ey Resul! Rabbinden sana indirileni tebliğ et. Eğer bunu yapmazsan O’nun elçiliğini yapmamış olursun...” (Maide suresi, 67. ayet)\n\nBu ayette Hz. Muhammed’in (sav) peygamberlikle ilgili aşağıdaki görevlerinden hangisi vurgulanmıştır?",
+              "options": [
+                "Kur’an ayetlerini açıklamak",
+                "İlahi vahyi insanlara iletmek",
+                "Yaşayışıyla müminlere örnek olmak",
+                "İhtiyaçlara göre yeni hükümler koymak"
+              ]
             },
             {
               "id": "srxgddu",
-              "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCP84q9YSIJS34W7t9MnE8LC0kviOeMv0QlEYi04GZE5pO6UnHxGKeJ22UyM5SnVJM7I5pUnYkr9DljHc9gndueIMZjz8eo35FOVnUrRAKreXtzjQeYCtBhVESEnni60wEJDbJAybVT8XpEDj5OKSsRzqwuVOxhTQycXxIsvbrDKD97A/s1600/10.webp",
-              "answer": 3
+              "answer": 3,
+              "text": "Aşağıdakilerden hangisi kültürümüzdeki Ehlibeyt sevgisini ifade etmenin yollarından biri __değildir__?",
+              "options": [
+                "Çocuklara verilen isimler",
+                "Dinî edebî türdeki eserler",
+                "Camilerdeki hat levhaları",
+                "İbadetlerdeki fıkhi hükümler"
+              ]
             }
           ],
           "testPublished": true,
