@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-30T22:08:37.580Z",
+  "updatedAt": "2026-12-30T22:11:03.561Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -695,7 +695,7 @@
               "id": "s04l349"
             }
           ],
-          "testPublished": false,
+          "testPublished": true,
           "units": [
             {
               "id": "uwyrhr0",
