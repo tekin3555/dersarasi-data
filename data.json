@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2026-12-30T18:30:15.452Z",
+  "updatedAt": "2026-12-30T18:51:09.754Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -344,6 +344,7 @@
                 {
                   "id": "tf56q17",
                   "title": "Biyolojinin Önemi Ve Biyolojideki Dönüm Noktalarının İnsan Hayatına Katkıları",
+                  "intro": "Biyoloji, canlıların yapısını, yaşamlarını nasıl sürdürdüklerini ve çevreleriyle ilişkilerini inceleyen bilim dalıdır. Mikroskobun geliştirilmesiyle araştırmacılar hücreleri gözlemleyebilmiş, kalıtım üzerine yapılan çalışmalar ise özelliklerin bir kuşaktan diğerine nasıl aktarıldığının anlaşılmasını sağlamıştır. Bu derste, Mendel’in bezelyelerle yaptığı çalışmalardan DNA’nın çift sarmal yapısının açıklanmasına uzanan süreçte hangi sorulara yanıt arandığını inceleyeceksiniz. Penisilinin keşfi ve aşıların geliştirilmesi üzerinden biyolojinin hastalıkların tedavisine ve önlenmesine nasıl katkıda bulunduğunu öğreneceksiniz. Ayrıca DNA’nın belirli bir bölümünü çoğaltmakla genlerde değişiklik yapmak arasındaki farkı örneklerle ayırt edeceksiniz.",
                   "objective": "Biyolojideki gelişmelerin insan hayatına katkılarını sorgulamanız beklenmektedir.",
                   "summary": {
                     "type": "html",
@@ -359,6 +360,7 @@
                 {
                   "id": "tv42eyf",
                   "title": "Bilim, Bilimin Doğası Ve Bilimsel Araştırma Süreçleri",
+                  "intro": "Bir güvenin kanatlarındaki beneklerin göze benzediğini gözlemlemek, bu beneklerin kuşları uzaklaştırdığını söylemekten farklıdır. İlk ifade doğrudan görülebilen bir özelliği belirtir, ikincisi ise araştırılması gereken bir açıklama sunar. Bilim insanları bu tür açıklamaları sınamak için tahminlerde bulunur, gözlem ve deneylerden elde ettikleri verileri değerlendirir. Bu derste güvenin kanat desenleri örneğinden yola çıkarak bir araştırma sorusunun nasıl oluşturulduğunu ve hipotezin nasıl sınandığını inceleyeceksiniz. Deneyde hangi koşulların sabit tutulması gerektiğini belirleyecek, yeni bulguların bilimsel açıklamaları nasıl değiştirebildiğini öğreneceksiniz.",
                   "objective": "Bilimsel araştırma süreçlerini ve bilimin doğasını yorumlamanız beklenmektedir.",
                   "summary": {
                     "type": "html",
@@ -374,6 +376,7 @@
                 {
                   "id": "tevkwhq",
                   "title": "Bilimsel Araştırmaların Bilim Etiğine Uygunluğu",
+                  "intro": "Bilim etiği, bir araştırmanın planlanmasından bulguların yayımlanmasına kadar araştırmacılara yol gösteren dürüstlük ve sorumluluk ilkelerini kapsar. Gözlemleri eksiksiz kaydetmek, yararlanılan kaynakları belirtmek ve araştırmaya katılan canlıların haklarını gözetmek bu sorumluluklar arasındadır. Bu derste doğal yaşam parkıyla ilgili bir araştırmayı inceleyerek farklı grupların aynı konuda neden farklı sonuçlara ulaşabileceğini değerlendireceksiniz. Bir etik ihlalden söz edebilmek için hangi kanıtlara ihtiyaç duyulduğunu öğreneceksiniz. Ayrıca başkasına ait bir çalışmayı kaynak göstermeden kullanma, veri uydurma ve elde edilen verileri çarpıtma arasındaki farkları örneklerle ayırt edeceksiniz.",
                   "objective": "Bilimsel araştırmaların bilim etiğine uygunluğu hakkında bilgi toplamanız beklenmektedir.",
                   "summary": {
                     "type": "html",
@@ -389,6 +392,7 @@
                 {
                   "id": "t4ergjb",
                   "title": "Canlıların Ortak Özellikleri",
+                  "intro": "Tek hücreli bir bakteriyle çok hücreli bir ağaç, yapıları birbirinden farklı olsa da yaşamlarını sürdürmek için madde ve enerjiye ihtiyaç duyar. Canlıların hücrelerinde gerçekleşen yapım ve yıkım tepkimeleri, büyümeden iç dengenin korunmasına kadar pek çok yaşamsal olayda rol oynar. Bu derste beslenme, solunum, boşaltım ve uyarılara tepki verme gibi ortak özellikleri günlük yaşamdan örneklerle inceleyeceksiniz. Büyüme ile gelişmeyi birbirinden ayıracak, üremenin türün devamı açısından önemini öğreneceksiniz. Ayrıca virüslerin çoğalmak için neden canlı bir hücreye ihtiyaç duyduğunu değerlendireceksiniz.",
                   "objective": "Çevrenizdeki canlıların özelliklerini bilimsel olarak gözlemlemeniz beklenmektedir.",
                   "summary": {
                     "type": "html",
@@ -404,6 +408,7 @@
                 {
                   "id": "tw1jipe",
                   "title": "Sınıflandırmada Temel Yaklaşımlar ve Modern Sınıflandırma",
+                  "intro": "Canlıların sınıflandırılması, doğadaki çeşitliliği düzenli biçimde incelemeyi ve canlılar arasındaki akrabalık ilişkilerini anlamayı sağlar. Aynı ortamda yaşayan ya da dış görünüşleri birbirine benzeyen canlılar, evrimsel açıdan birbirlerine uzak olabilir. Bu nedenle modern sınıflandırmada canlıların yapısal özellikleriyle birlikte DNA ve protein benzerlikleri de değerlendirilir. Bu derste bir canlının bilimsel adındaki iki sözcüğün neyi ifade ettiğini ve türden üst âleme doğru gidildikçe grupların kapsamının nasıl değiştiğini öğreneceksiniz. Ayrıca bir tayin anahtarındaki seçenekleri izleyerek bir canlıyı ayırt eden özellikleri belirleyeceksiniz.",
                   "objective": "Çevrenizdeki canlıları gözlemleyerek sınıflandırma ölçütlerine göre sınıflandırmanız beklenmektedir.",
                   "summary": {
                     "type": "html",
@@ -419,6 +424,7 @@
                 {
                   "id": "t4b9zz3",
                   "title": "Sınıflandırmada Üç Üst Alem (Domain) Sistemi",
+                  "intro": "Canlılar hücre yapıları ve evrimsel akrabalıkları temel alınarak bakteriler, arkeler ve ökaryotlar olmak üzere üç üst âlemde incelenir. Bakteriler ve arkeler zarla çevrili bir çekirdeğe sahip olmasalar da hücresel ve moleküler özellikleri bakımından birbirlerinden ayrılır. Ökaryotlar arasında ise ekmek yapımında kullanılan tek hücreli mayalardan çok hücreli hayvanlara kadar pek çok canlı bulunur. Bu derste üç üst âlemin ortak ve ayırt edici özelliklerini karşılaştıracaksınız. Protistleri, bitkileri, mantarları ve hayvanları örneklerle tanıyacak, omurgalı hayvanların hangi özelliklerine göre gruplandırıldığını öğreneceksiniz.",
                   "objective": "Canlıların üst âlemlerde gruplandırılmasına neden olan özellikleri ile ilgili çıkarım yapmanız beklenmektedir.",
                   "summary": {
                     "type": "html",
@@ -434,6 +440,7 @@
                 {
                   "id": "tztx6vd",
                   "title": "Biyoçeşitlilik",
+                  "intro": "Bir ormanda aynı türe ait ağaçların kalıtsal özelliklerinin farklı olması ile o ormanda çok sayıda ağaç türünün bulunması, biyoçeşitliliğin iki ayrı boyutunu gösterir. Ormanların, göllerin ve çayırların farklı yaşam ortamları sunması ise ekosistem çeşitliliğine örnektir. Bu derste genetik çeşitlilik, tür çeşitliliği ve ekosistem çeşitliliği arasındaki farkları Türkiye’den örneklerle inceleyeceksiniz. İklim ve yer şekillerinin canlıların dağılışı üzerindeki etkisini öğrenecek, doğal yayılışı belirli bir bölgeyle sınırlı olan endemik türlerin korunmasının önemini kavrayacaksınız. Ayrıca bir tablodaki tür ve birey sayılarını karşılaştırarak tür zenginliğini değerlendireceksiniz.",
                   "objective": "Biyoçeşitliliği oluşturan unsurların neler olduğu hakkında bilimsel çıkarım yapmanız beklenmektedir.",
                   "summary": {
                     "type": "html",
