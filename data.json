@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2027-01-02T09:22:54.082Z",
+  "updatedAt": "2027-01-02T13:54:13.679Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -724,6 +724,7 @@
                   "title": "Bilim, Bilimin Doğası Ve Bilimsel Araştırma Süreçleri",
                   "intro": "Bir güvenin kanatlarındaki beneklerin göze benzediğini gözlemlemek, bu beneklerin kuşları uzaklaştırdığını söylemekten farklıdır. İlk ifade doğrudan görülebilen bir özelliği belirtir, ikincisi ise araştırılması gereken bir açıklama sunar. Bilim insanları bu tür açıklamaları sınamak için tahminlerde bulunur, gözlem ve deneylerden elde ettikleri verileri değerlendirir. Bu derste güvenin kanat desenleri örneğinden yola çıkarak bir araştırma sorusunun nasıl oluşturulduğunu ve hipotezin nasıl sınandığını inceleyeceksiniz. Deneyde hangi koşulların sabit tutulması gerektiğini belirleyecek, yeni bulguların bilimsel açıklamaları nasıl değiştirebildiğini öğreneceksiniz.",
                   "objective": "Bilimsel araştırma süreçlerini ve bilimin doğasını yorumlamanız beklenmektedir.",
+                  "cizgi": "https://raw.githubusercontent.com/tekin3555/dersarasi-data/main/kitaplar/biyoloji01/cizgi/1.2.pdf",
                   "summary": {
                     "type": "html",
                     "body": "<img src=\"https://raw.githubusercontent.com/tekin3555/dersarasi-data/main/kitaplar/biyoloji01/ozet/1.2.webp\" alt=\"Bilim, Bilimin Doğası Ve Bilimsel Araştırma Süreçleri\">"
@@ -740,6 +741,7 @@
                   "title": "Bilimsel Araştırmaların Bilim Etiğine Uygunluğu",
                   "intro": "Bilim etiği, bir araştırmanın planlanmasından bulguların yayımlanmasına kadar araştırmacılara yol gösteren dürüstlük ve sorumluluk ilkelerini kapsar. Gözlemleri eksiksiz kaydetmek, yararlanılan kaynakları belirtmek ve araştırmaya katılan canlıların haklarını gözetmek bu sorumluluklar arasındadır. Bu derste doğal yaşam parkıyla ilgili bir araştırmayı inceleyerek farklı grupların aynı konuda neden farklı sonuçlara ulaşabileceğini değerlendireceksiniz. Bir etik ihlalden söz edebilmek için hangi kanıtlara ihtiyaç duyulduğunu öğreneceksiniz. Ayrıca başkasına ait bir çalışmayı kaynak göstermeden kullanma, veri uydurma ve elde edilen verileri çarpıtma arasındaki farkları örneklerle ayırt edeceksiniz.",
                   "objective": "Bilimsel araştırmaların bilim etiğine uygunluğu hakkında bilgi toplamanız beklenmektedir.",
+                  "cizgi": "https://raw.githubusercontent.com/tekin3555/dersarasi-data/main/kitaplar/biyoloji01/cizgi/1.3.pdf",
                   "summary": {
                     "type": "html",
                     "body": "<img src=\"https://raw.githubusercontent.com/tekin3555/dersarasi-data/main/kitaplar/biyoloji01/ozet/1.3.webp\" alt=\"Bilimsel Araştırmaların Bilim Etiğine Uygunluğu\">"
