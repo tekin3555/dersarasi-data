@@ -1,6 +1,6 @@
 {
   "schema": "da/2",
-  "updatedAt": "2027-01-02T00:13:08.406Z",
+  "updatedAt": "2027-01-02T09:22:54.082Z",
   "site": {
     "title": "Ders Arası",
     "logo": "https://yt3.googleusercontent.com/NRDFoGlm58AzJ9GTpw3YqikZDCj5z4kwU5_hywt9xF_F2WMWw0W4U7-5jjpIh73xDwtApcOeFQ=s160-c-k-c0x00ffffff-no-rj",
@@ -707,6 +707,7 @@
                   "title": "Biyolojinin Önemi Ve Biyolojideki Dönüm Noktalarının İnsan Hayatına Katkıları",
                   "intro": "Biyoloji, canlıların yapısını, yaşamlarını nasıl sürdürdüklerini ve çevreleriyle ilişkilerini inceleyen bilim dalıdır. Mikroskobun geliştirilmesiyle araştırmacılar hücreleri gözlemleyebilmiş, kalıtım üzerine yapılan çalışmalar ise özelliklerin bir kuşaktan diğerine nasıl aktarıldığının anlaşılmasını sağlamıştır. Bu derste, Mendel’in bezelyelerle yaptığı çalışmalardan DNA’nın çift sarmal yapısının açıklanmasına uzanan süreçte hangi sorulara yanıt arandığını inceleyeceksiniz. Penisilinin keşfi ve aşıların geliştirilmesi üzerinden biyolojinin hastalıkların tedavisine ve önlenmesine nasıl katkıda bulunduğunu öğreneceksiniz. Ayrıca DNA’nın belirli bir bölümünü çoğaltmakla genlerde değişiklik yapmak arasındaki farkı örneklerle ayırt edeceksiniz.",
                   "objective": "Biyolojideki gelişmelerin insan hayatına katkılarını sorgulamanız beklenmektedir.",
+                  "cizgi": "https://raw.githubusercontent.com/tekin3555/dersarasi-data/main/kitaplar/biyoloji01/cizgi/1.1.pdf",
                   "summary": {
                     "type": "html",
                     "body": "<img src=\"https://raw.githubusercontent.com/tekin3555/dersarasi-data/main/kitaplar/biyoloji01/ozet/1.1.webp\" alt=\"Biyolojinin Önemi Ve Biyolojideki Dönüm Noktalarının İnsan Hayatına Katkıları\">"
